@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-30T20:13:05+00:00",
+  "generated_at": "2026-12-02T04:26:16+00:00",
   "attempts": [
     {
       "id": "cx-middelkerke-2026-me",
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -25
+          "days_until_race": -27
         }
       ]
     },
@@ -15,7 +15,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -22
+          "days_until_race": -24
         }
       ]
     },
@@ -24,7 +24,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -19
+          "days_until_race": -21
         }
       ]
     },
@@ -33,7 +33,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -16
+          "days_until_race": -18
         }
       ]
     },
@@ -42,7 +42,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -15
+          "days_until_race": -17
         }
       ]
     },
@@ -51,7 +51,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -8
+          "days_until_race": -10
         }
       ]
     },
@@ -59,8 +59,8 @@
       "id": "cx-ostrava-worldcup-2026-me",
       "attempts": [
         {
-          "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/ostrava",
-          "status": "no_list_visible"
+          "status": "monitoring_window_skipped",
+          "days_until_race": -5
         }
       ]
     },
@@ -113,8 +113,8 @@
       "id": "cx-hofstade-2026-me",
       "attempts": [
         {
-          "status": "monitoring_window_skipped",
-          "days_until_race": 22
+          "url": "https://x2otrofee.be/",
+          "status": "no_list_visible"
         }
       ]
     },
@@ -122,8 +122,8 @@
       "id": "cx-loenhout-2026-me",
       "attempts": [
         {
-          "status": "monitoring_window_skipped",
-          "days_until_race": 23
+          "url": "https://x2otrofee.be/",
+          "status": "no_list_visible"
         }
       ]
     },
@@ -132,7 +132,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 25
+          "days_until_race": 23
         }
       ]
     },
@@ -141,7 +141,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 26
+          "days_until_race": 24
         }
       ]
     },
@@ -150,7 +150,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 27
+          "days_until_race": 25
         }
       ]
     },
@@ -159,7 +159,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 29
+          "days_until_race": 27
         }
       ]
     },
@@ -168,7 +168,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 30
+          "days_until_race": 28
         }
       ]
     },
@@ -177,7 +177,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 32
+          "days_until_race": 30
         }
       ]
     },
@@ -186,7 +186,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 33
+          "days_until_race": 31
         }
       ]
     },
@@ -195,7 +195,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 34
+          "days_until_race": 32
         }
       ]
     },
@@ -204,7 +204,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 48
+          "days_until_race": 46
         }
       ]
     },
@@ -213,7 +213,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 54
+          "days_until_race": 52
         }
       ]
     },
@@ -222,7 +222,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 55
+          "days_until_race": 53
         }
       ]
     },
@@ -231,7 +231,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 62
+          "days_until_race": 60
         }
       ]
     }

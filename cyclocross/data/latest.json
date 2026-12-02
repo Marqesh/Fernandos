@@ -2,7 +2,7 @@
   "schema_version": 1,
   "season": "2026-2027",
   "discipline": "cyclocross",
-  "generated_at": "2026-11-30T20:13:05+00:00",
+  "generated_at": "2026-12-02T04:26:16+00:00",
   "races": [
     {
       "id": "cx-middelkerke-2026-me",
@@ -1431,10 +1431,10 @@
       "website": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/ostrava",
       "startlist": {
         "status": "not_published",
-        "riders": [],
         "count": 0,
-        "checked_at": "2026-11-30T20:13:02+00:00",
-        "warning": "No validated correct-date Men Elite start list"
+        "riders": [],
+        "checked_at": null,
+        "warning": "Not within active startlist monitoring window"
       }
     },
     {
@@ -1450,7 +1450,7 @@
         "status": "not_published",
         "riders": [],
         "count": 0,
-        "checked_at": "2026-11-30T20:13:03+00:00",
+        "checked_at": "2026-12-02T04:26:14+00:00",
         "warning": "No validated correct-date Men Elite start list"
       }
     },
@@ -1467,7 +1467,7 @@
         "status": "not_published",
         "riders": [],
         "count": 0,
-        "checked_at": "2026-11-30T20:13:04+00:00",
+        "checked_at": "2026-12-02T04:26:15+00:00",
         "warning": "No validated correct-date Men Elite start list"
       }
     },
@@ -1484,7 +1484,7 @@
         "status": "not_published",
         "riders": [],
         "count": 0,
-        "checked_at": "2026-11-30T20:13:04+00:00",
+        "checked_at": "2026-12-02T04:26:15+00:00",
         "warning": "No validated correct-date Men Elite start list"
       }
     },
@@ -1501,7 +1501,7 @@
         "status": "not_published",
         "riders": [],
         "count": 0,
-        "checked_at": "2026-11-30T20:13:05+00:00",
+        "checked_at": "2026-12-02T04:26:16+00:00",
         "warning": "No validated correct-date Men Elite start list"
       }
     },
@@ -1518,7 +1518,7 @@
         "status": "not_published",
         "riders": [],
         "count": 0,
-        "checked_at": "2026-11-30T20:13:05+00:00",
+        "checked_at": "2026-12-02T04:26:16+00:00",
         "warning": "No validated correct-date Men Elite start list"
       }
     },
@@ -1533,10 +1533,10 @@
       "website": "https://x2otrofee.be/",
       "startlist": {
         "status": "not_published",
-        "count": 0,
         "riders": [],
-        "checked_at": null,
-        "warning": "Not within active startlist monitoring window"
+        "count": 0,
+        "checked_at": "2026-12-02T04:26:16+00:00",
+        "warning": "No validated correct-date Men Elite start list"
       }
     },
     {
@@ -1550,10 +1550,10 @@
       "website": "https://x2otrofee.be/",
       "startlist": {
         "status": "not_published",
-        "count": 0,
         "riders": [],
-        "checked_at": null,
-        "warning": "Not within active startlist monitoring window"
+        "count": 0,
+        "checked_at": "2026-12-02T04:26:16+00:00",
+        "warning": "No validated correct-date Men Elite start list"
       }
     },
     {
