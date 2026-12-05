@@ -2,7 +2,7 @@
   "schema_version": 1,
   "season": "2026-2027",
   "discipline": "cyclocross",
-  "generated_at": "2026-12-04T09:55:50+00:00",
+  "generated_at": "2026-12-05T01:46:32+00:00",
   "races": [
     {
       "id": "cx-middelkerke-2026-me",
@@ -1464,11 +1464,253 @@
       "series": "Superprestige",
       "website": "https://www.superprestigecyclocross.be/en/calendar/2026-2027/ruddervoorde",
       "startlist": {
-        "status": "not_published",
-        "riders": [],
-        "count": 0,
-        "checked_at": "2026-12-04T09:55:47+00:00",
-        "warning": "No validated correct-date Men Elite start list"
+        "status": "published",
+        "edition_year": 2026,
+        "category": "Men Elite",
+        "riders": [
+          {
+            "bib": 1,
+            "name": "NORBERT RIBEROLLE Marion",
+            "uci_id": "10026268388",
+            "nationality": "BEL",
+            "team": "CRELAN-CORENDON"
+          },
+          {
+            "bib": 2,
+            "name": "FOUQUENET Amandine",
+            "uci_id": "10066772861",
+            "nationality": "FRA",
+            "team": "PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT"
+          },
+          {
+            "bib": 3,
+            "name": "BAKKER Manon",
+            "uci_id": "10009521643",
+            "nationality": "NED",
+            "team": "VELOSPORT VELUWE"
+          },
+          {
+            "bib": 4,
+            "name": "VAN ALPHEN Aniek",
+            "uci_id": "10015541303",
+            "nationality": "NED",
+            "team": "777TV CX TEAM"
+          },
+          {
+            "bib": 5,
+            "name": "VAN DER HEIJDEN Inge",
+            "uci_id": "10010592885",
+            "nationality": "NED",
+            "team": "CRELAN-CORENDON"
+          },
+          {
+            "bib": 6,
+            "name": "SCHREIBER Marie",
+            "uci_id": "10034998489",
+            "nationality": "LUX",
+            "team": "TEAM SD WORX PROTIME"
+          },
+          {
+            "bib": 7,
+            "name": "BETSEMA Denise",
+            "uci_id": "10007654694",
+            "nationality": "NED",
+            "team": "DE CEUSTER BOUWKRANEN"
+          },
+          {
+            "bib": 8,
+            "name": "BROUWERS Julie",
+            "uci_id": "10065009885",
+            "nationality": "BEL",
+            "team": "CHARLES LIÉGEOIS CX TEAM"
+          },
+          {
+            "bib": 9,
+            "name": "CLAUZEL Hélène",
+            "uci_id": "10009876806",
+            "nationality": "FRA",
+            "team": "SEVEN RACING"
+          },
+          {
+            "bib": 10,
+            "name": "GARIBOLDI Rebecca",
+            "uci_id": "10009420704",
+            "nationality": "ITA",
+            "team": "DE CEUSTER BOUWKRANEN"
+          },
+          {
+            "bib": 11,
+            "name": "CRABBÉ Kiona",
+            "uci_id": "10064929760",
+            "nationality": "BEL",
+            "team": "OP KOP CYCLING TEAM"
+          },
+          {
+            "bib": 12,
+            "name": "CLAUZEL Perrine",
+            "uci_id": "10007703194",
+            "nationality": "FRA",
+            "team": "SEBMOTOBIKES CX TEAM"
+          },
+          {
+            "bib": 13,
+            "name": "PEETERS Zita",
+            "uci_id": "10065229450",
+            "nationality": "BEL",
+            "team": "DE CEUSTER BOUWKRANEN"
+          },
+          {
+            "bib": 14,
+            "name": "MOS Anniek",
+            "uci_id": "10085934203",
+            "nationality": "NED",
+            "team": "KDM-PACK CYCLING TEAM"
+          },
+          {
+            "bib": 15,
+            "name": "MOES Noï",
+            "uci_id": "10023186418",
+            "nationality": "NED",
+            "team": "WV SCHIJNDEL"
+          },
+          {
+            "bib": 16,
+            "name": "GEUENS Liese",
+            "uci_id": "10065219144",
+            "nationality": "BEL",
+            "team": "FIETSSERVICE-MONDRAKER TEAM"
+          },
+          {
+            "bib": 17,
+            "name": "DETILLEUX Emeline",
+            "uci_id": "10011015746",
+            "nationality": "BEL",
+            "team": "SCOTT CREUSE OXYGÈNE GUÉRET"
+          },
+          {
+            "bib": 18,
+            "name": "DEFOUR Lara",
+            "uci_id": "10015518364",
+            "nationality": "BEL",
+            "team": "CYCLING TEAM JADE - LDL"
+          },
+          {
+            "bib": 19,
+            "name": "VAN DE STEENE Kim",
+            "uci_id": "10007952566",
+            "nationality": "BEL",
+            "team": "Individueel"
+          },
+          {
+            "bib": 20,
+            "name": "MAES Lisa",
+            "uci_id": "10125216674",
+            "nationality": "BEL",
+            "team": "DE CEUSTER-ACROG"
+          },
+          {
+            "bib": 21,
+            "name": "DELCOMMUNE Juline",
+            "uci_id": "10078333140",
+            "nationality": "BEL",
+            "team": "TEAM WILINK BRUSSELS CYCLING"
+          },
+          {
+            "bib": 22,
+            "name": "HOEFMANS Pem",
+            "uci_id": "10023153375",
+            "nationality": "NED",
+            "team": "WV BREDA"
+          },
+          {
+            "bib": 23,
+            "name": "SONNEMANS Sara",
+            "uci_id": "10023188943",
+            "nationality": "NED",
+            "team": "WV SCHIJNDEL"
+          },
+          {
+            "bib": 24,
+            "name": "COPPENS Nette",
+            "uci_id": "10065082132",
+            "nationality": "BEL",
+            "team": "DE CEUSTER-ACROG"
+          },
+          {
+            "bib": 25,
+            "name": "PORLIER Roxanne",
+            "uci_id": "10075966138",
+            "nationality": "FRA",
+            "team": "U.V.C.A. TROYES"
+          },
+          {
+            "bib": 26,
+            "name": "DOBBELAERE Jana",
+            "uci_id": "10010618349",
+            "nationality": "BEL",
+            "team": "Individueel"
+          },
+          {
+            "bib": 27,
+            "name": "POLFLIET Alana",
+            "uci_id": "10115279834",
+            "nationality": "BEL",
+            "team": "NEVER GIVE UP BY JOLIEN VERSCHUEREN"
+          },
+          {
+            "bib": 28,
+            "name": "BAS Selena",
+            "uci_id": "10023192478",
+            "nationality": "NED",
+            "team": "ACROG-TORMANS"
+          },
+          {
+            "bib": 29,
+            "name": "ROMBOUTS Tine",
+            "uci_id": "10014850983",
+            "nationality": "BEL",
+            "team": "Individueel"
+          },
+          {
+            "bib": 30,
+            "name": "ZWAENEPOEL Tessa",
+            "uci_id": "10064952594",
+            "nationality": "BEL",
+            "team": "KASSEIEN FIETS HUIS CT"
+          },
+          {
+            "bib": 31,
+            "name": "HENDRICKX Sterre",
+            "uci_id": "10098968979",
+            "nationality": "BEL",
+            "team": "FOCA - DYNAPLUS PRO CYCLING TEAM"
+          },
+          {
+            "bib": 32,
+            "name": "DE CUYPER Emily",
+            "uci_id": "10098755983",
+            "nationality": "BEL",
+            "team": "SUPER HELP - EVIL EYE"
+          },
+          {
+            "bib": 33,
+            "name": "WILLEMS Meadow",
+            "uci_id": "10079467232",
+            "nationality": "NED",
+            "team": "WV BREDA"
+          },
+          {
+            "bib": 34,
+            "name": "LAURIJSSEN Sanne",
+            "uci_id": "10084938941",
+            "nationality": "BEL",
+            "team": "CRELAN-CORENDON"
+          }
+        ],
+        "count": 34,
+        "source_url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/421/421.pdf?t=1796384489",
+        "checked_at": "2026-12-05T01:46:30+00:00",
+        "completeness": "start_list"
       }
     },
     {
@@ -1484,7 +1726,7 @@
         "status": "not_published",
         "riders": [],
         "count": 0,
-        "checked_at": "2026-12-04T09:55:48+00:00",
+        "checked_at": "2026-12-05T01:46:31+00:00",
         "warning": "No validated correct-date Men Elite start list"
       }
     },
@@ -1501,7 +1743,7 @@
         "status": "not_published",
         "riders": [],
         "count": 0,
-        "checked_at": "2026-12-04T09:55:48+00:00",
+        "checked_at": "2026-12-05T01:46:31+00:00",
         "warning": "No validated correct-date Men Elite start list"
       }
     },
@@ -1518,7 +1760,7 @@
         "status": "not_published",
         "riders": [],
         "count": 0,
-        "checked_at": "2026-12-04T09:55:49+00:00",
+        "checked_at": "2026-12-05T01:46:31+00:00",
         "warning": "No validated correct-date Men Elite start list"
       }
     },
@@ -1535,7 +1777,7 @@
         "status": "not_published",
         "riders": [],
         "count": 0,
-        "checked_at": "2026-12-04T09:55:50+00:00",
+        "checked_at": "2026-12-05T01:46:32+00:00",
         "warning": "No validated correct-date Men Elite start list"
       }
     },
@@ -1552,7 +1794,7 @@
         "status": "not_published",
         "riders": [],
         "count": 0,
-        "checked_at": "2026-12-04T09:55:50+00:00",
+        "checked_at": "2026-12-05T01:46:32+00:00",
         "warning": "No validated correct-date Men Elite start list"
       }
     },
@@ -1569,7 +1811,7 @@
         "status": "not_published",
         "riders": [],
         "count": 0,
-        "checked_at": "2026-12-04T09:55:50+00:00",
+        "checked_at": "2026-12-05T01:46:32+00:00",
         "warning": "No validated correct-date Men Elite start list"
       }
     },
@@ -1584,10 +1826,10 @@
       "website": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/gavere-4",
       "startlist": {
         "status": "not_published",
-        "count": 0,
         "riders": [],
-        "checked_at": null,
-        "warning": "Not within active startlist monitoring window"
+        "count": 0,
+        "checked_at": "2026-12-05T01:46:32+00:00",
+        "warning": "No validated correct-date Men Elite start list"
       }
     },
     {
