@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:57:20+00:00",
+  "generated_at": "2026-12-06T16:21:20+00:00",
   "attempts": [
     {
       "id": "cx-middelkerke-2026-me",
@@ -77,31 +77,8 @@
       "id": "cx-ruddervoorde-2026-me",
       "attempts": [
         {
-          "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/419/419.pdf?t=1796384489",
-          "label": "Participants",
-          "status": "wrong_category",
-          "details": {
-            "pages": 1,
-            "header": "Nr Naam UCI ID Nat Club UCI Rank 1 KNOX Peggy 10135516862 GBR AIRTOX - CARL RAS 2 2 BLIECK Phebe 10070890715 BEL ACROG-TORMANS 16 3 VAN DEN BOGAARD Damy 10023189751 NED WSV DE PEDDELAARS 33 4 MESNARD Justine 10068416306 FRA AS BIKE FRANCE LITERIE 37 5 HEESEMANS Lonneke 10023155702 NED TWC HET SNELLE WIEL 45 6 BOUMAN Lotte 10094583670 NED WSV DE PEDDELAARS 48 7 BEUMER Britt 10116391795 NED OWC-AWV DE ZWALUWEN 60 8 HIS"
-          }
-        },
-        {
-          "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/420/420.pdf?t=1796384489",
-          "label": "Participants",
-          "status": "wrong_category",
-          "details": {
-            "pages": 1,
-            "header": "Nr Naam UCI ID Nat Club UCI Rank 1 HEEREN Delano 10045767311 NED ACROG-TORMANS 1 2 VAN DEN BIGGELAAR Jop 10084777576 NED WILLEBRORD WIL VOORUIT 10 3 OSAER Emiel 10074876708 BEL STARBIKES - RIDLEY CT 12 4 MAGIOGLOU Iraklis 10119152760 GRE CREUSE OXYGENE 20 5 WILLEMS Lars 10123163005 BEL WIELERCLUB \"ONDER - ONS PARIKE\" VZW 46 6 WOOLISCROFT Joseph 10135511913 GBR SHIBDEN CC 47 7 VANHAVERBEKE Tijl 10064916626 BEL UCT CYC"
-          }
-        },
-        {
-          "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/421/421.pdf?t=1796384489",
-          "label": "Participants",
-          "status": "published",
-          "details": {
-            "pages": 1,
-            "parsed": 34
-          }
+          "url": "https://www.superprestigecyclocross.be/en/calendar/2026-2027/ruddervoorde",
+          "status": "no_list_visible"
         }
       ]
     },
