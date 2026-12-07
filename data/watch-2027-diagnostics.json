@@ -1,6 +1,6 @@
 {
   "year": 2027,
-  "generated_at": "2026-12-06T17:28:01Z",
+  "generated_at": "2026-12-07T22:07:27Z",
   "races": [
     {
       "race_id": "figueira-champions-classic-2027",
@@ -9,7 +9,7 @@
         {
           "url": "https://figueirachampionsclassic.com/",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:26:22Z",
+          "checked_at": "2026-12-07T22:05:59Z",
           "format": "html",
           "bytes": 30735,
           "final_url": "https://figueirachampionsclassic.com/",
@@ -29,7 +29,7 @@
         {
           "url": "https://www.theuaetour.com/teams/",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:26:24Z",
+          "checked_at": "2026-12-07T22:06:01Z",
           "format": "html",
           "bytes": 214007,
           "final_url": "https://www.theuaetour.com/teams/",
@@ -43,9 +43,9 @@
         {
           "url": "https://www.theuaetour.com/teams/xds-astana-team-2/?lang=ar",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:26:24Z",
+          "checked_at": "2026-12-07T22:06:01Z",
           "format": "html",
-          "bytes": 76457,
+          "bytes": 71881,
           "final_url": "https://www.theuaetour.com/teams/xds-astana-team-2/?lang=ar",
           "title": "XDS Astana Team | THE UAE TOUR",
           "method": "embedded_json",
@@ -63,7 +63,7 @@
         {
           "url": "https://voltaaoalgarve.com/",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:26:31Z",
+          "checked_at": "2026-12-07T22:06:06Z",
           "format": "html",
           "bytes": 111515,
           "final_url": "https://voltaaoalgarve.com/pt/inicio/",
@@ -83,7 +83,7 @@
         {
           "url": "https://www.omloophetnieuwsblad.be/en/race/men-elite/riders",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:26:34Z",
+          "checked_at": "2026-12-07T22:06:09Z",
           "validation": "error",
           "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.omloophetnieuwsblad.be/en/race/men-elite/riders"
         }
@@ -96,7 +96,7 @@
         {
           "url": "https://www.kuurne-brussel-kuurne.be/",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:26:36Z",
+          "checked_at": "2026-12-07T22:06:11Z",
           "format": "html",
           "bytes": 194172,
           "final_url": "https://kuurne-brussel-kuurne.be/",
@@ -116,7 +116,7 @@
         {
           "url": "https://www.strade-bianche.it/en/riders/",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:26:40Z",
+          "checked_at": "2026-12-07T22:06:14Z",
           "validation": "error",
           "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.strade-bianche.it/en/liveblog/riders-in-the-chasing-group/"
         }
@@ -129,7 +129,7 @@
         {
           "url": "https://www.paris-nice.fr/en/riders",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:26:46Z",
+          "checked_at": "2026-12-07T22:06:20Z",
           "format": "html",
           "bytes": 135656,
           "final_url": "https://www.paris-nice.fr/en/riders",
@@ -143,7 +143,7 @@
         {
           "url": "https://www.paris-nice.fr/fr/coureurs",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:26:46Z",
+          "checked_at": "2026-12-07T22:06:20Z",
           "format": "html",
           "bytes": 137124,
           "final_url": "https://www.paris-nice.fr/fr/coureurs",
@@ -163,7 +163,7 @@
         {
           "url": "https://www.tirrenoadriatico.it/en/riders/",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:26:49Z",
+          "checked_at": "2026-12-07T22:06:23Z",
           "validation": "error",
           "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.tirrenoadriatico.it/en/liveblog/riders-are-now-approaching-the-climb-towards-capodarco/"
         }
@@ -176,7 +176,7 @@
         {
           "url": "https://www.milanosanremo.it/en/riders/",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:26:53Z",
+          "checked_at": "2026-12-07T22:06:26Z",
           "validation": "error",
           "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.milanosanremo.it/en/riders/"
         }
@@ -189,7 +189,7 @@
         {
           "url": "https://www.voltacatalunya.cat/en/riders",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:26:57Z",
+          "checked_at": "2026-12-07T22:06:29Z",
           "format": "html",
           "bytes": 130899,
           "final_url": "https://www.voltacatalunya.cat/en/riders",
@@ -209,9 +209,9 @@
         {
           "url": "https://www.e3saxoclassic.be/en/",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:26:59Z",
+          "checked_at": "2026-12-07T22:06:31Z",
           "format": "html",
-          "bytes": 72390,
+          "bytes": 72441,
           "final_url": "https://www.e3saxoclassic.be/",
           "title": "E3 Saxo Classic - The world’s most thrilling cycling race — always rac",
           "method": "embedded_json",
@@ -229,7 +229,7 @@
         {
           "url": "https://www.rondevanvlaanderen.be/en/race/men-elite/participants",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:27:01Z",
+          "checked_at": "2026-12-07T22:06:33Z",
           "validation": "error",
           "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.rondevanvlaanderen.be/en/race/men-elite/participants"
         }
@@ -242,7 +242,7 @@
         {
           "url": "https://itzulia.eus/en/teams-2027/",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:27:03Z",
+          "checked_at": "2026-12-07T22:06:34Z",
           "validation": "error",
           "reason": "HTTPError: 404 Client Error: Not Found for url: https://itzulia.eus/en/teams-2027/"
         }
@@ -255,7 +255,7 @@
         {
           "url": "https://www.paris-roubaix.fr/en/riders",
           "verification": "candidate_for_2027",
-          "checked_at": "2026-12-06T17:27:05Z",
+          "checked_at": "2026-12-07T22:06:38Z",
           "format": "html",
           "bytes": 141366,
           "final_url": "https://www.paris-roubaix.fr/en/riders",
@@ -269,7 +269,7 @@
         {
           "url": "https://www.paris-roubaix.fr/fr/coureurs",
           "verification": "candidate_for_2027",
-          "checked_at": "2026-12-06T17:27:05Z",
+          "checked_at": "2026-12-07T22:06:38Z",
           "format": "html",
           "bytes": 143451,
           "final_url": "https://www.paris-roubaix.fr/fr/coureurs",
@@ -289,7 +289,7 @@
         {
           "url": "https://www.amstelgoldrace.nl/",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:27:09Z",
+          "checked_at": "2026-12-07T22:06:41Z",
           "format": "html",
           "bytes": 142799,
           "final_url": "https://www.amstelgoldrace.nl/nl",
@@ -309,7 +309,7 @@
         {
           "url": "https://www.fleche-wallonne.be/en/riders",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:27:11Z",
+          "checked_at": "2026-12-07T22:06:43Z",
           "validation": "error",
           "reason": "ConnectionError: HTTPSConnectionPool(host='www.fleche-wallonne.be', port=443): Max retries exceeded with url: /en/riders (Caused by NameResolutionError(\"HTTPSConnectio"
         }
@@ -322,7 +322,7 @@
         {
           "url": "https://www.liege-bastogne-liege.be/en/riders",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:27:12Z",
+          "checked_at": "2026-12-07T22:06:44Z",
           "format": "html",
           "bytes": 142222,
           "final_url": "https://www.liege-bastogne-liege.be/en/riders",
@@ -336,7 +336,7 @@
         {
           "url": "https://www.liege-bastogne-liege.be/fr/coureurs",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:27:12Z",
+          "checked_at": "2026-12-07T22:06:44Z",
           "format": "html",
           "bytes": 146474,
           "final_url": "https://www.liege-bastogne-liege.be/fr/coureurs",
@@ -356,7 +356,7 @@
         {
           "url": "https://www.tourderomandie.ch/en/",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:27:16Z",
+          "checked_at": "2026-12-07T22:06:48Z",
           "format": "html",
           "bytes": 199018,
           "final_url": "https://www.tourderomandie.ch/en/",
@@ -370,7 +370,7 @@
         {
           "url": "https://www.tourderomandie.ch/en/the-riders/",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:27:16Z",
+          "checked_at": "2026-12-07T22:06:48Z",
           "format": "html",
           "bytes": 155676,
           "final_url": "https://www.tourderomandie.ch/en/the-riders/",
@@ -390,7 +390,7 @@
         {
           "url": "https://www.giroditalia.it/en/riders/",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:27:23Z",
+          "checked_at": "2026-12-07T22:06:54Z",
           "validation": "error",
           "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.giroditalia.it/en/riders/"
         }
@@ -403,7 +403,7 @@
         {
           "url": "https://www.tourauvergnerhonealpes.fr/en/riders",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:27:26Z",
+          "checked_at": "2026-12-07T22:06:56Z",
           "validation": "error",
           "reason": "SSLError: HTTPSConnectionPool(host='www.tourauvergnerhonealpes.fr', port=443): Max retries exceeded with url: /en/riders (Caused by SSLError(SSLError(1, '[SSL: "
         }
@@ -416,7 +416,7 @@
         {
           "url": "https://www.tourdesuisse.ch/en/media/documents/",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:27:27Z",
+          "checked_at": "2026-12-07T22:06:57Z",
           "format": "html",
           "bytes": 295330,
           "final_url": "https://www.tourdesuisse.ch/en/media/documents/",
@@ -430,9 +430,9 @@
         {
           "url": "https://www.tourdesuisse.ch/en/teams/",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:27:27Z",
+          "checked_at": "2026-12-07T22:06:57Z",
           "format": "html",
-          "bytes": 157030,
+          "bytes": 156937,
           "final_url": "https://www.tourdesuisse.ch/en/teams/",
           "title": "Teams | Tour de Suisse",
           "method": "embedded_json",
@@ -444,7 +444,7 @@
         {
           "url": "https://www.tourdesuisse.ch/wp-content/uploads/01_TDS_Partants-Men.pdf",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:27:27Z",
+          "checked_at": "2026-12-07T22:06:57Z",
           "format": "pdf",
           "bytes": 326802,
           "final_url": "https://www.tourdesuisse.ch/wp-content/uploads/01_TDS_Partants-Men.pdf",
@@ -484,7 +484,7 @@
         {
           "url": "https://www.tourdesuisse.ch/wp-content/uploads/Start-List-TdS-Men-4.pdf",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:27:27Z",
+          "checked_at": "2026-12-07T22:06:57Z",
           "format": "pdf",
           "bytes": 341433,
           "final_url": "https://www.tourdesuisse.ch/wp-content/uploads/Start-List-TdS-Men-4.pdf",
@@ -530,7 +530,7 @@
         {
           "url": "https://www.letour.fr/en/riders",
           "verification": "candidate_for_2027",
-          "checked_at": "2026-12-06T17:27:39Z",
+          "checked_at": "2026-12-07T22:07:07Z",
           "format": "html",
           "bytes": 92671,
           "final_url": "https://www.letour.fr/en/riders",
@@ -544,7 +544,7 @@
         {
           "url": "https://www.letour.fr/en/riders#2026-edition",
           "verification": "candidate_for_2027",
-          "checked_at": "2026-12-06T17:27:39Z",
+          "checked_at": "2026-12-07T22:07:07Z",
           "format": "html",
           "bytes": 92671,
           "final_url": "https://www.letour.fr/en/riders#2026-edition",
@@ -558,7 +558,7 @@
         {
           "url": "https://www.letour.fr/en/riders#tour-culture",
           "verification": "candidate_for_2027",
-          "checked_at": "2026-12-06T17:27:39Z",
+          "checked_at": "2026-12-07T22:07:07Z",
           "format": "html",
           "bytes": 92671,
           "final_url": "https://www.letour.fr/en/riders#tour-culture",
@@ -578,7 +578,7 @@
         {
           "url": "https://klasikoa.eus/es/equipos-2027/",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:27:43Z",
+          "checked_at": "2026-12-07T22:07:10Z",
           "validation": "error",
           "reason": "HTTPError: 404 Client Error: Not Found for url: https://klasikoa.eus/es/equipos-2027/"
         }
@@ -591,7 +591,7 @@
         {
           "url": "https://www.tourdepologne.pl/en/",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:27:46Z",
+          "checked_at": "2026-12-07T22:07:13Z",
           "format": "html",
           "bytes": 203688,
           "final_url": "https://www.tourdepologne.pl/en/",
@@ -605,7 +605,7 @@
         {
           "url": "https://www.tourdepologne.pl/en/uci-world-tour-teams/",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:27:46Z",
+          "checked_at": "2026-12-07T22:07:13Z",
           "format": "html",
           "bytes": 107861,
           "final_url": "https://www.tourdepologne.pl/en/uci-world-tour-teams/",
@@ -625,7 +625,7 @@
         {
           "url": "https://www.lavuelta.es/en/riders",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:27:50Z",
+          "checked_at": "2026-12-07T22:07:17Z",
           "format": "html",
           "bytes": 146135,
           "final_url": "https://www.lavuelta.es/en/riders",
@@ -639,7 +639,7 @@
         {
           "url": "https://www.lavuelta.es/en/riders#the-race",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:27:50Z",
+          "checked_at": "2026-12-07T22:07:17Z",
           "format": "html",
           "bytes": 146135,
           "final_url": "https://www.lavuelta.es/en/riders#the-race",
@@ -653,7 +653,7 @@
         {
           "url": "https://www.lavuelta.es/fr/coureurs",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:27:50Z",
+          "checked_at": "2026-12-07T22:07:17Z",
           "format": "html",
           "bytes": 146815,
           "final_url": "https://www.lavuelta.es/fr/coureurs",
@@ -673,9 +673,9 @@
         {
           "url": "https://gpcqm.ca/en/",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:27:55Z",
+          "checked_at": "2026-12-07T22:07:21Z",
           "format": "html",
-          "bytes": 202799,
+          "bytes": 202797,
           "final_url": "https://gpcqm.ca/en/",
           "title": "Grands Prix Cyclistes | Québec et Montréal 2026 | UCI World Tour",
           "method": "embedded_json",
@@ -708,7 +708,7 @@
         {
           "url": "https://www.ilombardia.it/en/news/il-lombardia-2027-the-entry-list-has-been-announced/",
           "verification": "unverified_2027_candidate",
-          "checked_at": "2026-12-06T17:27:57Z",
+          "checked_at": "2026-12-07T22:07:23Z",
           "validation": "error",
           "reason": "HTTPError: 404 Client Error: Not Found for url: https://www.ilombardia.it/en/news/il-lombardia-2027-the-entry-list-has-been-announced/"
         }
