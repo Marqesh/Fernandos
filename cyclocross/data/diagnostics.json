@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T20:45:10+00:00",
+  "generated_at": "2026-12-08T19:30:05+00:00",
   "attempts": [
     {
       "id": "cx-middelkerke-2026-me",
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -32
+          "days_until_race": -33
         }
       ]
     },
@@ -15,7 +15,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -29
+          "days_until_race": -30
         }
       ]
     },
@@ -24,7 +24,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -26
+          "days_until_race": -27
         }
       ]
     },
@@ -33,7 +33,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -23
+          "days_until_race": -24
         }
       ]
     },
@@ -42,7 +42,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -22
+          "days_until_race": -23
         }
       ]
     },
@@ -51,7 +51,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -15
+          "days_until_race": -16
         }
       ]
     },
@@ -60,7 +60,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -10
+          "days_until_race": -11
         }
       ]
     },
@@ -69,7 +69,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -8
+          "days_until_race": -9
         }
       ]
     },
@@ -86,8 +86,223 @@
       "id": "cx-glasgow-2026-me",
       "attempts": [
         {
-          "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/glasgow",
-          "status": "no_list_visible"
+          "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/588/588.pdf?t=1796726018",
+          "label": "Participants",
+          "status": "parser_needed",
+          "details": {
+            "parsed": 0,
+            "samples": [
+              "SUN 13 DEC 2026",
+              "Start time: 12:40",
+              "Entr",
+              "",
+              "Nr Name / Team NAT YOB WCS UCI",
+              "1 BRAND Lucinda NED 1989 10 1",
+              "WCh BALOISE VERZEKERINGEN - HET POETSBUREAU LIONS",
+              "2 ALVARADO Ceylin NED 1998 6 2",
+              "NCh FENIX-PREMIER TECH",
+              "",
+              "3 BAKKER Manon NED 1999 4 4",
+              "",
+              "4 BENTVELD Leonie NED 2004 13 10",
+              "PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CYCLING TEAM",
+              "5 BETSEMA Denise NED 1993 16 11",
+              "DE CEUSTER BOUWKRANEN",
+              "",
+              "6 VAN ANROOIJ Shirin NED 2002 11 12",
+              "7 WORST Annemarie NED 1995 38",
+              "BALOISE VERZEKERINGEN - HET POETSBUREAU LIONS",
+              "8 VAN EMPEL Fem NED 2002 14 98",
+              "SPECIALIZED TMRW",
+              "",
+              "9 MOS Anniek NED 2001 121",
+              "",
+              "10 * MOES Noï NED 2007 135",
+              "N",
+              "11 FOUQUENET Amandine FRA 2001 12 3",
+              "PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CYCLING TEAM",
+              "12 HURTELOUP Adèle FRA 2004 60",
+              "TEAM CX TPM",
+              "13 MCGILL Sidney CAN 1999 26 13",
+              "NCh",
+              "",
+              "14 SHEA Amelia USA 1990 122",
+              "15 * BOND Jorja USA 2006 508",
+              "CXD TREK BIKES",
+              "",
+              "Entries / Nations: 30 (6 Under 23 *) / 9",
+              "",
+              "",
+              "Legend:",
+              "NCh: National Champion WCL: World Cup Leader CCh: Continenta",
+              "YOB: Year of Birth S: Substitute *: Under 23",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "Timing and results provided by ChronoRace Report created TUE",
+              "CYCLO-CROSS",
+              "Women Elite",
+              "ries",
+              "",
+              "Nr Name / Team NAT YOB WCS UCI",
+              "16 BACKSTEDT Zoe GBR 2004 3 18",
+              "CANYON//SRAM",
+              "",
+              "17 CREES Xan GBR 2000 40",
+              "",
+              "18 FLYNN Anna GBR 2002 174",
+              "NCh HANDSLING ALBA DEVELOPMENT ROAD TEAM",
+              "",
+              "19 KAY Anna GBR 1999 194",
+              "",
+              "20 INGLIS Grace GBR 1996 245",
+              "",
+              "21 * INGLIS Hope GBR 2005 563",
+              "22 ZEMANOVÁ Kristýna CZE 2003 8 7",
+              "NCh CRELAN-CORENDON",
+              "23 BROUWERS Julie BEL 2002 15 17",
+              "Charles Liégeois CX Team",
+              "24 CASASOLA Sara ITA 1999 2 14",
+              "NCh CRELAN-CORENDON",
+              "25 BRAMATI Lucia ITA 2003 28 16",
+              "FAS AIRPORT SERVICES - GUERCIOTTI",
+              "26 GARIBOLDI Rebecca ITA 1996 29 25",
+              "DE CEUSTER BOUWKRANEN",
+              "27 * WHITESIDE Freya IRL 2005 177",
+              "NCh",
+              "",
+              "28 * WONG Esther IRL 2006 351",
+              "",
+              "29 * WALLACE Elena IRL 2005 468",
+              "",
+              "30 LALLY Roisin IRL 2003 515",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "l Champion NAT: Nation N: National Outfit UCI: UCI Rank",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "E 8 DEC 2026 11:17 Page 2/3"
+            ]
+          }
+        },
+        {
+          "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/610/610.pdf?t=1796726018",
+          "label": "Participants",
+          "status": "parser_needed",
+          "details": {
+            "parsed": 0,
+            "samples": [
+              "SUN 13 DEC 2026",
+              "Start time: 14:10",
+              "Entr",
+              "",
+              "Nr Name / Team NAT YOB WCS UCI",
+              "2 DEL GROSSO Tibor NED 2003 5 4",
+              "NCh ALPECIN-PREMIER TECH",
+              "3 NIEUWENHUIS Joris NED 1996 10 9",
+              "HEIZOMAT - CUBE",
+              "4 HENDRIKX Mees NED 2000 11 12",
+              "Team BOMBA JOIN",
+              "5 KAMP Ryan NED 2000 15 17",
+              "Team BOMBA JOIN",
+              "6 HAVERDINGS David NED 2004 27 29",
+              "ALPECIN-PREMIER TECH DEVELOPMENT TEAM",
+              "7 VAN LIEROP Danny NED 2003 13 32",
+              "HEIZOMAT - CUBE",
+              "",
+              "8 STORMS Miel NED 2002 184",
+              "",
+              "9 VANTHOURENHOUT Michael BEL 1993 2 5",
+              "PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CYCLING TEAM",
+              "10 WYSEURE Joran BEL 2001 3 7",
+              "CRELAN-CORENDON",
+              "11 KUYPERS Gerben BEL 2000 7 8",
+              "PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CYCLING TEAM",
+              "12 MICHELS Jente BEL 2003 6 14",
+              "ALPECIN-PREMIER TECH DEVELOPMENT TEAM",
+              "13 VERSTRYNGE Emiel BEL 2002 16",
+              "CRELAN-CORENDON",
+              "14 MEEUSSEN Witse BEL 2001 8 21",
+              "CRELAN-CORENDON",
+              "15 SWEECK Laurens BEL 1993 21 22",
+              "CRELAN-CORENDON",
+              "16 VANDENBERGHE Viktor BEL 2005 51",
+              "PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CYCLING TEAM",
+              "",
+              "S- 17 JANSSEN Wout BEL 2002 57",
+              "",
+              "",
+              "Entries / Nations: 31 / 11",
+              "",
+              "",
+              "Legend:",
+              "NCh: National Champion WCL: World Cup Leader CCh: Continenta",
+              "YOB: Year of Birth S: Substitute",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "Timing and results provided by ChronoRace Report created TUE",
+              "CYCLO-CROSS",
+              "Men Elite",
+              "ries",
+              "",
+              "Nr Name / Team NAT YOB WCS UCI",
+              "18 VAN DE PUTTE Victor BEL 2002 32 62",
+              "Charles Liégeois CX Team",
+              "19 BELLENS Jarno BEL 2000 24 131",
+              "BALOISE VERZEKERINGEN - HET POETSBUREAU LIONS",
+              "20 ANANIE Ugo FRA 2002 239",
+              "TEAM CX TPM",
+              "21 ORTS LLORET Felipe ESP 1995 12 6",
+              "NCh",
+              "22 KUHN Kevin SUI 1998 9 10",
+              "NCh HEIZOMAT - CUBE",
+              "23 VIEZZI Stefano ITA 2006 44",
+              "ALPECIN-PREMIER TECH DEVELOPMENT TEAM",
+              "24 MASON Cameron GBR 2000 4 13",
+              "NCh 777tv CX TEAM",
+              "25 MEIN Thomas GBR 1999 26 52",
+              "HOPE FACTORY RACING",
+              "",
+              "26 GIBSON Luke GBR 2006 596",
+              "",
+              "27 FREDERICK Ben USA 1989 94",
+              "",
+              "28 KING Carden USA 2005 162",
+              "",
+              "29 JUNGE Frederick USA 1996 242",
+              "",
+              "30 RISBERG David SWE 1999 69",
+              "NCh",
+              "",
+              "31 GROENENDAAL Bailey DEN 2003 28 36",
+              "",
+              "32 HARVEY Dean IRL 2003 127",
+              "NCh",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "l Champion NAT: Nation N: National Outfit UCI: UCI Rank",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "E 8 DEC 2026 11:17 Page 3/3"
+            ]
+          }
         }
       ]
     },
@@ -158,8 +373,8 @@
       "id": "cx-besancon-2026-me",
       "attempts": [
         {
-          "status": "monitoring_window_skipped",
-          "days_until_race": 22
+          "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/besancon-2",
+          "status": "no_list_visible"
         }
       ]
     },
@@ -168,7 +383,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 23
+          "days_until_race": 22
         }
       ]
     },
@@ -177,7 +392,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 25
+          "days_until_race": 24
         }
       ]
     },
@@ -186,7 +401,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 26
+          "days_until_race": 25
         }
       ]
     },
@@ -195,7 +410,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 27
+          "days_until_race": 26
         }
       ]
     },
@@ -204,7 +419,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 41
+          "days_until_race": 40
         }
       ]
     },
@@ -213,7 +428,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 47
+          "days_until_race": 46
         }
       ]
     },
@@ -222,7 +437,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 48
+          "days_until_race": 47
         }
       ]
     },
@@ -231,7 +446,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 55
+          "days_until_race": 54
         }
       ]
     }
