@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T17:56:44+00:00",
+  "generated_at": "2026-12-17T00:55:42+00:00",
   "attempts": [
     {
       "id": "cx-middelkerke-2026-me",
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -41
+          "days_until_race": -42
         }
       ]
     },
@@ -15,7 +15,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -38
+          "days_until_race": -39
         }
       ]
     },
@@ -24,7 +24,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -35
+          "days_until_race": -36
         }
       ]
     },
@@ -33,7 +33,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -32
+          "days_until_race": -33
         }
       ]
     },
@@ -42,7 +42,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -31
+          "days_until_race": -32
         }
       ]
     },
@@ -51,7 +51,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -24
+          "days_until_race": -25
         }
       ]
     },
@@ -60,7 +60,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -19
+          "days_until_race": -20
         }
       ]
     },
@@ -69,7 +69,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -17
+          "days_until_race": -18
         }
       ]
     },
@@ -78,7 +78,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -10
+          "days_until_race": -11
         }
       ]
     },
@@ -86,8 +86,8 @@
       "id": "cx-glasgow-2026-me",
       "attempts": [
         {
-          "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/glasgow",
-          "status": "no_list_visible"
+          "status": "monitoring_window_skipped",
+          "days_until_race": -4
         }
       ]
     },
@@ -983,7 +983,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 32
+          "days_until_race": 31
         }
       ]
     },
@@ -992,7 +992,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 38
+          "days_until_race": 37
         }
       ]
     },
@@ -1001,7 +1001,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 39
+          "days_until_race": 38
         }
       ]
     },
@@ -1010,7 +1010,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 46
+          "days_until_race": 45
         }
       ]
     }
