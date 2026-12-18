@@ -1,0 +1,462 @@
+[
+  {
+    "id": "figueira-champions-classic-2027",
+    "name": "Figueira Champions Classic",
+    "year": 2027,
+    "type": "one_day",
+    "discipline": "road",
+    "key": "figueira-champions-classic",
+    "pcs_slug": "figueira-champions-classic",
+    "pcs_mapping_years": [
+      2026
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": []
+  },
+  {
+    "id": "uae-tour-2027",
+    "name": "UAE Tour",
+    "year": 2027,
+    "type": "stage_race",
+    "discipline": "road",
+    "key": "uae-tour",
+    "pcs_slug": "uae-tour",
+    "pcs_mapping_years": [
+      2026,
+      2027
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": [
+      2026
+    ]
+  },
+  {
+    "id": "volta-ao-algarve-2027",
+    "name": "Volta ao Algarve",
+    "year": 2027,
+    "type": "stage_race",
+    "discipline": "road",
+    "key": "volta-ao-algarve",
+    "pcs_slug": "volta-ao-algarve",
+    "pcs_mapping_years": [
+      2026
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": []
+  },
+  {
+    "id": "omloop-het-nieuwsblad-2027",
+    "name": "Omloop Het Nieuwsblad",
+    "year": 2027,
+    "type": "one_day",
+    "discipline": "road",
+    "key": "omloop-het-nieuwsblad",
+    "pcs_slug": "omloop-het-nieuwsblad",
+    "pcs_mapping_years": [
+      2026,
+      2027
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": []
+  },
+  {
+    "id": "kuurne-brussel-kuurne-2027",
+    "name": "Kuurne–Brussels–Kuurne",
+    "year": 2027,
+    "type": "one_day",
+    "discipline": "road",
+    "key": "kuurne-brussel-kuurne",
+    "pcs_slug": "kuurne-brussel-kuurne",
+    "pcs_mapping_years": [
+      2026
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": []
+  },
+  {
+    "id": "strade-bianche-2027",
+    "name": "Strade Bianche",
+    "year": 2027,
+    "type": "one_day",
+    "discipline": "road",
+    "key": "strade-bianche",
+    "pcs_slug": "strade-bianche",
+    "pcs_mapping_years": [
+      2026,
+      2027
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": []
+  },
+  {
+    "id": "paris-nice-2027",
+    "name": "Paris–Nice",
+    "year": 2027,
+    "type": "stage_race",
+    "discipline": "road",
+    "key": "paris-nice",
+    "pcs_slug": "paris-nice",
+    "pcs_mapping_years": [
+      2026,
+      2027
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": []
+  },
+  {
+    "id": "tirreno-adriatico-2027",
+    "name": "Tirreno–Adriatico",
+    "year": 2027,
+    "type": "stage_race",
+    "discipline": "road",
+    "key": "tirreno-adriatico",
+    "pcs_slug": "tirreno-adriatico",
+    "pcs_mapping_years": [
+      2026,
+      2027
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": []
+  },
+  {
+    "id": "milano-sanremo-2027",
+    "name": "Milano–Sanremo",
+    "year": 2027,
+    "type": "one_day",
+    "discipline": "road",
+    "key": "milano-sanremo",
+    "pcs_slug": "milano-sanremo",
+    "pcs_mapping_years": [
+      2026,
+      2027
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": []
+  },
+  {
+    "id": "volta-a-catalunya-2027",
+    "name": "Volta a Catalunya",
+    "year": 2027,
+    "type": "stage_race",
+    "discipline": "road",
+    "key": "volta-a-catalunya",
+    "pcs_slug": "volta-a-catalunya",
+    "pcs_mapping_years": [
+      2026,
+      2027
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": []
+  },
+  {
+    "id": "e3-saxo-classic-2027",
+    "name": "E3 Saxo Classic",
+    "year": 2027,
+    "type": "one_day",
+    "discipline": "road",
+    "key": "e3-saxo-classic",
+    "pcs_slug": "e3-harelbeke",
+    "previous_pcs_slug": "e3-saxo-classic",
+    "pcs_mapping_years": [
+      2026,
+      2027
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": [
+      2026
+    ]
+  },
+  {
+    "id": "ronde-van-vlaanderen-2027",
+    "name": "Ronde van Vlaanderen",
+    "year": 2027,
+    "type": "one_day",
+    "discipline": "road",
+    "key": "ronde-van-vlaanderen",
+    "pcs_slug": "ronde-van-vlaanderen",
+    "pcs_mapping_years": [
+      2026,
+      2027
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": []
+  },
+  {
+    "id": "itzulia-basque-country-2027",
+    "name": "Itzulia Basque Country",
+    "year": 2027,
+    "type": "stage_race",
+    "discipline": "road",
+    "key": "itzulia-basque-country",
+    "pcs_slug": "itzulia-basque-country",
+    "pcs_mapping_years": [
+      2026,
+      2027
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": []
+  },
+  {
+    "id": "paris-roubaix-2027",
+    "name": "Paris–Roubaix",
+    "year": 2027,
+    "type": "one_day",
+    "discipline": "road",
+    "key": "paris-roubaix",
+    "pcs_slug": "paris-roubaix",
+    "pcs_mapping_years": [
+      2026,
+      2027
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": []
+  },
+  {
+    "id": "amstel-gold-race-2027",
+    "name": "Amstel Gold Race",
+    "year": 2027,
+    "type": "one_day",
+    "discipline": "road",
+    "key": "amstel-gold-race",
+    "pcs_slug": "amstel-gold-race",
+    "pcs_mapping_years": [
+      2026,
+      2027
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": []
+  },
+  {
+    "id": "la-fleche-wallonne-2027",
+    "name": "La Flèche Wallonne",
+    "year": 2027,
+    "type": "one_day",
+    "discipline": "road",
+    "key": "la-fleche-wallonne",
+    "pcs_slug": "la-fleche-wallonne",
+    "pcs_mapping_years": [
+      2026,
+      2027
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": [
+      2026
+    ]
+  },
+  {
+    "id": "liege-bastogne-liege-2027",
+    "name": "Liège–Bastogne–Liège",
+    "year": 2027,
+    "type": "one_day",
+    "discipline": "road",
+    "key": "liege-bastogne-liege",
+    "pcs_slug": "liege-bastogne-liege",
+    "pcs_mapping_years": [
+      2026,
+      2027
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": []
+  },
+  {
+    "id": "tour-de-romandie-2027",
+    "name": "Tour de Romandie",
+    "year": 2027,
+    "type": "stage_race",
+    "discipline": "road",
+    "key": "tour-de-romandie",
+    "pcs_slug": "tour-de-romandie",
+    "pcs_mapping_years": [
+      2026,
+      2027
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": []
+  },
+  {
+    "id": "giro-ditalia-2027",
+    "name": "Giro d’Italia",
+    "year": 2027,
+    "type": "grand_tour",
+    "discipline": "road",
+    "key": "giro-ditalia",
+    "pcs_slug": "giro-d-italia",
+    "previous_pcs_slug": "giro-ditalia",
+    "pcs_mapping_years": [
+      2026,
+      2027
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": [
+      2026
+    ]
+  },
+  {
+    "id": "tour-auvergne-rhone-alpes-2027",
+    "name": "Tour Auvergne–Rhône–Alpes (formerly Critérium du Dauphiné)",
+    "year": 2027,
+    "type": "stage_race",
+    "discipline": "road",
+    "key": "tour-auvergne-rhone-alpes",
+    "pcs_slug": "tour-auvergne-rhone-alpes",
+    "previous_pcs_slug": "dauphine",
+    "pcs_mapping_years": [
+      2026,
+      2027
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": [
+      2026
+    ],
+    "historical_pcs_slug": "dauphine",
+    "historical_before": 2026
+  },
+  {
+    "id": "tour-de-suisse-2027",
+    "name": "Tour de Suisse",
+    "year": 2027,
+    "type": "stage_race",
+    "discipline": "road",
+    "key": "tour-de-suisse",
+    "pcs_slug": "tour-de-suisse",
+    "pcs_mapping_years": [
+      2026,
+      2027
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": []
+  },
+  {
+    "id": "tour-de-france-2027",
+    "name": "Tour de France",
+    "year": 2027,
+    "type": "grand_tour",
+    "discipline": "road",
+    "key": "tour-de-france",
+    "pcs_slug": "tour-de-france",
+    "pcs_mapping_years": [
+      2027
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": []
+  },
+  {
+    "id": "clasica-san-sebastian-2027",
+    "name": "Donostia San Sebastián Klasikoa",
+    "year": 2027,
+    "type": "one_day",
+    "discipline": "road",
+    "key": "clasica-san-sebastian",
+    "pcs_slug": "san-sebastian",
+    "previous_pcs_slug": "clasica-san-sebastian",
+    "pcs_mapping_years": [
+      2026,
+      2027
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": [
+      2026
+    ]
+  },
+  {
+    "id": "tour-de-pologne-2027",
+    "name": "Tour de Pologne",
+    "year": 2027,
+    "type": "stage_race",
+    "discipline": "road",
+    "key": "tour-de-pologne",
+    "pcs_slug": "tour-de-pologne",
+    "pcs_mapping_years": [
+      2027
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": []
+  },
+  {
+    "id": "la-vuelta-2027",
+    "name": "La Vuelta",
+    "year": 2027,
+    "type": "grand_tour",
+    "discipline": "road",
+    "key": "la-vuelta",
+    "pcs_slug": "vuelta-a-espana",
+    "pcs_mapping_years": [
+      2027
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": []
+  },
+  {
+    "id": "gp-montreal-2027",
+    "name": "Grand Prix Cycliste de Montréal",
+    "year": 2027,
+    "type": "one_day",
+    "discipline": "road",
+    "key": "gp-montreal",
+    "pcs_slug": "gp-montreal",
+    "pcs_mapping_years": [
+      2027
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": []
+  },
+  {
+    "id": "worlds-men-elite-itt-2027",
+    "name": "UCI World Championships — Men Elite Individual Time Trial",
+    "year": 2027,
+    "type": "championship_tt",
+    "discipline": "road",
+    "key": "worlds-men-elite-itt",
+    "pcs_slug": "world-championship-itt",
+    "pcs_mapping_years": [
+      2026
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": []
+  },
+  {
+    "id": "worlds-men-elite-rr-2027",
+    "name": "UCI World Championships — Men Elite Road Race",
+    "year": 2027,
+    "type": "one_day",
+    "discipline": "road",
+    "key": "worlds-men-elite-rr",
+    "pcs_slug": "world-championship",
+    "pcs_mapping_years": [
+      2026
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": []
+  },
+  {
+    "id": "european-championships-me-rr-2027",
+    "name": "UEC European Championships — Men Elite Road Race",
+    "year": 2027,
+    "type": "one_day",
+    "discipline": "road",
+    "key": "european-championships-me-rr",
+    "pcs_slug": "uec-road-european-championships-me",
+    "previous_pcs_slug": "uec-road-european-championships",
+    "pcs_mapping_years": [
+      2026
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": [
+      2026
+    ]
+  },
+  {
+    "id": "il-lombardia-2027",
+    "name": "Il Lombardia",
+    "year": 2027,
+    "type": "one_day",
+    "discipline": "road",
+    "key": "il-lombardia",
+    "pcs_slug": "il-lombardia",
+    "pcs_mapping_years": [
+      2027
+    ],
+    "pcs_mapping_source": "PCS race calendar / championship category selector",
+    "pcs_live_startlist_years": []
+  }
+]
