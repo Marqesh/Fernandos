@@ -8,10 +8,14 @@
     "key": "figueira-champions-classic",
     "pcs_slug": "figueira-champions-classic",
     "pcs_mapping_years": [
-      2026
+      2026,
+      2027
     ],
     "pcs_mapping_source": "PCS race calendar / championship category selector",
-    "pcs_live_startlist_years": []
+    "pcs_live_startlist_years": [],
+    "pcs_edition_url": "https://www.procyclingstats.com/race/figueira-champions-classic-2027-figueira-champions-classic",
+    "pcs_edition_url_source": "user_corrected_2026-12-18",
+    "pcs_edition_status": "user_supplied_url_pending_live_check"
   },
   {
     "id": "uae-tour-2027",
@@ -39,10 +43,14 @@
     "key": "volta-ao-algarve",
     "pcs_slug": "volta-ao-algarve",
     "pcs_mapping_years": [
-      2026
+      2026,
+      2027
     ],
     "pcs_mapping_source": "PCS race calendar / championship category selector",
-    "pcs_live_startlist_years": []
+    "pcs_live_startlist_years": [],
+    "pcs_edition_url": "https://www.procyclingstats.com/race/volta-ao-algarve-2027-volta-ao-algarve",
+    "pcs_edition_url_source": "user_corrected_2026-12-18",
+    "pcs_edition_status": "user_supplied_url_pending_live_check"
   },
   {
     "id": "omloop-het-nieuwsblad-2027",
@@ -412,7 +420,10 @@
       2026
     ],
     "pcs_mapping_source": "PCS race calendar / championship category selector",
-    "pcs_live_startlist_years": []
+    "pcs_live_startlist_years": [],
+    "pcs_edition_status": "awaiting_2027_edition_publication",
+    "pcs_edition_url": null,
+    "pcs_hold_until_discovered": true
   },
   {
     "id": "worlds-men-elite-rr-2027",
@@ -426,7 +437,10 @@
       2026
     ],
     "pcs_mapping_source": "PCS race calendar / championship category selector",
-    "pcs_live_startlist_years": []
+    "pcs_live_startlist_years": [],
+    "pcs_edition_status": "awaiting_2027_edition_publication",
+    "pcs_edition_url": null,
+    "pcs_hold_until_discovered": true
   },
   {
     "id": "european-championships-me-rr-2027",
@@ -443,7 +457,10 @@
     "pcs_mapping_source": "PCS race calendar / championship category selector",
     "pcs_live_startlist_years": [
       2026
-    ]
+    ],
+    "pcs_edition_status": "awaiting_2027_edition_publication",
+    "pcs_edition_url": null,
+    "pcs_hold_until_discovered": true
   },
   {
     "id": "il-lombardia-2027",
