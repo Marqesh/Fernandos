@@ -3,6 +3,34 @@
   "season": 2027,
   "races": [
     {
+      "id": "figueira-champions-classic-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/figueira-champions-classic-2027-figueira-champions-classic/startlist",
+        "page_heading": "2027 » Figueira Champions Classic (1.Pro) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 1,
+        "teams": [
+          {
+            "name": "UAE Team Emirates - XRG (WT)",
+            "riders": [
+              {
+                "name": "ALMEIDA João",
+                "pcs_id": "joao-almeida"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/figueira-champions-classic-2027-figueira-champions-classic",
+        "start_date": "2027-02-13",
+        "end_date": "2027-02-13",
+        "stages": []
+      }
+    },
+    {
       "id": "uae-tour-2027",
       "year": 2027,
       "startlist": {
@@ -16,7 +44,8 @@
             "name": "NSN Cycling Team (WT)",
             "riders": [
               {
-                "name": "VERNON Ethan"
+                "name": "VERNON Ethan",
+                "pcs_id": "ethan-vernon"
               }
             ]
           },
@@ -24,10 +53,12 @@
             "name": "UAE Team Emirates - XRG (WT)",
             "riders": [
               {
-                "name": "DEL TORO Isaac"
+                "name": "DEL TORO Isaac",
+                "pcs_id": "isaac-del-toro"
               },
               {
-                "name": "POGAČAR Tadej"
+                "name": "POGAČAR Tadej",
+                "pcs_id": "tadej-pogacar"
               }
             ]
           },
@@ -35,16 +66,20 @@
             "name": "Red Bull - BORA - hansgrohe (WT)",
             "riders": [
               {
-                "name": "MARIT Arne"
+                "name": "MARIT Arne",
+                "pcs_id": "arne-marit"
               },
               {
-                "name": "MAGAGNOTTI Alessio"
+                "name": "MAGAGNOTTI Alessio",
+                "pcs_id": "alessio-magagnotti"
               },
               {
-                "name": "VAN POPPEL Danny"
+                "name": "VAN POPPEL Danny",
+                "pcs_id": "danny-van-poppel"
               },
               {
-                "name": "FINN Lorenzo Mark"
+                "name": "FINN Lorenzo Mark",
+                "pcs_id": "lorenzo-finn"
               }
             ]
           },
@@ -56,7 +91,8 @@
             "name": "XDS Astana Team (WT)",
             "riders": [
               {
-                "name": "BERRADE Urko"
+                "name": "BERRADE Urko",
+                "pcs_id": "urko-berrade-fernandez"
               }
             ]
           },
@@ -64,16 +100,20 @@
             "name": "Lidl - Trek (WT)",
             "riders": [
               {
-                "name": "VERONA Carlos"
+                "name": "VERONA Carlos",
+                "pcs_id": "carlos-verona"
               },
               {
-                "name": "GEE-WEST Derek"
+                "name": "GEE-WEST Derek",
+                "pcs_id": "derek-gee"
               },
               {
-                "name": "MEEUS Jordi"
+                "name": "MEEUS Jordi",
+                "pcs_id": "jordi-meeus"
               },
               {
-                "name": "MILAN Jonathan"
+                "name": "MILAN Jonathan",
+                "pcs_id": "jonathan-milan"
               }
             ]
           },
@@ -81,16 +121,20 @@
             "name": "Decathlon CMA CGM Team (WT)",
             "riders": [
               {
-                "name": "HOOLE Daan"
+                "name": "HOOLE Daan",
+                "pcs_id": "daan-hoole"
               },
               {
-                "name": "BISSEGGER Stefan"
+                "name": "BISSEGGER Stefan",
+                "pcs_id": "stefan-bissegger"
               },
               {
-                "name": "RICCITELLO Matthew"
+                "name": "RICCITELLO Matthew",
+                "pcs_id": "matthew-riccitello"
               },
               {
-                "name": "KOOIJ Olav"
+                "name": "KOOIJ Olav",
+                "pcs_id": "olav-kooij"
               }
             ]
           },
@@ -98,10 +142,12 @@
             "name": "Tudor Pro Cycling Team (PRT)",
             "riders": [
               {
-                "name": "DE KLEIJN Arvid"
+                "name": "DE KLEIJN Arvid",
+                "pcs_id": "arvid-de-kleijn"
               },
               {
-                "name": "RONDEL Mathys"
+                "name": "RONDEL Mathys",
+                "pcs_id": "mathys-rondel"
               }
             ]
           }
@@ -138,6 +184,107 @@
           },
           {
             "number": 7,
+            "date": "2027-02-21"
+          }
+        ]
+      }
+    },
+    {
+      "id": "volta-ao-algarve-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/volta-ao-algarve-2027-volta-ao-algarve/startlist",
+        "page_heading": "2027 » Volta ao Algarve em Bicicleta (2.Pro) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 9,
+        "teams": [
+          {
+            "name": "Pinarello Q36.5 Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "PIDCOCK Tom",
+                "pcs_id": "tom-pidcock"
+              }
+            ]
+          },
+          {
+            "name": "Uno-X Mobility (WT)",
+            "riders": [
+              {
+                "name": "EGHOLM Kristian",
+                "pcs_id": "kristian-egholm1"
+              },
+              {
+                "name": "WÆRENSKJOLD Søren",
+                "pcs_id": "soren-waerenskjold"
+              }
+            ]
+          },
+          {
+            "name": "Decathlon CMA CGM Team (WT)",
+            "riders": [
+              {
+                "name": "SEIXAS Paul",
+                "pcs_id": "paul-seixas"
+              },
+              {
+                "name": "BENOOT Tiesj",
+                "pcs_id": "tiesj-benoot"
+              },
+              {
+                "name": "ANDRESEN Tobias Lund",
+                "pcs_id": "tobias-lund-andresen"
+              },
+              {
+                "name": "SIVAKOV Pavel",
+                "pcs_id": "pavel-sivakov"
+              }
+            ]
+          },
+          {
+            "name": "UAE Team Emirates - XRG (WT)",
+            "riders": [
+              {
+                "name": "ALMEIDA João",
+                "pcs_id": "joao-almeida"
+              }
+            ]
+          },
+          {
+            "name": "Lidl - Trek (WT)",
+            "riders": [
+              {
+                "name": "KRAGH ANDERSEN Søren",
+                "pcs_id": "soren-kragh-andersen"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/volta-ao-algarve-2027-volta-ao-algarve",
+        "start_date": "2027-02-17",
+        "end_date": "2027-02-21",
+        "stages": [
+          {
+            "number": 1,
+            "date": "2027-02-17"
+          },
+          {
+            "number": 2,
+            "date": "2027-02-18"
+          },
+          {
+            "number": 3,
+            "date": "2027-02-19"
+          },
+          {
+            "number": 4,
+            "date": "2027-02-20"
+          },
+          {
+            "number": 5,
             "date": "2027-02-21"
           }
         ]

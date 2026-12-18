@@ -1,0 +1,39 @@
+{
+  "checked_at": "2026-12-18",
+  "run_mode": "manual_inline_automation",
+  "races": [
+    {
+      "id": "figueira-champions-classic-2027",
+      "requested_edition_url": "https://www.procyclingstats.com/race/figueira-champions-classic-2027-figueira-champions-classic",
+      "observed_edition_url": "https://www.procyclingstats.com/race/figueira-champions-classic-2027-figueira-champions-classic",
+      "startlist_url": "https://www.procyclingstats.com/race/figueira-champions-classic-2027-figueira-champions-classic/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/figueira-champions-classic-2027-figueira-champions-classic/startlist",
+      "count": 1,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "uae-tour-2027",
+      "requested_edition_url": "https://www.procyclingstats.com/race/uae-tour-2027/results",
+      "observed_edition_url": "https://www.procyclingstats.com/race/uae-tour-2027/results",
+      "startlist_url": "https://www.procyclingstats.com/race/uae-tour-2027/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/uae-tour-2027/startlist",
+      "count": 18,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "volta-ao-algarve-2027",
+      "requested_edition_url": "https://www.procyclingstats.com/race/volta-ao-algarve-2027-volta-ao-algarve",
+      "observed_edition_url": "https://www.procyclingstats.com/race/volta-ao-algarve-2027-volta-ao-algarve",
+      "startlist_url": "https://www.procyclingstats.com/race/volta-ao-algarve-2027-volta-ao-algarve/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/volta-ao-algarve-2027-volta-ao-algarve/startlist",
+      "count": 9,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    }
+  ],
+  "championships": "pending_2027_links",
+  "remaining_road_scope": "27 not checked in this pilot (3 pending championships)",
+  "notes": "Inline run, not evidence of scheduled unattended browser access."
+}
