@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "season": 2027,
+  "races": [
+    {
+      "id": "uae-tour-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/uae-tour-2027/startlist",
+        "page_heading": "2027 » 9th UAE Tour (2.UWT) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 18,
+        "teams": [
+          {
+            "name": "NSN Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "VERNON Ethan"
+              }
+            ]
+          },
+          {
+            "name": "UAE Team Emirates - XRG (WT)",
+            "riders": [
+              {
+                "name": "DEL TORO Isaac"
+              },
+              {
+                "name": "POGAČAR Tadej"
+              }
+            ]
+          },
+          {
+            "name": "Red Bull - BORA - hansgrohe (WT)",
+            "riders": [
+              {
+                "name": "MARIT Arne"
+              },
+              {
+                "name": "MAGAGNOTTI Alessio"
+              },
+              {
+                "name": "VAN POPPEL Danny"
+              },
+              {
+                "name": "FINN Lorenzo Mark"
+              }
+            ]
+          },
+          {
+            "name": "EF Education - EasyPost (WT)",
+            "riders": []
+          },
+          {
+            "name": "XDS Astana Team (WT)",
+            "riders": [
+              {
+                "name": "BERRADE Urko"
+              }
+            ]
+          },
+          {
+            "name": "Lidl - Trek (WT)",
+            "riders": [
+              {
+                "name": "VERONA Carlos"
+              },
+              {
+                "name": "GEE-WEST Derek"
+              },
+              {
+                "name": "MEEUS Jordi"
+              },
+              {
+                "name": "MILAN Jonathan"
+              }
+            ]
+          },
+          {
+            "name": "Decathlon CMA CGM Team (WT)",
+            "riders": [
+              {
+                "name": "HOOLE Daan"
+              },
+              {
+                "name": "BISSEGGER Stefan"
+              },
+              {
+                "name": "RICCITELLO Matthew"
+              },
+              {
+                "name": "KOOIJ Olav"
+              }
+            ]
+          },
+          {
+            "name": "Tudor Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "DE KLEIJN Arvid"
+              },
+              {
+                "name": "RONDEL Mathys"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/uae-tour-2027/results",
+        "start_date": "2027-02-15",
+        "end_date": "2027-02-21",
+        "stages": [
+          {
+            "number": 1,
+            "date": "2027-02-15"
+          },
+          {
+            "number": 2,
+            "date": "2027-02-16"
+          },
+          {
+            "number": 3,
+            "date": "2027-02-17"
+          },
+          {
+            "number": 4,
+            "date": "2027-02-18"
+          },
+          {
+            "number": 5,
+            "date": "2027-02-19"
+          },
+          {
+            "number": 6,
+            "date": "2027-02-20"
+          },
+          {
+            "number": 7,
+            "date": "2027-02-21"
+          }
+        ]
+      }
+    }
+  ]
+}
