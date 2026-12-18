@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T22:47:38+00:00",
+  "generated_at": "2026-12-18T13:50:02+00:00",
   "attempts": [
     {
       "id": "cx-middelkerke-2026-me",
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -42
+          "days_until_race": -43
         }
       ]
     },
@@ -15,7 +15,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -39
+          "days_until_race": -40
         }
       ]
     },
@@ -24,7 +24,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -36
+          "days_until_race": -37
         }
       ]
     },
@@ -33,7 +33,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -33
+          "days_until_race": -34
         }
       ]
     },
@@ -42,7 +42,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -32
+          "days_until_race": -33
         }
       ]
     },
@@ -51,7 +51,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -25
+          "days_until_race": -26
         }
       ]
     },
@@ -60,7 +60,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -20
+          "days_until_race": -21
         }
       ]
     },
@@ -69,7 +69,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -18
+          "days_until_race": -19
         }
       ]
     },
@@ -78,7 +78,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -11
+          "days_until_race": -12
         }
       ]
     },
@@ -87,7 +87,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -4
+          "days_until_race": -5
         }
       ]
     },
@@ -983,7 +983,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 31
+          "days_until_race": 30
         }
       ]
     },
@@ -992,7 +992,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 37
+          "days_until_race": 36
         }
       ]
     },
@@ -1001,7 +1001,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 38
+          "days_until_race": 37
         }
       ]
     },
@@ -1010,7 +1010,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 45
+          "days_until_race": 44
         }
       ]
     }
