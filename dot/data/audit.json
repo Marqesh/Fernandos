@@ -1,6 +1,6 @@
 {
   "checked_at": "2026-12-18",
-  "run_mode": "manual_inline_automation",
+  "run_mode": "manual_full_season_sweep",
   "races": [
     {
       "id": "figueira-champions-classic-2027",
@@ -31,9 +31,237 @@
       "count": 9,
       "status": "preliminary",
       "results": "not_yet_published"
+    },
+    {
+      "id": "omloop-het-nieuwsblad-2027",
+      "startlist_url": "https://www.procyclingstats.com/race/omloop-het-nieuwsblad/2027/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/omloop-het-nieuwsblad/2027/startlist",
+      "observed_edition_url": "https://www.procyclingstats.com/race/omloop-het-nieuwsblad-2027-result/results",
+      "count": 19,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "kuurne-brussel-kuurne-2027",
+      "startlist_url": "https://www.procyclingstats.com/race/kuurne-brussel-kuurne/2027/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/kuurne-brussel-kuurne/2027/startlist",
+      "observed_edition_url": "https://www.procyclingstats.com/race/kuurne-brussel-kuurne-2027-result/results",
+      "count": 16,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "strade-bianche-2027",
+      "startlist_url": "https://www.procyclingstats.com/race/strade-bianche/2027/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/strade-bianche/2027/startlist",
+      "observed_edition_url": "https://www.procyclingstats.com/race/strade-bianche-2027/results",
+      "count": 15,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "paris-nice-2027",
+      "startlist_url": "https://www.procyclingstats.com/race/paris-nice/2027/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/paris-nice/2027/startlist",
+      "observed_edition_url": "https://www.procyclingstats.com/race/paris-nice-2027-gc/results",
+      "count": 22,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "tirreno-adriatico-2027",
+      "startlist_url": "https://www.procyclingstats.com/race/tirreno-adriatico/2027/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/tirreno-adriatico/2027/startlist",
+      "observed_edition_url": "https://www.procyclingstats.com/race/tirreno-adriatico-2027-gc/results",
+      "count": 22,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "milano-sanremo-2027",
+      "startlist_url": "https://www.procyclingstats.com/race/milano-sanremo/2027/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/milano-sanremo/2027/startlist",
+      "observed_edition_url": "https://www.procyclingstats.com/race/milano-sanremo-2027-result/results",
+      "count": 14,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "volta-a-catalunya-2027",
+      "startlist_url": "https://www.procyclingstats.com/race/volta-a-catalunya/2027/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/volta-a-catalunya/2027/startlist",
+      "observed_edition_url": "https://www.procyclingstats.com/race/volta-a-catalunya-2027-gc/results",
+      "count": 21,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "e3-saxo-classic-2027",
+      "startlist_url": "https://www.procyclingstats.com/race/e3-harelbeke/2027/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/e3-harelbeke/2027/startlist",
+      "observed_edition_url": "https://www.procyclingstats.com/race/e3-harelbeke-2027-result/results",
+      "count": 14,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "ronde-van-vlaanderen-2027",
+      "startlist_url": "https://www.procyclingstats.com/race/ronde-van-vlaanderen/2027/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/ronde-van-vlaanderen/2027/startlist",
+      "observed_edition_url": "https://www.procyclingstats.com/race/ronde-van-vlaanderen-2027-result/results",
+      "count": 19,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "itzulia-basque-country-2027",
+      "startlist_url": "https://www.procyclingstats.com/race/itzulia-basque-country/2027/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/itzulia-basque-country/2027/startlist",
+      "observed_edition_url": "https://www.procyclingstats.com/race/itzulia-basque-country-2027-gc/results",
+      "count": 10,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "paris-roubaix-2027",
+      "startlist_url": "https://www.procyclingstats.com/race/paris-roubaix/2027/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/paris-roubaix/2027/startlist",
+      "observed_edition_url": "https://www.procyclingstats.com/race/paris-roubaix-2027-result/results",
+      "count": 16,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "amstel-gold-race-2027",
+      "startlist_url": "https://www.procyclingstats.com/race/amstel-gold-race/2027/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/amstel-gold-race/2027/startlist",
+      "observed_edition_url": "https://www.procyclingstats.com/race/amstel-gold-race-2027-result/results",
+      "count": 19,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "la-fleche-wallonne-2027",
+      "startlist_url": "https://www.procyclingstats.com/race/la-fleche-wallonne/2027/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/la-fleche-wallonne/2027/startlist",
+      "observed_edition_url": "https://www.procyclingstats.com/race/la-fleche-wallonne-2027-result/results",
+      "count": 21,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "liege-bastogne-liege-2027",
+      "startlist_url": "https://www.procyclingstats.com/race/liege-bastogne-liege/2027/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/liege-bastogne-liege/2027/startlist",
+      "observed_edition_url": "https://www.procyclingstats.com/race/liege-bastogne-liege-2027-result/results",
+      "count": 22,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "tour-de-romandie-2027",
+      "startlist_url": "https://www.procyclingstats.com/race/tour-de-romandie/2027/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/tour-de-romandie/2027/startlist",
+      "observed_edition_url": "https://www.procyclingstats.com/race/tour-de-romandie-2027-gc/results",
+      "count": 10,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "giro-ditalia-2027",
+      "startlist_url": "https://www.procyclingstats.com/race/giro-d-italia/2027/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/giro-d-italia/2027/startlist",
+      "observed_edition_url": "https://www.procyclingstats.com/race/giro-d-italia-2027-gc/results",
+      "count": 37,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "tour-auvergne-rhone-alpes-2027",
+      "startlist_url": "https://www.procyclingstats.com/race/tour-auvergne-rhone-alpes/2027/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/tour-auvergne-rhone-alpes/2027/startlist",
+      "observed_edition_url": "https://www.procyclingstats.com/race/tour-auvergne-rhone-alpes-2027-gc/results",
+      "count": 10,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "tour-de-suisse-2027",
+      "startlist_url": "https://www.procyclingstats.com/race/tour-de-suisse/2027/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/tour-de-suisse/2027/startlist",
+      "observed_edition_url": "https://www.procyclingstats.com/race/tour-de-suisse-2027-gc/results",
+      "count": 12,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "tour-de-france-2027",
+      "startlist_url": "https://www.procyclingstats.com/race/tour-de-france/2027/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/tour-de-france/2027/startlist",
+      "observed_edition_url": "https://www.procyclingstats.com/race/tour-de-france-2027/results",
+      "count": 43,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "clasica-san-sebastian-2027",
+      "startlist_url": "https://www.procyclingstats.com/race/san-sebastian/2027/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/san-sebastian/2027/startlist",
+      "observed_edition_url": "https://www.procyclingstats.com/race/san-sebastian-2027-result/results",
+      "count": 3,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "tour-de-pologne-2027",
+      "startlist_url": "https://www.procyclingstats.com/race/tour-de-pologne/2027/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/tour-de-pologne/2027/startlist",
+      "observed_edition_url": "https://www.procyclingstats.com/race/tour-de-pologne-2027-gc/results",
+      "count": 3,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "la-vuelta-2027",
+      "startlist_url": "https://www.procyclingstats.com/race/vuelta-a-espana/2027/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/vuelta-a-espana/2027/startlist",
+      "observed_edition_url": "https://www.procyclingstats.com/race/vuelta-a-espana-2027-gc/results",
+      "count": 15,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "gp-montreal-2027",
+      "startlist_url": "https://www.procyclingstats.com/race/gp-montreal/2027/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/gp-montreal/2027/startlist",
+      "observed_edition_url": "https://www.procyclingstats.com/race/gp-montreal-2027-result/results",
+      "count": 2,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "il-lombardia-2027",
+      "startlist_url": "https://www.procyclingstats.com/race/il-lombardia/2027/startlist",
+      "observed_startlist_url": "https://www.procyclingstats.com/race/il-lombardia/2027/startlist",
+      "observed_edition_url": "https://www.procyclingstats.com/race/il-lombardia-2027-result/results",
+      "count": 6,
+      "status": "preliminary",
+      "results": "not_yet_published"
+    },
+    {
+      "id": "worlds-men-elite-itt-2027",
+      "status": "deferred_edition_not_discovered"
+    },
+    {
+      "id": "worlds-men-elite-rr-2027",
+      "status": "deferred_edition_not_discovered"
+    },
+    {
+      "id": "european-championships-me-rr-2027",
+      "status": "deferred_edition_not_discovered"
     }
   ],
   "championships": "pending_2027_links",
-  "remaining_road_scope": "27 not checked in this pilot (3 pending championships)",
-  "notes": "Inline run, not evidence of scheduled unattended browser access."
+  "remaining_road_scope": "3 championships deferred; all 27 other races checked; first 3 checked on earlier same-day pilot",
+  "notes": "Manual live sweep, not unattended. Dates are PCS-reported, not organizer-verified. Stage dates preserved; no final results were available. Prologue recorded as stage number 0."
 }

@@ -289,6 +289,3489 @@
           }
         ]
       }
+    },
+    {
+      "id": "omloop-het-nieuwsblad-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/omloop-het-nieuwsblad/2027/startlist",
+        "page_heading": "2027 » 82nd Omloop Nieuwsblad ME (1.UWT) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 19,
+        "teams": [
+          {
+            "name": "UAE Team Emirates - XRG (WT)",
+            "riders": []
+          },
+          {
+            "name": "Red Bull - BORA - hansgrohe (WT)",
+            "riders": [
+              {
+                "name": "VAN DIJKE Tim",
+                "pcs_id": "tim-van-dijke"
+              },
+              {
+                "name": "VAN DIJKE Mick",
+                "pcs_id": "mick-van-dijke"
+              },
+              {
+                "name": "VERMEERSCH Gianni",
+                "pcs_id": "gianni-vermeersch"
+              },
+              {
+                "name": "EVENEPOEL Remco",
+                "pcs_id": "remco-evenepoel"
+              }
+            ]
+          },
+          {
+            "name": "Netcompany INEOS (WT)",
+            "riders": []
+          },
+          {
+            "name": "Uno-X Mobility (WT)",
+            "riders": [
+              {
+                "name": "ABRAHAMSEN Jonas",
+                "pcs_id": "jonas-abrahamsen"
+              },
+              {
+                "name": "WÆRENSKJOLD Søren",
+                "pcs_id": "soren-waerenskjold"
+              }
+            ]
+          },
+          {
+            "name": "Soudal Safety Jogger  (WT)",
+            "riders": []
+          },
+          {
+            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "LAPORTE Christophe",
+                "pcs_id": "christophe-laporte"
+              },
+              {
+                "name": "BRENNAN Matthew",
+                "pcs_id": "matthew-brennan"
+              }
+            ]
+          },
+          {
+            "name": "Team Picnic PostNL (PRT)",
+            "riders": []
+          },
+          {
+            "name": "NSN Cycling Team (WT)",
+            "riders": []
+          },
+          {
+            "name": "Lidl - Trek (WT)",
+            "riders": [
+              {
+                "name": "KRAGH ANDERSEN Søren",
+                "pcs_id": "soren-kragh-andersen"
+              },
+              {
+                "name": "THEUNS Edward",
+                "pcs_id": "edward-theuns"
+              },
+              {
+                "name": "MEEUS Jordi",
+                "pcs_id": "jordi-meeus"
+              },
+              {
+                "name": "SUNEKÆR NORSGAARD Mathias",
+                "pcs_id": "mathias-norsgaard"
+              }
+            ]
+          },
+          {
+            "name": "Bahrain Victorious (WT)",
+            "riders": []
+          },
+          {
+            "name": "EF Education - EasyPost (WT)",
+            "riders": []
+          },
+          {
+            "name": "Team Jayco GreenEdge (WT)",
+            "riders": []
+          },
+          {
+            "name": "Decathlon CMA CGM Team (WT)",
+            "riders": [
+              {
+                "name": "HOOLE Daan",
+                "pcs_id": "daan-hoole"
+              },
+              {
+                "name": "LAPEIRA Paul",
+                "pcs_id": "paul-lapeira"
+              },
+              {
+                "name": "ANDRESEN Tobias Lund",
+                "pcs_id": "tobias-lund-andresen"
+              },
+              {
+                "name": "BENOOT Tiesj",
+                "pcs_id": "tiesj-benoot"
+              }
+            ]
+          },
+          {
+            "name": "Alpecin - Premier Tech (WT)",
+            "riders": []
+          },
+          {
+            "name": "Groupama - FDJ United (WT)",
+            "riders": []
+          },
+          {
+            "name": "Lotto Intermarché (WT)",
+            "riders": []
+          },
+          {
+            "name": "XDS Astana Team (WT)",
+            "riders": []
+          },
+          {
+            "name": "Movistar Team (WT)",
+            "riders": []
+          },
+          {
+            "name": "Tudor Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "DE LIE Arnaud",
+                "pcs_id": "arnaud-de-lie"
+              },
+              {
+                "name": "PLUIMERS Rick",
+                "pcs_id": "rick-pluimers"
+              },
+              {
+                "name": "TRENTIN Matteo",
+                "pcs_id": "matteo-trentin"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/omloop-het-nieuwsblad-2027-result/results",
+        "start_date": "2027-02-27",
+        "end_date": "2027-02-27",
+        "stages": []
+      }
+    },
+    {
+      "id": "kuurne-brussel-kuurne-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/kuurne-brussel-kuurne/2027/startlist",
+        "page_heading": "2027 » 79th Kuurne - Brussel - Kuurne (1.Pro) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 16,
+        "teams": [
+          {
+            "name": "UAE Team Emirates - XRG (WT)",
+            "riders": []
+          },
+          {
+            "name": "Decathlon CMA CGM Team (WT)",
+            "riders": [
+              {
+                "name": "BENOOT Tiesj",
+                "pcs_id": "tiesj-benoot"
+              },
+              {
+                "name": "ANDRESEN Tobias Lund",
+                "pcs_id": "tobias-lund-andresen"
+              },
+              {
+                "name": "LAPEIRA Paul",
+                "pcs_id": "paul-lapeira"
+              },
+              {
+                "name": "HOOLE Daan",
+                "pcs_id": "daan-hoole"
+              }
+            ]
+          },
+          {
+            "name": "Uno-X Mobility (WT)",
+            "riders": [
+              {
+                "name": "WÆRENSKJOLD Søren",
+                "pcs_id": "soren-waerenskjold"
+              }
+            ]
+          },
+          {
+            "name": "EF Education - EasyPost (WT)",
+            "riders": []
+          },
+          {
+            "name": "Lidl - Trek (WT)",
+            "riders": [
+              {
+                "name": "SUNEKÆR NORSGAARD Mathias",
+                "pcs_id": "mathias-norsgaard"
+              },
+              {
+                "name": "MEEUS Jordi",
+                "pcs_id": "jordi-meeus"
+              }
+            ]
+          },
+          {
+            "name": "Tudor Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "TRENTIN Matteo",
+                "pcs_id": "matteo-trentin"
+              },
+              {
+                "name": "PLUIMERS Rick",
+                "pcs_id": "rick-pluimers"
+              },
+              {
+                "name": "ZIJLAARD Maikel",
+                "pcs_id": "maikel-zijlaard"
+              },
+              {
+                "name": "GROVES Kaden",
+                "pcs_id": "kaden-groves"
+              },
+              {
+                "name": "DE KLEIJN Arvid",
+                "pcs_id": "arvid-de-kleijn"
+              }
+            ]
+          },
+          {
+            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "BRENNAN Matthew",
+                "pcs_id": "matthew-brennan"
+              },
+              {
+                "name": "VAN KERCKHOVE Matisse",
+                "pcs_id": "matisse-van-kerckhove"
+              },
+              {
+                "name": "LAPORTE Christophe",
+                "pcs_id": "christophe-laporte"
+              }
+            ]
+          },
+          {
+            "name": "Groupama - FDJ United (WT)",
+            "riders": [
+              {
+                "name": "JEANNIÈRE Emilien",
+                "pcs_id": "emilien-jeanniere"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/kuurne-brussel-kuurne-2027-result/results",
+        "start_date": "2027-02-28",
+        "end_date": "2027-02-28",
+        "stages": []
+      }
+    },
+    {
+      "id": "strade-bianche-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/strade-bianche/2027/startlist",
+        "page_heading": "2027 » 21st Strade Bianche (1.UWT) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 15,
+        "teams": [
+          {
+            "name": "UAE Team Emirates - XRG (WT)",
+            "riders": []
+          },
+          {
+            "name": "Decathlon CMA CGM Team (WT)",
+            "riders": [
+              {
+                "name": "SEIXAS Paul",
+                "pcs_id": "paul-seixas"
+              }
+            ]
+          },
+          {
+            "name": "Red Bull - BORA - hansgrohe (WT)",
+            "riders": [
+              {
+                "name": "VAN GILS Maxim",
+                "pcs_id": "maxim-van-gils"
+              },
+              {
+                "name": "BOICHIS Adrien",
+                "pcs_id": "adrien-boichis"
+              },
+              {
+                "name": "PELLIZZARI Giulio",
+                "pcs_id": "giulio-pellizzari"
+              },
+              {
+                "name": "VERMEERSCH Gianni",
+                "pcs_id": "gianni-vermeersch"
+              }
+            ]
+          },
+          {
+            "name": "Groupama - FDJ United (WT)",
+            "riders": [
+              {
+                "name": "GRÉGOIRE Romain",
+                "pcs_id": "romain-gregoire"
+              }
+            ]
+          },
+          {
+            "name": "Uno-X Mobility (WT)",
+            "riders": [
+              {
+                "name": "KRON Andreas",
+                "pcs_id": "andreas-kron"
+              },
+              {
+                "name": "ABRAHAMSEN Jonas",
+                "pcs_id": "jonas-abrahamsen"
+              }
+            ]
+          },
+          {
+            "name": "Pinarello Q36.5 Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "PIDCOCK Tom",
+                "pcs_id": "tom-pidcock"
+              }
+            ]
+          },
+          {
+            "name": "EF Education - EasyPost (WT)",
+            "riders": []
+          },
+          {
+            "name": "Lidl - Trek (WT)",
+            "riders": [
+              {
+                "name": "WITHEN PHILIPSEN Albert",
+                "pcs_id": "albert-withen-philipsen"
+              },
+              {
+                "name": "KRAGH ANDERSEN Søren",
+                "pcs_id": "soren-kragh-andersen"
+              }
+            ]
+          },
+          {
+            "name": "Tudor Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "HIRSCHI Marc",
+                "pcs_id": "marc-hirschi"
+              }
+            ]
+          },
+          {
+            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "VAN AERT Wout",
+                "pcs_id": "wout-van-aert"
+              },
+              {
+                "name": "VAN KERCKHOVE Matisse",
+                "pcs_id": "matisse-van-kerckhove"
+              },
+              {
+                "name": "BARRÉ Louis",
+                "pcs_id": "louis-barre"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/strade-bianche-2027/results",
+        "start_date": "2027-03-06",
+        "end_date": "2027-03-06",
+        "stages": []
+      }
+    },
+    {
+      "id": "paris-nice-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/paris-nice/2027/startlist",
+        "page_heading": "2027 » 85th Paris-Nice (2.UWT) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 22,
+        "teams": [
+          {
+            "name": "UAE Team Emirates - XRG (WT)",
+            "riders": [
+              {
+                "name": "ALMEIDA João",
+                "pcs_id": "joao-almeida"
+              }
+            ]
+          },
+          {
+            "name": "Uno-X Mobility (WT)",
+            "riders": [
+              {
+                "name": "SHEFFIELD Magnus",
+                "pcs_id": "magnus-sheffield"
+              },
+              {
+                "name": "WÆRENSKJOLD Søren",
+                "pcs_id": "soren-waerenskjold"
+              }
+            ]
+          },
+          {
+            "name": "Groupama - FDJ United (WT)",
+            "riders": [
+              {
+                "name": "JEANNIÈRE Emilien",
+                "pcs_id": "emilien-jeanniere"
+              },
+              {
+                "name": "COSTIOU Ewen",
+                "pcs_id": "ewen-costiou"
+              }
+            ]
+          },
+          {
+            "name": "Red Bull - BORA - hansgrohe (WT)",
+            "riders": [
+              {
+                "name": "TUCKWELL Luke",
+                "pcs_id": "luke-tuckwell"
+              },
+              {
+                "name": "STEINHAUSER Georg",
+                "pcs_id": "georg-steinhauser"
+              }
+            ]
+          },
+          {
+            "name": "EF Education - EasyPost (WT)",
+            "riders": []
+          },
+          {
+            "name": "Lidl - Trek (WT)",
+            "riders": [
+              {
+                "name": "GEE-WEST Derek",
+                "pcs_id": "derek-gee"
+              },
+              {
+                "name": "BERNARD Julien",
+                "pcs_id": "julien-bernard"
+              },
+              {
+                "name": "THEUNS Edward",
+                "pcs_id": "edward-theuns"
+              },
+              {
+                "name": "JEGAT Jordan",
+                "pcs_id": "jordan-jegat"
+              },
+              {
+                "name": "MEEUS Jordi",
+                "pcs_id": "jordi-meeus"
+              }
+            ]
+          },
+          {
+            "name": "Decathlon CMA CGM Team (WT)",
+            "riders": [
+              {
+                "name": "BISSEGGER Stefan",
+                "pcs_id": "stefan-bissegger"
+              },
+              {
+                "name": "SIVAKOV Pavel",
+                "pcs_id": "pavel-sivakov"
+              },
+              {
+                "name": "BISIAUX Léo",
+                "pcs_id": "leo-bisiaux"
+              },
+              {
+                "name": "ANDRESEN Tobias Lund",
+                "pcs_id": "tobias-lund-andresen"
+              }
+            ]
+          },
+          {
+            "name": "Tudor Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "TRENTIN Matteo",
+                "pcs_id": "matteo-trentin"
+              }
+            ]
+          },
+          {
+            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "DONOVAN Mark",
+                "pcs_id": "mark-donovan"
+              },
+              {
+                "name": "LEMMEN Bart",
+                "pcs_id": "bart-lemmen"
+              },
+              {
+                "name": "REX Tim",
+                "pcs_id": "tim-rex"
+              },
+              {
+                "name": "KELDERMAN Wilco",
+                "pcs_id": "wilco-kelderman"
+              },
+              {
+                "name": "JORGENSON Matteo",
+                "pcs_id": "matteo-jorgenson"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/paris-nice-2027-gc/results",
+        "start_date": "2027-03-07",
+        "end_date": "2027-03-14",
+        "stages": [
+          {
+            "number": 1,
+            "date": "2027-03-07"
+          },
+          {
+            "number": 2,
+            "date": "2027-03-08"
+          },
+          {
+            "number": 3,
+            "date": "2027-03-09"
+          },
+          {
+            "number": 4,
+            "date": "2027-03-10"
+          },
+          {
+            "number": 5,
+            "date": "2027-03-11"
+          },
+          {
+            "number": 6,
+            "date": "2027-03-12"
+          },
+          {
+            "number": 7,
+            "date": "2027-03-13"
+          },
+          {
+            "number": 8,
+            "date": "2027-03-14"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tirreno-adriatico-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/tirreno-adriatico/2027/startlist",
+        "page_heading": "2027 » 62nd Tirreno-Adriatico (2.UWT) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 22,
+        "teams": [
+          {
+            "name": "Decathlon CMA CGM Team (WT)",
+            "riders": [
+              {
+                "name": "SEIXAS Paul",
+                "pcs_id": "paul-seixas"
+              },
+              {
+                "name": "HOOLE Daan",
+                "pcs_id": "daan-hoole"
+              },
+              {
+                "name": "KOOIJ Olav",
+                "pcs_id": "olav-kooij"
+              }
+            ]
+          },
+          {
+            "name": "NSN Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "BUITRAGO Santiago",
+                "pcs_id": "santiago-buitrago-sanchez"
+              },
+              {
+                "name": "GIRMAY Biniam",
+                "pcs_id": "biniam-girmay"
+              }
+            ]
+          },
+          {
+            "name": "Groupama - FDJ United (WT)",
+            "riders": [
+              {
+                "name": "GRÉGOIRE Romain",
+                "pcs_id": "romain-gregoire"
+              }
+            ]
+          },
+          {
+            "name": "Red Bull - BORA - hansgrohe (WT)",
+            "riders": [
+              {
+                "name": "PELLIZZARI Giulio",
+                "pcs_id": "giulio-pellizzari"
+              },
+              {
+                "name": "BOICHIS Adrien",
+                "pcs_id": "adrien-boichis"
+              }
+            ]
+          },
+          {
+            "name": "EF Education - EasyPost (WT)",
+            "riders": [
+              {
+                "name": "POWLESS Neilson",
+                "pcs_id": "neilson-powless"
+              }
+            ]
+          },
+          {
+            "name": "Lidl - Trek (WT)",
+            "riders": [
+              {
+                "name": "PEDERSEN Mads",
+                "pcs_id": "mads-pedersen"
+              },
+              {
+                "name": "SKJELMOSE Mattias",
+                "pcs_id": "mattias-skjelmose-jensen"
+              }
+            ]
+          },
+          {
+            "name": "Tudor Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "KÜNG Stefan",
+                "pcs_id": "stefan-kung"
+              },
+              {
+                "name": "GROVES Kaden",
+                "pcs_id": "kaden-groves"
+              },
+              {
+                "name": "ZIJLAARD Maikel",
+                "pcs_id": "maikel-zijlaard"
+              },
+              {
+                "name": "PLUIMERS Rick",
+                "pcs_id": "rick-pluimers"
+              }
+            ]
+          },
+          {
+            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "ARMIRAIL Bruno",
+                "pcs_id": "bruno-armirail"
+              },
+              {
+                "name": "NORDHAGEN Jørgen",
+                "pcs_id": "jorgen-nordhagen"
+              },
+              {
+                "name": "BRENNAN Matthew",
+                "pcs_id": "matthew-brennan"
+              },
+              {
+                "name": "VINGEGAARD Jonas",
+                "pcs_id": "jonas-vingegaard"
+              },
+              {
+                "name": "VAN AERT Wout",
+                "pcs_id": "wout-van-aert"
+              }
+            ]
+          },
+          {
+            "name": "UAE Team Emirates - XRG (WT)",
+            "riders": [
+              {
+                "name": "MCNULTY Brandon",
+                "pcs_id": "brandon-mcnulty"
+              }
+            ]
+          },
+          {
+            "name": "Uno-X Mobility (WT)",
+            "riders": [
+              {
+                "name": "ABRAHAMSEN Jonas",
+                "pcs_id": "jonas-abrahamsen"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/tirreno-adriatico-2027-gc/results",
+        "start_date": "2027-03-08",
+        "end_date": "2027-03-14",
+        "stages": [
+          {
+            "number": 1,
+            "date": "2027-03-08"
+          },
+          {
+            "number": 2,
+            "date": "2027-03-09"
+          },
+          {
+            "number": 3,
+            "date": "2027-03-10"
+          },
+          {
+            "number": 4,
+            "date": "2027-03-11"
+          },
+          {
+            "number": 5,
+            "date": "2027-03-12"
+          },
+          {
+            "number": 6,
+            "date": "2027-03-13"
+          },
+          {
+            "number": 7,
+            "date": "2027-03-14"
+          }
+        ]
+      }
+    },
+    {
+      "id": "milano-sanremo-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/milano-sanremo/2027/startlist",
+        "page_heading": "2027 » 118th Milano-Sanremo (1.UWT) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 14,
+        "teams": [
+          {
+            "name": "NSN Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "GIRMAY Biniam",
+                "pcs_id": "biniam-girmay"
+              }
+            ]
+          },
+          {
+            "name": "Pinarello Q36.5 Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "PIDCOCK Tom",
+                "pcs_id": "tom-pidcock"
+              }
+            ]
+          },
+          {
+            "name": "Red Bull - BORA - hansgrohe (WT)",
+            "riders": [
+              {
+                "name": "EVENEPOEL Remco",
+                "pcs_id": "remco-evenepoel"
+              },
+              {
+                "name": "VAN GILS Maxim",
+                "pcs_id": "maxim-van-gils"
+              },
+              {
+                "name": "VERMEERSCH Gianni",
+                "pcs_id": "gianni-vermeersch"
+              }
+            ]
+          },
+          {
+            "name": "EF Education - EasyPost (WT)",
+            "riders": []
+          },
+          {
+            "name": "Lidl - Trek (WT)",
+            "riders": [
+              {
+                "name": "PEDERSEN Mads",
+                "pcs_id": "mads-pedersen"
+              },
+              {
+                "name": "GANNA Filippo",
+                "pcs_id": "filippo-ganna"
+              },
+              {
+                "name": "KRAGH ANDERSEN Søren",
+                "pcs_id": "soren-kragh-andersen"
+              }
+            ]
+          },
+          {
+            "name": "Decathlon CMA CGM Team (WT)",
+            "riders": [
+              {
+                "name": "KOOIJ Olav",
+                "pcs_id": "olav-kooij"
+              }
+            ]
+          },
+          {
+            "name": "Tudor Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "GROVES Kaden",
+                "pcs_id": "kaden-groves"
+              }
+            ]
+          },
+          {
+            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "BRENNAN Matthew",
+                "pcs_id": "matthew-brennan"
+              },
+              {
+                "name": "VAN AERT Wout",
+                "pcs_id": "wout-van-aert"
+              },
+              {
+                "name": "JORGENSON Matteo",
+                "pcs_id": "matteo-jorgenson"
+              },
+              {
+                "name": "LAPORTE Christophe",
+                "pcs_id": "christophe-laporte"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/milano-sanremo-2027-result/results",
+        "start_date": "2027-03-20",
+        "end_date": "2027-03-20",
+        "stages": []
+      }
+    },
+    {
+      "id": "volta-a-catalunya-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/volta-a-catalunya/2027/startlist",
+        "page_heading": "2027 » 106th Volta Ciclista a Catalunya (2.UWT) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 21,
+        "teams": [
+          {
+            "name": "Movistar Team (WT)",
+            "riders": [
+              {
+                "name": "MAS Enric",
+                "pcs_id": "enric-mas"
+              }
+            ]
+          },
+          {
+            "name": "NSN Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "BUITRAGO Santiago",
+                "pcs_id": "santiago-buitrago-sanchez"
+              }
+            ]
+          },
+          {
+            "name": "Pinarello Q36.5 Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "PIDCOCK Tom",
+                "pcs_id": "tom-pidcock"
+              }
+            ]
+          },
+          {
+            "name": "Red Bull - BORA - hansgrohe (WT)",
+            "riders": [
+              {
+                "name": "STEINHAUSER Georg",
+                "pcs_id": "georg-steinhauser"
+              },
+              {
+                "name": "LIPOWITZ Florian",
+                "pcs_id": "florian-lipowitz"
+              },
+              {
+                "name": "HINDLEY Jai",
+                "pcs_id": "jai-hindley"
+              },
+              {
+                "name": "FINN Lorenzo Mark",
+                "pcs_id": "lorenzo-finn"
+              },
+              {
+                "name": "PELLIZZARI Giulio",
+                "pcs_id": "giulio-pellizzari"
+              }
+            ]
+          },
+          {
+            "name": "Lidl - Trek (WT)",
+            "riders": [
+              {
+                "name": "AYUSO Juan",
+                "pcs_id": "juan-ayuso-pesquera"
+              },
+              {
+                "name": "VERONA Carlos",
+                "pcs_id": "carlos-verona"
+              },
+              {
+                "name": "MÜHLBERGER Gregor",
+                "pcs_id": "gregor-muhlberger"
+              }
+            ]
+          },
+          {
+            "name": "Decathlon CMA CGM Team (WT)",
+            "riders": [
+              {
+                "name": "RICCITELLO Matthew",
+                "pcs_id": "matthew-riccitello"
+              },
+              {
+                "name": "BISIAUX Léo",
+                "pcs_id": "leo-bisiaux"
+              }
+            ]
+          },
+          {
+            "name": "Tudor Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "HIRSCHI Marc",
+                "pcs_id": "marc-hirschi"
+              },
+              {
+                "name": "RONDEL Mathys",
+                "pcs_id": "mathys-rondel"
+              }
+            ]
+          },
+          {
+            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "ARMIRAIL Bruno",
+                "pcs_id": "bruno-armirail"
+              },
+              {
+                "name": "LEMMEN Bart",
+                "pcs_id": "bart-lemmen"
+              },
+              {
+                "name": "ZINGLE Axel",
+                "pcs_id": "axel-zingle"
+              },
+              {
+                "name": "KELDERMAN Wilco",
+                "pcs_id": "wilco-kelderman"
+              },
+              {
+                "name": "PIGANZOLI Davide",
+                "pcs_id": "davide-piganzoli"
+              },
+              {
+                "name": "KUSS Sepp",
+                "pcs_id": "sepp-kuss"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/volta-a-catalunya-2027-gc/results",
+        "start_date": "2027-03-22",
+        "end_date": "2027-03-28",
+        "stages": [
+          {
+            "number": 1,
+            "date": "2027-03-22"
+          },
+          {
+            "number": 2,
+            "date": "2027-03-23"
+          },
+          {
+            "number": 3,
+            "date": "2027-03-24"
+          },
+          {
+            "number": 4,
+            "date": "2027-03-25"
+          },
+          {
+            "number": 5,
+            "date": "2027-03-26"
+          },
+          {
+            "number": 6,
+            "date": "2027-03-27"
+          },
+          {
+            "number": 7,
+            "date": "2027-03-28"
+          }
+        ]
+      }
+    },
+    {
+      "id": "e3-saxo-classic-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/e3-harelbeke/2027/startlist",
+        "page_heading": "2027 » 69th E3 Saxo Classic ME (1.UWT) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 14,
+        "teams": [
+          {
+            "name": "Uno-X Mobility (WT)",
+            "riders": [
+              {
+                "name": "CHARMIG Anthon",
+                "pcs_id": "anthon-charmig"
+              },
+              {
+                "name": "ABRAHAMSEN Jonas",
+                "pcs_id": "jonas-abrahamsen"
+              }
+            ]
+          },
+          {
+            "name": "Decathlon CMA CGM Team (WT)",
+            "riders": [
+              {
+                "name": "BENOOT Tiesj",
+                "pcs_id": "tiesj-benoot"
+              },
+              {
+                "name": "ANDRESEN Tobias Lund",
+                "pcs_id": "tobias-lund-andresen"
+              },
+              {
+                "name": "LAPEIRA Paul",
+                "pcs_id": "paul-lapeira"
+              }
+            ]
+          },
+          {
+            "name": "Red Bull - BORA - hansgrohe (WT)",
+            "riders": [
+              {
+                "name": "VERMEERSCH Gianni",
+                "pcs_id": "gianni-vermeersch"
+              }
+            ]
+          },
+          {
+            "name": "EF Education - EasyPost (WT)",
+            "riders": []
+          },
+          {
+            "name": "Lidl - Trek (WT)",
+            "riders": [
+              {
+                "name": "NYS Thibau",
+                "pcs_id": "thibau-nys"
+              },
+              {
+                "name": "PEDERSEN Mads",
+                "pcs_id": "mads-pedersen"
+              },
+              {
+                "name": "GANNA Filippo",
+                "pcs_id": "filippo-ganna"
+              }
+            ]
+          },
+          {
+            "name": "Tudor Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "GROVES Kaden",
+                "pcs_id": "kaden-groves"
+              },
+              {
+                "name": "PLUIMERS Rick",
+                "pcs_id": "rick-pluimers"
+              }
+            ]
+          },
+          {
+            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "BRENNAN Matthew",
+                "pcs_id": "matthew-brennan"
+              },
+              {
+                "name": "VAN KERCKHOVE Matisse",
+                "pcs_id": "matisse-van-kerckhove"
+              },
+              {
+                "name": "LAPORTE Christophe",
+                "pcs_id": "christophe-laporte"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/e3-harelbeke-2027-result/results",
+        "start_date": "2027-03-26",
+        "end_date": "2027-03-26",
+        "stages": []
+      }
+    },
+    {
+      "id": "ronde-van-vlaanderen-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/ronde-van-vlaanderen/2027/startlist",
+        "page_heading": "2027 » 111th Ronde van Vlaanderen ME (1.UWT) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 19,
+        "teams": [
+          {
+            "name": "Uno-X Mobility (WT)",
+            "riders": [
+              {
+                "name": "ABRAHAMSEN Jonas",
+                "pcs_id": "jonas-abrahamsen"
+              },
+              {
+                "name": "CHARMIG Anthon",
+                "pcs_id": "anthon-charmig"
+              },
+              {
+                "name": "SHEFFIELD Magnus",
+                "pcs_id": "magnus-sheffield"
+              }
+            ]
+          },
+          {
+            "name": "Decathlon CMA CGM Team (WT)",
+            "riders": [
+              {
+                "name": "LAPEIRA Paul",
+                "pcs_id": "paul-lapeira"
+              },
+              {
+                "name": "HOOLE Daan",
+                "pcs_id": "daan-hoole"
+              },
+              {
+                "name": "ANDRESEN Tobias Lund",
+                "pcs_id": "tobias-lund-andresen"
+              },
+              {
+                "name": "BENOOT Tiesj",
+                "pcs_id": "tiesj-benoot"
+              }
+            ]
+          },
+          {
+            "name": "Red Bull - BORA - hansgrohe (WT)",
+            "riders": [
+              {
+                "name": "VERMEERSCH Gianni",
+                "pcs_id": "gianni-vermeersch"
+              },
+              {
+                "name": "EVENEPOEL Remco",
+                "pcs_id": "remco-evenepoel"
+              }
+            ]
+          },
+          {
+            "name": "XDS Astana Team (WT)",
+            "riders": [
+              {
+                "name": "TURGIS Anthony",
+                "pcs_id": "anthony-turgis"
+              }
+            ]
+          },
+          {
+            "name": "Lidl - Trek (WT)",
+            "riders": [
+              {
+                "name": "KRAGH ANDERSEN Søren",
+                "pcs_id": "soren-kragh-andersen"
+              },
+              {
+                "name": "MEEUS Jordi",
+                "pcs_id": "jordi-meeus"
+              },
+              {
+                "name": "PEDERSEN Mads",
+                "pcs_id": "mads-pedersen"
+              }
+            ]
+          },
+          {
+            "name": "Tudor Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "PLUIMERS Rick",
+                "pcs_id": "rick-pluimers"
+              },
+              {
+                "name": "KÜNG Stefan",
+                "pcs_id": "stefan-kung"
+              },
+              {
+                "name": "DE LIE Arnaud",
+                "pcs_id": "arnaud-de-lie"
+              }
+            ]
+          },
+          {
+            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "LAPORTE Christophe",
+                "pcs_id": "christophe-laporte"
+              },
+              {
+                "name": "VAN AERT Wout",
+                "pcs_id": "wout-van-aert"
+              }
+            ]
+          },
+          {
+            "name": "UAE Team Emirates - XRG (WT)",
+            "riders": [
+              {
+                "name": "POGAČAR Tadej",
+                "pcs_id": "tadej-pogacar"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/ronde-van-vlaanderen-2027-result/results",
+        "start_date": "2027-04-04",
+        "end_date": "2027-04-04",
+        "stages": []
+      }
+    },
+    {
+      "id": "itzulia-basque-country-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/itzulia-basque-country/2027/startlist",
+        "page_heading": "2027 » 66th Itzulia Basque Country (2.UWT) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 10,
+        "teams": [
+          {
+            "name": "UAE Team Emirates - XRG (WT)",
+            "riders": [
+              {
+                "name": "ALMEIDA João",
+                "pcs_id": "joao-almeida"
+              },
+              {
+                "name": "MCNULTY Brandon",
+                "pcs_id": "brandon-mcnulty"
+              }
+            ]
+          },
+          {
+            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "BARRÉ Louis",
+                "pcs_id": "louis-barre"
+              },
+              {
+                "name": "VINGEGAARD Jonas",
+                "pcs_id": "jonas-vingegaard"
+              },
+              {
+                "name": "REX Tim",
+                "pcs_id": "tim-rex"
+              },
+              {
+                "name": "DONOVAN Mark",
+                "pcs_id": "mark-donovan"
+              }
+            ]
+          },
+          {
+            "name": "Euskaltel - Euskadi (PRT)",
+            "riders": [
+              {
+                "name": "LANDA Mikel",
+                "pcs_id": "mikel-landa"
+              }
+            ]
+          },
+          {
+            "name": "EF Education - EasyPost (WT)",
+            "riders": []
+          },
+          {
+            "name": "Lidl - Trek (WT)",
+            "riders": [
+              {
+                "name": "JEGAT Jordan",
+                "pcs_id": "jordan-jegat"
+              },
+              {
+                "name": "NYS Thibau",
+                "pcs_id": "thibau-nys"
+              },
+              {
+                "name": "GEE-WEST Derek",
+                "pcs_id": "derek-gee"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/itzulia-basque-country-2027-gc/results",
+        "start_date": "2027-04-05",
+        "end_date": "2027-04-10",
+        "stages": [
+          {
+            "number": 1,
+            "date": "2027-04-05"
+          },
+          {
+            "number": 2,
+            "date": "2027-04-06"
+          },
+          {
+            "number": 3,
+            "date": "2027-04-07"
+          },
+          {
+            "number": 4,
+            "date": "2027-04-08"
+          },
+          {
+            "number": 5,
+            "date": "2027-04-09"
+          },
+          {
+            "number": 6,
+            "date": "2027-04-10"
+          }
+        ]
+      }
+    },
+    {
+      "id": "paris-roubaix-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/paris-roubaix/2027/startlist",
+        "page_heading": "2027 » 124th Paris-Roubaix Hauts-de-France (1.UWT) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 16,
+        "teams": [
+          {
+            "name": "UAE Team Emirates - XRG (WT)",
+            "riders": [
+              {
+                "name": "POGAČAR Tadej",
+                "pcs_id": "tadej-pogacar"
+              }
+            ]
+          },
+          {
+            "name": "Lidl - Trek (WT)",
+            "riders": [
+              {
+                "name": "PEDERSEN Mads",
+                "pcs_id": "mads-pedersen"
+              },
+              {
+                "name": "MEEUS Jordi",
+                "pcs_id": "jordi-meeus"
+              }
+            ]
+          },
+          {
+            "name": "Decathlon CMA CGM Team (WT)",
+            "riders": [
+              {
+                "name": "KOOIJ Olav",
+                "pcs_id": "olav-kooij"
+              },
+              {
+                "name": "BISSEGGER Stefan",
+                "pcs_id": "stefan-bissegger"
+              },
+              {
+                "name": "HOOLE Daan",
+                "pcs_id": "daan-hoole"
+              }
+            ]
+          },
+          {
+            "name": "Uno-X Mobility (WT)",
+            "riders": [
+              {
+                "name": "WÆRENSKJOLD Søren",
+                "pcs_id": "soren-waerenskjold"
+              },
+              {
+                "name": "ABRAHAMSEN Jonas",
+                "pcs_id": "jonas-abrahamsen"
+              }
+            ]
+          },
+          {
+            "name": "Red Bull - BORA - hansgrohe (WT)",
+            "riders": [
+              {
+                "name": "VERMEERSCH Gianni",
+                "pcs_id": "gianni-vermeersch"
+              }
+            ]
+          },
+          {
+            "name": "EF Education - EasyPost (WT)",
+            "riders": []
+          },
+          {
+            "name": "XDS Astana Team (WT)",
+            "riders": [
+              {
+                "name": "TEUNISSEN Mike",
+                "pcs_id": "mike-teunissen"
+              }
+            ]
+          },
+          {
+            "name": "Tudor Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "TRENTIN Matteo",
+                "pcs_id": "matteo-trentin"
+              },
+              {
+                "name": "KÜNG Stefan",
+                "pcs_id": "stefan-kung"
+              },
+              {
+                "name": "PLUIMERS Rick",
+                "pcs_id": "rick-pluimers"
+              }
+            ]
+          },
+          {
+            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "BRENNAN Matthew",
+                "pcs_id": "matthew-brennan"
+              },
+              {
+                "name": "VAN AERT Wout",
+                "pcs_id": "wout-van-aert"
+              },
+              {
+                "name": "LAPORTE Christophe",
+                "pcs_id": "christophe-laporte"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/paris-roubaix-2027-result/results",
+        "start_date": "2027-04-11",
+        "end_date": "2027-04-11",
+        "stages": []
+      }
+    },
+    {
+      "id": "amstel-gold-race-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/amstel-gold-race/2027/startlist",
+        "page_heading": "2027 » 61st Amstel Gold Race (1.UWT) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 19,
+        "teams": [
+          {
+            "name": "UAE Team Emirates - XRG (WT)",
+            "riders": [
+              {
+                "name": "MCNULTY Brandon",
+                "pcs_id": "brandon-mcnulty"
+              }
+            ]
+          },
+          {
+            "name": "EF Education - EasyPost (WT)",
+            "riders": [
+              {
+                "name": "HEALY Ben",
+                "pcs_id": "ben-healy"
+              }
+            ]
+          },
+          {
+            "name": "Red Bull - BORA - hansgrohe (WT)",
+            "riders": [
+              {
+                "name": "VERMEERSCH Gianni",
+                "pcs_id": "gianni-vermeersch"
+              },
+              {
+                "name": "VAN GILS Maxim",
+                "pcs_id": "maxim-van-gils"
+              },
+              {
+                "name": "EVENEPOEL Remco",
+                "pcs_id": "remco-evenepoel"
+              }
+            ]
+          },
+          {
+            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "REX Tim",
+                "pcs_id": "tim-rex"
+              },
+              {
+                "name": "TULETT Ben",
+                "pcs_id": "ben-tulett"
+              },
+              {
+                "name": "KELDERMAN Wilco",
+                "pcs_id": "wilco-kelderman"
+              },
+              {
+                "name": "BARRÉ Louis",
+                "pcs_id": "louis-barre"
+              }
+            ]
+          },
+          {
+            "name": "Uno-X Mobility (WT)",
+            "riders": [
+              {
+                "name": "KRON Andreas",
+                "pcs_id": "andreas-kron"
+              }
+            ]
+          },
+          {
+            "name": "Groupama - FDJ United (WT)",
+            "riders": [
+              {
+                "name": "GRÉGOIRE Romain",
+                "pcs_id": "romain-gregoire"
+              }
+            ]
+          },
+          {
+            "name": "Pinarello Q36.5 Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "SCHMID Mauro",
+                "pcs_id": "mauro-schmid"
+              },
+              {
+                "name": "PIDCOCK Tom",
+                "pcs_id": "tom-pidcock"
+              }
+            ]
+          },
+          {
+            "name": "Decathlon CMA CGM Team (WT)",
+            "riders": [
+              {
+                "name": "SPARFEL Aubin",
+                "pcs_id": "aubin-sparfel"
+              },
+              {
+                "name": "SEIXAS Paul",
+                "pcs_id": "paul-seixas"
+              },
+              {
+                "name": "BENOOT Tiesj",
+                "pcs_id": "tiesj-benoot"
+              }
+            ]
+          },
+          {
+            "name": "XDS Astana Team (WT)",
+            "riders": [
+              {
+                "name": "SCARONI Christian",
+                "pcs_id": "christian-scaroni"
+              }
+            ]
+          },
+          {
+            "name": "Lidl - Trek (WT)",
+            "riders": [
+              {
+                "name": "NYS Thibau",
+                "pcs_id": "thibau-nys"
+              }
+            ]
+          },
+          {
+            "name": "Tudor Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "HIRSCHI Marc",
+                "pcs_id": "marc-hirschi"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/amstel-gold-race-2027-result/results",
+        "start_date": "2027-04-18",
+        "end_date": "2027-04-18",
+        "stages": []
+      }
+    },
+    {
+      "id": "la-fleche-wallonne-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/la-fleche-wallonne/2027/startlist",
+        "page_heading": "2027 » 91st La Flèche Wallonne (1.UWT) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 21,
+        "teams": [
+          {
+            "name": "UAE Team Emirates - XRG (WT)",
+            "riders": [
+              {
+                "name": "MCNULTY Brandon",
+                "pcs_id": "brandon-mcnulty"
+              }
+            ]
+          },
+          {
+            "name": "EF Education - EasyPost (WT)",
+            "riders": [
+              {
+                "name": "HEALY Ben",
+                "pcs_id": "ben-healy"
+              }
+            ]
+          },
+          {
+            "name": "Red Bull - BORA - hansgrohe (WT)",
+            "riders": [
+              {
+                "name": "VAN GILS Maxim",
+                "pcs_id": "maxim-van-gils"
+              }
+            ]
+          },
+          {
+            "name": "Uno-X Mobility (WT)",
+            "riders": [
+              {
+                "name": "KRON Andreas",
+                "pcs_id": "andreas-kron"
+              }
+            ]
+          },
+          {
+            "name": "Groupama - FDJ United (WT)",
+            "riders": [
+              {
+                "name": "GRÉGOIRE Romain",
+                "pcs_id": "romain-gregoire"
+              }
+            ]
+          },
+          {
+            "name": "Pinarello Q36.5 Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "SCHMID Mauro",
+                "pcs_id": "mauro-schmid"
+              },
+              {
+                "name": "PIDCOCK Tom",
+                "pcs_id": "tom-pidcock"
+              }
+            ]
+          },
+          {
+            "name": "Decathlon CMA CGM Team (WT)",
+            "riders": [
+              {
+                "name": "SPARFEL Aubin",
+                "pcs_id": "aubin-sparfel"
+              },
+              {
+                "name": "SIVAKOV Pavel",
+                "pcs_id": "pavel-sivakov"
+              },
+              {
+                "name": "SEIXAS Paul",
+                "pcs_id": "paul-seixas"
+              },
+              {
+                "name": "BENOOT Tiesj",
+                "pcs_id": "tiesj-benoot"
+              }
+            ]
+          },
+          {
+            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "DONOVAN Mark",
+                "pcs_id": "mark-donovan"
+              },
+              {
+                "name": "REX Tim",
+                "pcs_id": "tim-rex"
+              },
+              {
+                "name": "TULETT Ben",
+                "pcs_id": "ben-tulett"
+              },
+              {
+                "name": "KELDERMAN Wilco",
+                "pcs_id": "wilco-kelderman"
+              },
+              {
+                "name": "BARRÉ Louis",
+                "pcs_id": "louis-barre"
+              }
+            ]
+          },
+          {
+            "name": "XDS Astana Team (WT)",
+            "riders": [
+              {
+                "name": "SCARONI Christian",
+                "pcs_id": "christian-scaroni"
+              }
+            ]
+          },
+          {
+            "name": "Lidl - Trek (WT)",
+            "riders": [
+              {
+                "name": "NYS Thibau",
+                "pcs_id": "thibau-nys"
+              },
+              {
+                "name": "AYUSO Juan",
+                "pcs_id": "juan-ayuso-pesquera"
+              },
+              {
+                "name": "JEGAT Jordan",
+                "pcs_id": "jordan-jegat"
+              }
+            ]
+          },
+          {
+            "name": "Tudor Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "HIRSCHI Marc",
+                "pcs_id": "marc-hirschi"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/la-fleche-wallonne-2027-result/results",
+        "start_date": "2027-04-21",
+        "end_date": "2027-04-21",
+        "stages": []
+      }
+    },
+    {
+      "id": "liege-bastogne-liege-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/liege-bastogne-liege/2027/startlist",
+        "page_heading": "2027 » 113th Liège - Bastogne - Liège (1.UWT) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 22,
+        "teams": [
+          {
+            "name": "UAE Team Emirates - XRG (WT)",
+            "riders": [
+              {
+                "name": "MCNULTY Brandon",
+                "pcs_id": "brandon-mcnulty"
+              },
+              {
+                "name": "POGAČAR Tadej",
+                "pcs_id": "tadej-pogacar"
+              }
+            ]
+          },
+          {
+            "name": "EF Education - EasyPost (WT)",
+            "riders": [
+              {
+                "name": "HEALY Ben",
+                "pcs_id": "ben-healy"
+              }
+            ]
+          },
+          {
+            "name": "Red Bull - BORA - hansgrohe (WT)",
+            "riders": [
+              {
+                "name": "PELLIZZARI Giulio",
+                "pcs_id": "giulio-pellizzari"
+              },
+              {
+                "name": "VAN GILS Maxim",
+                "pcs_id": "maxim-van-gils"
+              },
+              {
+                "name": "EVENEPOEL Remco",
+                "pcs_id": "remco-evenepoel"
+              }
+            ]
+          },
+          {
+            "name": "Uno-X Mobility (WT)",
+            "riders": [
+              {
+                "name": "KRON Andreas",
+                "pcs_id": "andreas-kron"
+              }
+            ]
+          },
+          {
+            "name": "Groupama - FDJ United (WT)",
+            "riders": [
+              {
+                "name": "GRÉGOIRE Romain",
+                "pcs_id": "romain-gregoire"
+              }
+            ]
+          },
+          {
+            "name": "Pinarello Q36.5 Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "PIDCOCK Tom",
+                "pcs_id": "tom-pidcock"
+              }
+            ]
+          },
+          {
+            "name": "Decathlon CMA CGM Team (WT)",
+            "riders": [
+              {
+                "name": "SIVAKOV Pavel",
+                "pcs_id": "pavel-sivakov"
+              },
+              {
+                "name": "SEIXAS Paul",
+                "pcs_id": "paul-seixas"
+              },
+              {
+                "name": "BENOOT Tiesj",
+                "pcs_id": "tiesj-benoot"
+              }
+            ]
+          },
+          {
+            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "DONOVAN Mark",
+                "pcs_id": "mark-donovan"
+              },
+              {
+                "name": "REX Tim",
+                "pcs_id": "tim-rex"
+              },
+              {
+                "name": "KELDERMAN Wilco",
+                "pcs_id": "wilco-kelderman"
+              },
+              {
+                "name": "TULETT Ben",
+                "pcs_id": "ben-tulett"
+              },
+              {
+                "name": "BARRÉ Louis",
+                "pcs_id": "louis-barre"
+              }
+            ]
+          },
+          {
+            "name": "XDS Astana Team (WT)",
+            "riders": [
+              {
+                "name": "SCARONI Christian",
+                "pcs_id": "christian-scaroni"
+              }
+            ]
+          },
+          {
+            "name": "Lidl - Trek (WT)",
+            "riders": [
+              {
+                "name": "JEGAT Jordan",
+                "pcs_id": "jordan-jegat"
+              },
+              {
+                "name": "AYUSO Juan",
+                "pcs_id": "juan-ayuso-pesquera"
+              },
+              {
+                "name": "NYS Thibau",
+                "pcs_id": "thibau-nys"
+              }
+            ]
+          },
+          {
+            "name": "Tudor Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "HIRSCHI Marc",
+                "pcs_id": "marc-hirschi"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/liege-bastogne-liege-2027-result/results",
+        "start_date": "2027-04-25",
+        "end_date": "2027-04-25",
+        "stages": []
+      }
+    },
+    {
+      "id": "tour-de-romandie-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/tour-de-romandie/2027/startlist",
+        "page_heading": "2027 » 80th Tour de Romandie (2.UWT) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 10,
+        "teams": [
+          {
+            "name": "UAE Team Emirates - XRG (WT)",
+            "riders": [
+              {
+                "name": "ALMEIDA João",
+                "pcs_id": "joao-almeida"
+              }
+            ]
+          },
+          {
+            "name": "EF Education - EasyPost (WT)",
+            "riders": []
+          },
+          {
+            "name": "Lidl - Trek (WT)",
+            "riders": [
+              {
+                "name": "AYUSO Juan",
+                "pcs_id": "juan-ayuso-pesquera"
+              },
+              {
+                "name": "VERONA Carlos",
+                "pcs_id": "carlos-verona"
+              },
+              {
+                "name": "WITHEN PHILIPSEN Albert",
+                "pcs_id": "albert-withen-philipsen"
+              },
+              {
+                "name": "KRAGH ANDERSEN Søren",
+                "pcs_id": "soren-kragh-andersen"
+              }
+            ]
+          },
+          {
+            "name": "Decathlon CMA CGM Team (WT)",
+            "riders": [
+              {
+                "name": "SIVAKOV Pavel",
+                "pcs_id": "pavel-sivakov"
+              }
+            ]
+          },
+          {
+            "name": "Tudor Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "KÜNG Stefan",
+                "pcs_id": "stefan-kung"
+              }
+            ]
+          },
+          {
+            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "VINGEGAARD Jonas",
+                "pcs_id": "jonas-vingegaard"
+              },
+              {
+                "name": "KELDERMAN Wilco",
+                "pcs_id": "wilco-kelderman"
+              },
+              {
+                "name": "DONOVAN Mark",
+                "pcs_id": "mark-donovan"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/tour-de-romandie-2027-gc/results",
+        "start_date": "2027-04-27",
+        "end_date": "2027-05-02",
+        "stages": [
+          {
+            "number": 0,
+            "date": "2027-04-27",
+            "kind": "prologue"
+          },
+          {
+            "number": 1,
+            "date": "2027-04-28"
+          },
+          {
+            "number": 2,
+            "date": "2027-04-29"
+          },
+          {
+            "number": 3,
+            "date": "2027-04-30"
+          },
+          {
+            "number": 4,
+            "date": "2027-05-01"
+          },
+          {
+            "number": 5,
+            "date": "2027-05-02"
+          }
+        ]
+      }
+    },
+    {
+      "id": "giro-ditalia-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/giro-d-italia/2027/startlist",
+        "page_heading": "2027 » 110th Giro d'Italia (2.UWT) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 37,
+        "teams": [
+          {
+            "name": "Uno-X Mobility (WT)",
+            "riders": [
+              {
+                "name": "CHARMIG Anthon",
+                "pcs_id": "anthon-charmig"
+              },
+              {
+                "name": "KULSET Johannes",
+                "pcs_id": "johannes-kulset"
+              }
+            ]
+          },
+          {
+            "name": "NSN Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "CARAPAZ Richard",
+                "pcs_id": "richard-carapaz"
+              },
+              {
+                "name": "BUITRAGO Santiago",
+                "pcs_id": "santiago-buitrago-sanchez"
+              }
+            ]
+          },
+          {
+            "name": "XDS Astana Team (WT)",
+            "riders": [
+              {
+                "name": "SILVA Guillermo Thomas",
+                "pcs_id": "guillermo-thomas-silva-coussan"
+              },
+              {
+                "name": "FORTUNATO Lorenzo",
+                "pcs_id": "lorenzo-fortunato"
+              },
+              {
+                "name": "SCARONI Christian",
+                "pcs_id": "christian-scaroni"
+              }
+            ]
+          },
+          {
+            "name": "Cofidis (PRT)",
+            "riders": [
+              {
+                "name": "COQUARD Bryan",
+                "pcs_id": "bryan-coquard"
+              }
+            ]
+          },
+          {
+            "name": "Groupama - FDJ United (WT)",
+            "riders": [
+              {
+                "name": "GRÉGOIRE Romain",
+                "pcs_id": "romain-gregoire"
+              },
+              {
+                "name": "COSTIOU Ewen",
+                "pcs_id": "ewen-costiou"
+              }
+            ]
+          },
+          {
+            "name": "Pinarello Q36.5 Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "CICCONE Giulio",
+                "pcs_id": "giulio-ciccone"
+              }
+            ]
+          },
+          {
+            "name": "Red Bull - BORA - hansgrohe (WT)",
+            "riders": [
+              {
+                "name": "PELLIZZARI Giulio",
+                "pcs_id": "giulio-pellizzari"
+              },
+              {
+                "name": "HINDLEY Jai",
+                "pcs_id": "jai-hindley"
+              },
+              {
+                "name": "LIPOWITZ Florian",
+                "pcs_id": "florian-lipowitz"
+              },
+              {
+                "name": "STEINHAUSER Georg",
+                "pcs_id": "georg-steinhauser"
+              }
+            ]
+          },
+          {
+            "name": "Movistar Team (WT)",
+            "riders": [
+              {
+                "name": "MAS Enric",
+                "pcs_id": "enric-mas"
+              }
+            ]
+          },
+          {
+            "name": "EF Education - EasyPost (WT)",
+            "riders": []
+          },
+          {
+            "name": "Lidl - Trek (WT)",
+            "riders": [
+              {
+                "name": "PEDERSEN Mads",
+                "pcs_id": "mads-pedersen"
+              },
+              {
+                "name": "BERNARD Julien",
+                "pcs_id": "julien-bernard"
+              },
+              {
+                "name": "GALL Felix",
+                "pcs_id": "felix-gall"
+              },
+              {
+                "name": "MÜHLBERGER Gregor",
+                "pcs_id": "gregor-muhlberger"
+              },
+              {
+                "name": "SKJELMOSE Mattias",
+                "pcs_id": "mattias-skjelmose-jensen"
+              }
+            ]
+          },
+          {
+            "name": "Tudor Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "DENZ Nico",
+                "pcs_id": "nico-denz"
+              },
+              {
+                "name": "RONDEL Mathys",
+                "pcs_id": "mathys-rondel"
+              },
+              {
+                "name": "JASCH Lennart",
+                "pcs_id": "lennart-jasch"
+              },
+              {
+                "name": "MOZZATO Luca",
+                "pcs_id": "luca-mozzato"
+              },
+              {
+                "name": "HIRSCHI Marc",
+                "pcs_id": "marc-hirschi"
+              }
+            ]
+          },
+          {
+            "name": "Decathlon CMA CGM Team (WT)",
+            "riders": [
+              {
+                "name": "ANDRESEN Tobias Lund",
+                "pcs_id": "tobias-lund-andresen"
+              },
+              {
+                "name": "LAPEIRA Paul",
+                "pcs_id": "paul-lapeira"
+              },
+              {
+                "name": "RICCITELLO Matthew",
+                "pcs_id": "matthew-riccitello"
+              },
+              {
+                "name": "BISIAUX Léo",
+                "pcs_id": "leo-bisiaux"
+              }
+            ]
+          },
+          {
+            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "JORGENSON Matteo",
+                "pcs_id": "matteo-jorgenson"
+              },
+              {
+                "name": "LEMMEN Bart",
+                "pcs_id": "bart-lemmen"
+              },
+              {
+                "name": "NORDHAGEN Jørgen",
+                "pcs_id": "jorgen-nordhagen"
+              },
+              {
+                "name": "KUSS Sepp",
+                "pcs_id": "sepp-kuss"
+              },
+              {
+                "name": "ZINGLE Axel",
+                "pcs_id": "axel-zingle"
+              },
+              {
+                "name": "ARMIRAIL Bruno",
+                "pcs_id": "bruno-armirail"
+              }
+            ]
+          },
+          {
+            "name": "UAE Team Emirates - XRG (WT)",
+            "riders": [
+              {
+                "name": "DEL TORO Isaac",
+                "pcs_id": "isaac-del-toro"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/giro-d-italia-2027-gc/results",
+        "start_date": "2027-05-08",
+        "end_date": "2027-05-30",
+        "stages": [
+          {
+            "number": 1,
+            "date": "2027-05-08"
+          },
+          {
+            "number": 2,
+            "date": "2027-05-09"
+          },
+          {
+            "number": 3,
+            "date": "2027-05-10"
+          },
+          {
+            "number": 4,
+            "date": "2027-05-11"
+          },
+          {
+            "number": 5,
+            "date": "2027-05-12"
+          },
+          {
+            "number": 6,
+            "date": "2027-05-13"
+          },
+          {
+            "number": 7,
+            "date": "2027-05-14"
+          },
+          {
+            "number": 8,
+            "date": "2027-05-15"
+          },
+          {
+            "number": 9,
+            "date": "2027-05-16"
+          },
+          {
+            "number": 10,
+            "date": "2027-05-18"
+          },
+          {
+            "number": 11,
+            "date": "2027-05-19"
+          },
+          {
+            "number": 12,
+            "date": "2027-05-20"
+          },
+          {
+            "number": 13,
+            "date": "2027-05-21"
+          },
+          {
+            "number": 14,
+            "date": "2027-05-22"
+          },
+          {
+            "number": 15,
+            "date": "2027-05-23"
+          },
+          {
+            "number": 16,
+            "date": "2027-05-25"
+          },
+          {
+            "number": 17,
+            "date": "2027-05-26"
+          },
+          {
+            "number": 18,
+            "date": "2027-05-27"
+          },
+          {
+            "number": 19,
+            "date": "2027-05-28"
+          },
+          {
+            "number": 20,
+            "date": "2027-05-29"
+          },
+          {
+            "number": 21,
+            "date": "2027-05-30"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tour-auvergne-rhone-alpes-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/tour-auvergne-rhone-alpes/2027/startlist",
+        "page_heading": "2027 » 79th Tour Auvergne - Rhône-Alpes (2.UWT) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 10,
+        "teams": [
+          {
+            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "BRENNAN Matthew",
+                "pcs_id": "matthew-brennan"
+              },
+              {
+                "name": "BARRÉ Louis",
+                "pcs_id": "louis-barre"
+              },
+              {
+                "name": "KELDERMAN Wilco",
+                "pcs_id": "wilco-kelderman"
+              },
+              {
+                "name": "PIGANZOLI Davide",
+                "pcs_id": "davide-piganzoli"
+              },
+              {
+                "name": "DONOVAN Mark",
+                "pcs_id": "mark-donovan"
+              }
+            ]
+          },
+          {
+            "name": "EF Education - EasyPost (WT)",
+            "riders": []
+          },
+          {
+            "name": "Lidl - Trek (WT)",
+            "riders": [
+              {
+                "name": "JEGAT Jordan",
+                "pcs_id": "jordan-jegat"
+              },
+              {
+                "name": "NYS Thibau",
+                "pcs_id": "thibau-nys"
+              },
+              {
+                "name": "VERONA Carlos",
+                "pcs_id": "carlos-verona"
+              },
+              {
+                "name": "GEE-WEST Derek",
+                "pcs_id": "derek-gee"
+              }
+            ]
+          },
+          {
+            "name": "Decathlon CMA CGM Team (WT)",
+            "riders": [
+              {
+                "name": "SPARFEL Aubin",
+                "pcs_id": "aubin-sparfel"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/tour-auvergne-rhone-alpes-2027-gc/results",
+        "start_date": "2027-06-06",
+        "end_date": "2027-06-13",
+        "stages": [
+          {
+            "number": 1,
+            "date": "2027-06-06"
+          },
+          {
+            "number": 2,
+            "date": "2027-06-07"
+          },
+          {
+            "number": 3,
+            "date": "2027-06-08"
+          },
+          {
+            "number": 4,
+            "date": "2027-06-09"
+          },
+          {
+            "number": 5,
+            "date": "2027-06-10"
+          },
+          {
+            "number": 6,
+            "date": "2027-06-11"
+          },
+          {
+            "number": 7,
+            "date": "2027-06-12"
+          },
+          {
+            "number": 8,
+            "date": "2027-06-13"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tour-de-suisse-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/tour-de-suisse/2027/startlist",
+        "page_heading": "2027 » 90th Tour de Suisse (2.UWT) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 12,
+        "teams": [
+          {
+            "name": "Uno-X Mobility (WT)",
+            "riders": [
+              {
+                "name": "KULSET Johannes",
+                "pcs_id": "johannes-kulset"
+              }
+            ]
+          },
+          {
+            "name": "Pinarello Q36.5 Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "PIDCOCK Tom",
+                "pcs_id": "tom-pidcock"
+              }
+            ]
+          },
+          {
+            "name": "Red Bull - BORA - hansgrohe (WT)",
+            "riders": [
+              {
+                "name": "VAN GILS Maxim",
+                "pcs_id": "maxim-van-gils"
+              }
+            ]
+          },
+          {
+            "name": "EF Education - EasyPost (WT)",
+            "riders": []
+          },
+          {
+            "name": "Lidl - Trek (WT)",
+            "riders": [
+              {
+                "name": "MÜHLBERGER Gregor",
+                "pcs_id": "gregor-muhlberger"
+              }
+            ]
+          },
+          {
+            "name": "Decathlon CMA CGM Team (WT)",
+            "riders": [
+              {
+                "name": "SEIXAS Paul",
+                "pcs_id": "paul-seixas"
+              },
+              {
+                "name": "SIVAKOV Pavel",
+                "pcs_id": "pavel-sivakov"
+              }
+            ]
+          },
+          {
+            "name": "Tudor Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "GROVES Kaden",
+                "pcs_id": "kaden-groves"
+              },
+              {
+                "name": "PLUIMERS Rick",
+                "pcs_id": "rick-pluimers"
+              }
+            ]
+          },
+          {
+            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "VAN AERT Wout",
+                "pcs_id": "wout-van-aert"
+              },
+              {
+                "name": "VINGEGAARD Jonas",
+                "pcs_id": "jonas-vingegaard"
+              },
+              {
+                "name": "REX Tim",
+                "pcs_id": "tim-rex"
+              },
+              {
+                "name": "ARMIRAIL Bruno",
+                "pcs_id": "bruno-armirail"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/tour-de-suisse-2027-gc/results",
+        "start_date": "2027-06-16",
+        "end_date": "2027-06-20",
+        "stages": [
+          {
+            "number": 1,
+            "date": "2027-06-16"
+          },
+          {
+            "number": 2,
+            "date": "2027-06-17"
+          },
+          {
+            "number": 3,
+            "date": "2027-06-18"
+          },
+          {
+            "number": 4,
+            "date": "2027-06-19"
+          },
+          {
+            "number": 5,
+            "date": "2027-06-20"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tour-de-france-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/tour-de-france/2027/startlist",
+        "page_heading": "2027 » 114th Tour de France (2.UWT) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 43,
+        "teams": [
+          {
+            "name": "UAE Team Emirates - XRG (WT)",
+            "riders": [
+              {
+                "name": "MCNULTY Brandon",
+                "pcs_id": "brandon-mcnulty"
+              },
+              {
+                "name": "ALMEIDA João",
+                "pcs_id": "joao-almeida"
+              },
+              {
+                "name": "YATES Adam",
+                "pcs_id": "adam-yates"
+              },
+              {
+                "name": "POGAČAR Tadej",
+                "pcs_id": "tadej-pogacar"
+              }
+            ]
+          },
+          {
+            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "PIGANZOLI Davide",
+                "pcs_id": "davide-piganzoli"
+              },
+              {
+                "name": "KUSS Sepp",
+                "pcs_id": "sepp-kuss"
+              },
+              {
+                "name": "BARRÉ Louis",
+                "pcs_id": "louis-barre"
+              },
+              {
+                "name": "VAN AERT Wout",
+                "pcs_id": "wout-van-aert"
+              },
+              {
+                "name": "LAPORTE Christophe",
+                "pcs_id": "christophe-laporte"
+              },
+              {
+                "name": "CAMPENAERTS Victor",
+                "pcs_id": "victor-campenaerts"
+              },
+              {
+                "name": "BRENNAN Matthew",
+                "pcs_id": "matthew-brennan"
+              },
+              {
+                "name": "VINGEGAARD Jonas",
+                "pcs_id": "jonas-vingegaard"
+              }
+            ]
+          },
+          {
+            "name": "Red Bull - BORA - hansgrohe (WT)",
+            "riders": [
+              {
+                "name": "VAN GILS Maxim",
+                "pcs_id": "maxim-van-gils"
+              },
+              {
+                "name": "EVENEPOEL Remco",
+                "pcs_id": "remco-evenepoel"
+              },
+              {
+                "name": "PELLIZZARI Giulio",
+                "pcs_id": "giulio-pellizzari"
+              }
+            ]
+          },
+          {
+            "name": "Netcompany INEOS (WT)",
+            "riders": []
+          },
+          {
+            "name": "Uno-X Mobility (WT)",
+            "riders": [
+              {
+                "name": "ABRAHAMSEN Jonas",
+                "pcs_id": "jonas-abrahamsen"
+              },
+              {
+                "name": "SHEFFIELD Magnus",
+                "pcs_id": "magnus-sheffield"
+              },
+              {
+                "name": "WÆRENSKJOLD Søren",
+                "pcs_id": "soren-waerenskjold"
+              }
+            ]
+          },
+          {
+            "name": "Soudal Safety Jogger  (WT)",
+            "riders": []
+          },
+          {
+            "name": "Team Picnic PostNL (PRT)",
+            "riders": []
+          },
+          {
+            "name": "NSN Cycling Team (WT)",
+            "riders": []
+          },
+          {
+            "name": "Lidl - Trek (WT)",
+            "riders": [
+              {
+                "name": "MEEUS Jordi",
+                "pcs_id": "jordi-meeus"
+              },
+              {
+                "name": "AYUSO Juan",
+                "pcs_id": "juan-ayuso-pesquera"
+              },
+              {
+                "name": "GANNA Filippo",
+                "pcs_id": "filippo-ganna"
+              },
+              {
+                "name": "SIMMONS Quinn",
+                "pcs_id": "quinn-simmons"
+              },
+              {
+                "name": "MILAN Jonathan",
+                "pcs_id": "jonathan-milan"
+              },
+              {
+                "name": "PEDERSEN Mads",
+                "pcs_id": "mads-pedersen"
+              },
+              {
+                "name": "GEE-WEST Derek",
+                "pcs_id": "derek-gee"
+              }
+            ]
+          },
+          {
+            "name": "Bahrain Victorious (WT)",
+            "riders": []
+          },
+          {
+            "name": "EF Education - EasyPost (WT)",
+            "riders": [
+              {
+                "name": "POWLESS Neilson",
+                "pcs_id": "neilson-powless"
+              },
+              {
+                "name": "HEALY Ben",
+                "pcs_id": "ben-healy"
+              },
+              {
+                "name": "BAUDIN Alex",
+                "pcs_id": "alex-baudin"
+              }
+            ]
+          },
+          {
+            "name": "Team Jayco GreenEdge (WT)",
+            "riders": []
+          },
+          {
+            "name": "Decathlon CMA CGM Team (WT)",
+            "riders": [
+              {
+                "name": "SEIXAS Paul",
+                "pcs_id": "paul-seixas"
+              },
+              {
+                "name": "KOOIJ Olav",
+                "pcs_id": "olav-kooij"
+              }
+            ]
+          },
+          {
+            "name": "Alpecin - Premier Tech (WT)",
+            "riders": []
+          },
+          {
+            "name": "Groupama - FDJ United (WT)",
+            "riders": []
+          },
+          {
+            "name": "Lotto Intermarché (WT)",
+            "riders": []
+          },
+          {
+            "name": "XDS Astana Team (WT)",
+            "riders": [
+              {
+                "name": "KANTER Max",
+                "pcs_id": "max-kanter"
+              },
+              {
+                "name": "TEUNISSEN Mike",
+                "pcs_id": "mike-teunissen"
+              }
+            ]
+          },
+          {
+            "name": "Movistar Team (WT)",
+            "riders": [
+              {
+                "name": "ROMEO Iván",
+                "pcs_id": "ivan-romeo"
+              },
+              {
+                "name": "UIJTDEBROEKS Cian",
+                "pcs_id": "cian-uijtdebroeks"
+              }
+            ]
+          },
+          {
+            "name": "Cofidis (PRT)",
+            "riders": [
+              {
+                "name": "FRETIN Milan",
+                "pcs_id": "milan-fretin"
+              }
+            ]
+          },
+          {
+            "name": "Pinarello Q36.5 Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "PIDCOCK Tom",
+                "pcs_id": "tom-pidcock"
+              }
+            ]
+          },
+          {
+            "name": "Tudor Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "STORER Michael",
+                "pcs_id": "michael-storer"
+              },
+              {
+                "name": "GROVES Kaden",
+                "pcs_id": "kaden-groves"
+              },
+              {
+                "name": "BRENNER Marco",
+                "pcs_id": "marco-brenner"
+              },
+              {
+                "name": "KÜNG Stefan",
+                "pcs_id": "stefan-kung"
+              },
+              {
+                "name": "DENZ Nico",
+                "pcs_id": "nico-denz"
+              },
+              {
+                "name": "PLUIMERS Rick",
+                "pcs_id": "rick-pluimers"
+              },
+              {
+                "name": "ZIJLAARD Maikel",
+                "pcs_id": "maikel-zijlaard"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/tour-de-france-2027/results",
+        "start_date": "2027-07-02",
+        "end_date": "2027-07-25",
+        "stages": [
+          {
+            "number": 1,
+            "date": "2027-07-02"
+          },
+          {
+            "number": 2,
+            "date": "2027-07-03"
+          },
+          {
+            "number": 3,
+            "date": "2027-07-04"
+          },
+          {
+            "number": 4,
+            "date": "2027-07-06"
+          },
+          {
+            "number": 5,
+            "date": "2027-07-07"
+          },
+          {
+            "number": 6,
+            "date": "2027-07-08"
+          },
+          {
+            "number": 7,
+            "date": "2027-07-09"
+          },
+          {
+            "number": 8,
+            "date": "2027-07-10"
+          },
+          {
+            "number": 9,
+            "date": "2027-07-11"
+          },
+          {
+            "number": 10,
+            "date": "2027-07-13"
+          },
+          {
+            "number": 11,
+            "date": "2027-07-14"
+          },
+          {
+            "number": 12,
+            "date": "2027-07-15"
+          },
+          {
+            "number": 13,
+            "date": "2027-07-16"
+          },
+          {
+            "number": 14,
+            "date": "2027-07-17"
+          },
+          {
+            "number": 15,
+            "date": "2027-07-18"
+          },
+          {
+            "number": 16,
+            "date": "2027-07-20"
+          },
+          {
+            "number": 17,
+            "date": "2027-07-21"
+          },
+          {
+            "number": 18,
+            "date": "2027-07-22"
+          },
+          {
+            "number": 19,
+            "date": "2027-07-23"
+          },
+          {
+            "number": 20,
+            "date": "2027-07-24"
+          },
+          {
+            "number": 21,
+            "date": "2027-07-25"
+          }
+        ]
+      }
+    },
+    {
+      "id": "clasica-san-sebastian-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/san-sebastian/2027/startlist",
+        "page_heading": "2027 » 46th DSSK (Donostia San Sebastian Klasikoa) (1.UWT) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 3,
+        "teams": [
+          {
+            "name": "EF Education - EasyPost (WT)",
+            "riders": []
+          },
+          {
+            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "BARRÉ Louis",
+                "pcs_id": "louis-barre"
+              }
+            ]
+          },
+          {
+            "name": "Lidl - Trek (WT)",
+            "riders": [
+              {
+                "name": "JEGAT Jordan",
+                "pcs_id": "jordan-jegat"
+              }
+            ]
+          },
+          {
+            "name": "Uno-X Mobility (WT)",
+            "riders": [
+              {
+                "name": "KULSET Johannes",
+                "pcs_id": "johannes-kulset"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/san-sebastian-2027-result/results",
+        "start_date": "2027-07-31",
+        "end_date": "2027-07-31",
+        "stages": []
+      }
+    },
+    {
+      "id": "tour-de-pologne-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/tour-de-pologne/2027/startlist",
+        "page_heading": "2027 » 84th Tour de Pologne (2.UWT) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 3,
+        "teams": [
+          {
+            "name": "EF Education - EasyPost (WT)",
+            "riders": []
+          },
+          {
+            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "KELDERMAN Wilco",
+                "pcs_id": "wilco-kelderman"
+              },
+              {
+                "name": "VAN KERCKHOVE Matisse",
+                "pcs_id": "matisse-van-kerckhove"
+              },
+              {
+                "name": "LEMMEN Bart",
+                "pcs_id": "bart-lemmen"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/tour-de-pologne-2027-gc/results",
+        "start_date": "2027-08-02",
+        "end_date": "2027-08-08",
+        "stages": [
+          {
+            "number": 1,
+            "date": "2027-08-02"
+          },
+          {
+            "number": 2,
+            "date": "2027-08-03"
+          },
+          {
+            "number": 3,
+            "date": "2027-08-04"
+          },
+          {
+            "number": 4,
+            "date": "2027-08-05"
+          },
+          {
+            "number": 5,
+            "date": "2027-08-06"
+          },
+          {
+            "number": 6,
+            "date": "2027-08-07"
+          },
+          {
+            "number": 7,
+            "date": "2027-08-08"
+          }
+        ]
+      }
+    },
+    {
+      "id": "la-vuelta-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/vuelta-a-espana/2027/startlist",
+        "page_heading": "2027 » 82nd La Vuelta Ciclista a España (2.UWT) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 15,
+        "teams": [
+          {
+            "name": "UAE Team Emirates - XRG (WT)",
+            "riders": [
+              {
+                "name": "POGAČAR Tadej",
+                "pcs_id": "tadej-pogacar"
+              }
+            ]
+          },
+          {
+            "name": "Uno-X Mobility (WT)",
+            "riders": [
+              {
+                "name": "KULSET Johannes",
+                "pcs_id": "johannes-kulset"
+              }
+            ]
+          },
+          {
+            "name": "Movistar Team (WT)",
+            "riders": [
+              {
+                "name": "MAS Enric",
+                "pcs_id": "enric-mas"
+              },
+              {
+                "name": "UIJTDEBROEKS Cian",
+                "pcs_id": "cian-uijtdebroeks"
+              }
+            ]
+          },
+          {
+            "name": "Lidl - Trek (WT)",
+            "riders": [
+              {
+                "name": "GALL Felix",
+                "pcs_id": "felix-gall"
+              },
+              {
+                "name": "AYUSO Juan",
+                "pcs_id": "juan-ayuso-pesquera"
+              },
+              {
+                "name": "NYS Thibau",
+                "pcs_id": "thibau-nys"
+              },
+              {
+                "name": "WITHEN PHILIPSEN Albert",
+                "pcs_id": "albert-withen-philipsen"
+              },
+              {
+                "name": "JEGAT Jordan",
+                "pcs_id": "jordan-jegat"
+              },
+              {
+                "name": "MÜHLBERGER Gregor",
+                "pcs_id": "gregor-muhlberger"
+              }
+            ]
+          },
+          {
+            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "PIGANZOLI Davide",
+                "pcs_id": "davide-piganzoli"
+              },
+              {
+                "name": "VAN AERT Wout",
+                "pcs_id": "wout-van-aert"
+              },
+              {
+                "name": "JORGENSON Matteo",
+                "pcs_id": "matteo-jorgenson"
+              },
+              {
+                "name": "REX Tim",
+                "pcs_id": "tim-rex"
+              },
+              {
+                "name": "ARMIRAIL Bruno",
+                "pcs_id": "bruno-armirail"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/vuelta-a-espana-2027-gc/results",
+        "start_date": "2027-09-04",
+        "end_date": "2027-09-24",
+        "stages": [
+          {
+            "number": 1,
+            "date": "2027-09-04"
+          },
+          {
+            "number": 2,
+            "date": "2027-09-05"
+          },
+          {
+            "number": 3,
+            "date": "2027-09-06"
+          },
+          {
+            "number": 4,
+            "date": "2027-09-07"
+          },
+          {
+            "number": 5,
+            "date": "2027-09-08"
+          },
+          {
+            "number": 6,
+            "date": "2027-09-09"
+          },
+          {
+            "number": 7,
+            "date": "2027-09-10"
+          },
+          {
+            "number": 8,
+            "date": "2027-09-11"
+          },
+          {
+            "number": 9,
+            "date": "2027-09-12"
+          },
+          {
+            "number": 10,
+            "date": "2027-09-13"
+          },
+          {
+            "number": 11,
+            "date": "2027-09-14"
+          },
+          {
+            "number": 12,
+            "date": "2027-09-15"
+          },
+          {
+            "number": 13,
+            "date": "2027-09-16"
+          },
+          {
+            "number": 14,
+            "date": "2027-09-17"
+          },
+          {
+            "number": 15,
+            "date": "2027-09-18"
+          },
+          {
+            "number": 16,
+            "date": "2027-09-19"
+          },
+          {
+            "number": 17,
+            "date": "2027-09-20"
+          },
+          {
+            "number": 18,
+            "date": "2027-09-21"
+          },
+          {
+            "number": 19,
+            "date": "2027-09-22"
+          },
+          {
+            "number": 20,
+            "date": "2027-09-23"
+          },
+          {
+            "number": 21,
+            "date": "2027-09-24"
+          }
+        ]
+      }
+    },
+    {
+      "id": "gp-montreal-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/gp-montreal/2027/startlist",
+        "page_heading": "2027 » 16th Grand Prix Cycliste de Montréal (1.UWT) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 2,
+        "teams": [
+          {
+            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "LEMMEN Bart",
+                "pcs_id": "bart-lemmen"
+              }
+            ]
+          },
+          {
+            "name": "Lidl - Trek (WT)",
+            "riders": [
+              {
+                "name": "GEE-WEST Derek",
+                "pcs_id": "derek-gee"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/gp-montreal-2027-result/results",
+        "start_date": "2027-09-12",
+        "end_date": "2027-09-12",
+        "stages": []
+      }
+    },
+    {
+      "id": "il-lombardia-2027",
+      "year": 2027,
+      "startlist": {
+        "status": "preliminary",
+        "source": "https://www.procyclingstats.com/race/il-lombardia/2027/startlist",
+        "page_heading": "2027 » 121st Il Lombardia (1.UWT) — Preliminary startlist",
+        "checked_at": "2026-12-18",
+        "count": 6,
+        "teams": [
+          {
+            "name": "Lidl - Trek (WT)",
+            "riders": [
+              {
+                "name": "GEE-WEST Derek",
+                "pcs_id": "derek-gee"
+              },
+              {
+                "name": "AYUSO Juan",
+                "pcs_id": "juan-ayuso-pesquera"
+              }
+            ]
+          },
+          {
+            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "BARRÉ Louis",
+                "pcs_id": "louis-barre"
+              },
+              {
+                "name": "REX Tim",
+                "pcs_id": "tim-rex"
+              }
+            ]
+          },
+          {
+            "name": "Red Bull - BORA - hansgrohe (WT)",
+            "riders": [
+              {
+                "name": "EVENEPOEL Remco",
+                "pcs_id": "remco-evenepoel"
+              }
+            ]
+          },
+          {
+            "name": "Movistar Team (WT)",
+            "riders": [
+              {
+                "name": "MAS Enric",
+                "pcs_id": "enric-mas"
+              }
+            ]
+          }
+        ]
+      },
+      "calendar": {
+        "source": "https://www.procyclingstats.com/race/il-lombardia-2027-result/results",
+        "start_date": "2027-10-09",
+        "end_date": "2027-10-09",
+        "stages": []
+      }
     }
   ]
 }
