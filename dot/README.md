@@ -1,0 +1,22 @@
+# Dot → Peloton staging feed
+
+Production remains `main:data/peloton-feed.json`. The current GitHub Actions rebuild that file; do not make Dot a competing writer. On this branch, Dot may update only `dot/data/observations.json` and `dot/data/peloton-preview.json` (plus its audit log). No application database, players, picks, deadlines, passwords or scores may be modified.
+
+## Contract
+- Registry: `dot/road-mappings.json` contains the 30 road race keys with PCS slug evidence. Validate the displayed race, men's elite category, edition and actual navigated link each time. Do not rely on guessed slug variants; use the PCS calendar and edition/category selectors.
+- Observation schema version 1, season 2027, races array. Each race has stable id and year. See `dot/data/fixture-uae-2027.json` for example. An optional startlist contains status (preliminary or published), checked_at ISO timestamp, page_heading, source URL, count and ordered teams (name and ordered riders). Each rider has name, optional pcs_id (rider slug), bib, nationality and status. Exclude staff, footer, popular riders and unrelated links. Count exactly matches page. No results inferred from a startlist.
+- Optional calendar contains source, start_date, end_date, stages array (number/date, optionally route/distance). PCS-reported dates are held separately from organizer-verified dates.
+- Optional results array: each result contains kind (one_day, stage, gc), stage integer only for stage, status (provisional/final according to source), source, checked_at, count, rows (name, pcs_id if available, team, rank integer or DNS/DNF/DSQ/OTL status; optional time/gap). Use explicit table headings and columns, not first-table assumptions. Final GC only after last stage. Preserve results separately, do not calculate points.
+- The current app adapter reads only schema v1 (30 races, 2027) and accepts published flat startlist.riders. Preview contains that shape plus pcs_observation (team groups, preliminary data, calendar and results). Preliminary data never activates draft. Preview URL is intended for a local test instance only: https://raw.githubusercontent.com/Marqesh/Fernandos/feature/dot-peloton-data/dot/data/peloton-preview.json
+- The registry is edition-scoped; future years need an updated registry and baseline, not a hardcoded URL substitution. Keep cyclocross in its separate discipline feed, with actual event-year IDs spanning 2026–27. Do not import cyclocross into the road feed.
+
+## Run
+Fetch current main baseline read-only before each refresh. Merge successful observations into the previous observations file by race ID and field. Never clear a good observation when a page is inaccessible/empty; retain its previous timestamp. Preserve final results against provisional downgrades. Flag changed final results, drastic roster drops, date conflicts and ambiguous data for human review; no guessing.
+Run from repo root: `python -m unittest discover -s dot -p 'test_*.py'` and `python dot/validate.py`. Publish only to feature branch after both pass. A failed check means no data commit. Test output is not proof of source truth; check visible source evidence separately.
+
+## Cadence
+Weekly calendar and startlist sweep; daily refresh from seven days before start; race-day final startlist check before the race, respecting local race time; after racing check one-day results or individual stages and final GC. If no access, report it and retain prior data. No bypass of blocking or CAPTCHA.
+Start with staging and review actual unattended access, source coverage, and the local admin import before switching the production URL or integrating a single publisher.
+
+## Validation on 2026-12-18
+Existing main: 30 race IDs, two organizer-verified dates, one stage schedule, zero verified rosters. Live PCS UAE 2026: 146 rider links within 21 team groups, equal to displayed count; footer excluded. UAE 2027: 18 riders in eight team groups (one empty); explicitly preliminary. PCS reports seven stages Feb 15–21. Result page of UAE 2026 contains separate stage and GC tables (142 and 141 rows respectively, GC heading unmistakable); 2027 results are not available. No historical records transferred to the 2027 preview. Previous mapping validation covered 30 identifiers, not every startlist or result page. Need historical one-day, TT and further stage race checks and unattended scheduled access before production.
