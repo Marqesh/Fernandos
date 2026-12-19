@@ -758,5 +758,46 @@
       }
     ],
     "next_due": "Carry forward incomplete full sweep; when permitted access returns, revisit 27 known editions and official PCS calendar championship discovery. No road event falls within seven days based on the retained dates; earliest provisional date Figueira 2027-02-13, seven-day check window starts 2027-02-06. Do not treat retained PCS dates as organizer-verified."
+  },
+  "last_unattended_retry": {
+    "checked_at": "2026-12-19T05:59:58Z",
+    "run_mode": "continue_incomplete_initial_sweep",
+    "status": "pcs_access_still_blocked",
+    "scope": {
+      "configured": 30,
+      "registry_records_reviewed": 30,
+      "edition_requests_attempted": 1,
+      "bot_blocked": 1,
+      "not_attempted_after_block": 26,
+      "deferred_championships": 3,
+      "live_editions_verified": 0,
+      "changed_races": 0,
+      "retained_preliminary_rosters": 27,
+      "retained_rider_entries": 419,
+      "published_rosters_reverified": 0,
+      "results_reverified": 0
+    },
+    "attempt": {
+      "id": "figueira-champions-classic-2027",
+      "requested_edition_url": "https://www.procyclingstats.com/race/figueira-champions-classic-2027-figueira-champions-classic",
+      "observed_edition_url": null,
+      "status": "bot_blocked",
+      "action": "Stopped same-source retry without alternate navigation or bypass. Prior full-registry per-record statuses and timestamps are retained."
+    },
+    "base": {
+      "ref": "main",
+      "commit_sha": "4eb279f8df5ab73c90f47680e683c26257b1c2fa",
+      "blob_sha": "95e372f91eca9a9f78ab44de7c6b6db006539357"
+    },
+    "validation": {
+      "snapshot_commit": "66bae3e86c5ff1760be92862b800230d1475657c",
+      "snapshot_tree": "cfc903b35d6b437d0714b665b50d2e4a672e2e34",
+      "checkout": "45 SHA-verified GitHub blobs reconstructed into an exact clean tree; latest main baseline overlaid locally read-only.",
+      "unittest": "8 tests passed",
+      "validate": "Validated 30 race records; preview only",
+      "observations_unchanged": true,
+      "preview_changes": "Only baseline generated_at and source_generated_at.production metadata; no race changes"
+    },
+    "next_due": "Outstanding initial PCS sweep remains pending; no road races within seven days of retained dates. Earliest provisional date Figueira 2027-02-13."
   }
 }
