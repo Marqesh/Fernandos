@@ -9,7 +9,7 @@
         "status": "preliminary",
         "source": "https://www.procyclingstats.com/race/figueira-champions-classic-2027-figueira-champions-classic/startlist",
         "page_heading": "2027 » Figueira Champions Classic (1.Pro) — Preliminary startlist",
-        "checked_at": "2026-12-18",
+        "checked_at": "2026-12-19T15:22:41Z",
         "count": 1,
         "teams": [
           {
@@ -17,7 +17,8 @@
             "riders": [
               {
                 "name": "ALMEIDA João",
-                "pcs_id": "joao-almeida"
+                "pcs_id": "joao-almeida",
+                "nationality": "PT"
               }
             ]
           }
@@ -27,7 +28,8 @@
         "source": "https://www.procyclingstats.com/race/figueira-champions-classic-2027-figueira-champions-classic",
         "start_date": "2027-02-13",
         "end_date": "2027-02-13",
-        "stages": []
+        "stages": [],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -37,15 +39,16 @@
         "status": "preliminary",
         "source": "https://www.procyclingstats.com/race/uae-tour-2027/startlist",
         "page_heading": "2027 » 9th UAE Tour (2.UWT) — Preliminary startlist",
-        "checked_at": "2026-12-18",
-        "count": 18,
+        "checked_at": "2026-12-19T15:22:41Z",
+        "count": 20,
         "teams": [
           {
             "name": "NSN Cycling Team (WT)",
             "riders": [
               {
                 "name": "VERNON Ethan",
-                "pcs_id": "ethan-vernon"
+                "pcs_id": "ethan-vernon",
+                "nationality": "GB"
               }
             ]
           },
@@ -53,12 +56,24 @@
             "name": "UAE Team Emirates - XRG (WT)",
             "riders": [
               {
+                "name": "NOVAK Domen",
+                "pcs_id": "domen-novak",
+                "nationality": "SI"
+              },
+              {
+                "name": "VERMEERSCH Florian",
+                "pcs_id": "florian-vermeersch",
+                "nationality": "BE"
+              },
+              {
                 "name": "DEL TORO Isaac",
-                "pcs_id": "isaac-del-toro"
+                "pcs_id": "isaac-del-toro",
+                "nationality": "MX"
               },
               {
                 "name": "POGAČAR Tadej",
-                "pcs_id": "tadej-pogacar"
+                "pcs_id": "tadej-pogacar",
+                "nationality": "SI"
               }
             ]
           },
@@ -67,19 +82,23 @@
             "riders": [
               {
                 "name": "MARIT Arne",
-                "pcs_id": "arne-marit"
+                "pcs_id": "arne-marit",
+                "nationality": "BE"
               },
               {
                 "name": "MAGAGNOTTI Alessio",
-                "pcs_id": "alessio-magagnotti"
+                "pcs_id": "alessio-magagnotti",
+                "nationality": "IT"
               },
               {
                 "name": "VAN POPPEL Danny",
-                "pcs_id": "danny-van-poppel"
+                "pcs_id": "danny-van-poppel",
+                "nationality": "NL"
               },
               {
                 "name": "FINN Lorenzo Mark",
-                "pcs_id": "lorenzo-finn"
+                "pcs_id": "lorenzo-finn",
+                "nationality": "IT"
               }
             ]
           },
@@ -92,7 +111,8 @@
             "riders": [
               {
                 "name": "BERRADE Urko",
-                "pcs_id": "urko-berrade-fernandez"
+                "pcs_id": "urko-berrade-fernandez",
+                "nationality": "ES"
               }
             ]
           },
@@ -100,20 +120,24 @@
             "name": "Lidl - Trek (WT)",
             "riders": [
               {
-                "name": "VERONA Carlos",
-                "pcs_id": "carlos-verona"
+                "name": "GEE-WEST Derek",
+                "pcs_id": "derek-gee",
+                "nationality": "CA"
               },
               {
-                "name": "GEE-WEST Derek",
-                "pcs_id": "derek-gee"
+                "name": "VERONA Carlos",
+                "pcs_id": "carlos-verona",
+                "nationality": "ES"
               },
               {
                 "name": "MEEUS Jordi",
-                "pcs_id": "jordi-meeus"
+                "pcs_id": "jordi-meeus",
+                "nationality": "BE"
               },
               {
                 "name": "MILAN Jonathan",
-                "pcs_id": "jonathan-milan"
+                "pcs_id": "jonathan-milan",
+                "nationality": "IT"
               }
             ]
           },
@@ -121,20 +145,24 @@
             "name": "Decathlon CMA CGM Team (WT)",
             "riders": [
               {
+                "name": "KOOIJ Olav",
+                "pcs_id": "olav-kooij",
+                "nationality": "NL"
+              },
+              {
                 "name": "HOOLE Daan",
-                "pcs_id": "daan-hoole"
+                "pcs_id": "daan-hoole",
+                "nationality": "NL"
               },
               {
                 "name": "BISSEGGER Stefan",
-                "pcs_id": "stefan-bissegger"
+                "pcs_id": "stefan-bissegger",
+                "nationality": "CH"
               },
               {
                 "name": "RICCITELLO Matthew",
-                "pcs_id": "matthew-riccitello"
-              },
-              {
-                "name": "KOOIJ Olav",
-                "pcs_id": "olav-kooij"
+                "pcs_id": "matthew-riccitello",
+                "nationality": "US"
               }
             ]
           },
@@ -143,18 +171,20 @@
             "riders": [
               {
                 "name": "DE KLEIJN Arvid",
-                "pcs_id": "arvid-de-kleijn"
+                "pcs_id": "arvid-de-kleijn",
+                "nationality": "NL"
               },
               {
                 "name": "RONDEL Mathys",
-                "pcs_id": "mathys-rondel"
+                "pcs_id": "mathys-rondel",
+                "nationality": "FR"
               }
             ]
           }
         ]
       },
       "calendar": {
-        "source": "https://www.procyclingstats.com/race/uae-tour-2027/results",
+        "source": "https://www.procyclingstats.com/race/uae-tour-2027",
         "start_date": "2027-02-15",
         "end_date": "2027-02-21",
         "stages": [
@@ -186,7 +216,8 @@
             "number": 7,
             "date": "2027-02-21"
           }
-        ]
+        ],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -196,15 +227,16 @@
         "status": "preliminary",
         "source": "https://www.procyclingstats.com/race/volta-ao-algarve-2027-volta-ao-algarve/startlist",
         "page_heading": "2027 » Volta ao Algarve em Bicicleta (2.Pro) — Preliminary startlist",
-        "checked_at": "2026-12-18",
-        "count": 9,
+        "checked_at": "2026-12-19T15:22:41Z",
+        "count": 10,
         "teams": [
           {
             "name": "Pinarello Q36.5 Pro Cycling Team (PRT)",
             "riders": [
               {
                 "name": "PIDCOCK Tom",
-                "pcs_id": "tom-pidcock"
+                "pcs_id": "tom-pidcock",
+                "nationality": "GB"
               }
             ]
           },
@@ -213,11 +245,13 @@
             "riders": [
               {
                 "name": "EGHOLM Kristian",
-                "pcs_id": "kristian-egholm1"
+                "pcs_id": "kristian-egholm1",
+                "nationality": "DK"
               },
               {
                 "name": "WÆRENSKJOLD Søren",
-                "pcs_id": "soren-waerenskjold"
+                "pcs_id": "soren-waerenskjold",
+                "nationality": "NO"
               }
             ]
           },
@@ -226,19 +260,23 @@
             "riders": [
               {
                 "name": "SEIXAS Paul",
-                "pcs_id": "paul-seixas"
+                "pcs_id": "paul-seixas",
+                "nationality": "FR"
               },
               {
                 "name": "BENOOT Tiesj",
-                "pcs_id": "tiesj-benoot"
+                "pcs_id": "tiesj-benoot",
+                "nationality": "BE"
               },
               {
                 "name": "ANDRESEN Tobias Lund",
-                "pcs_id": "tobias-lund-andresen"
+                "pcs_id": "tobias-lund-andresen",
+                "nationality": "DK"
               },
               {
                 "name": "SIVAKOV Pavel",
-                "pcs_id": "pavel-sivakov"
+                "pcs_id": "pavel-sivakov",
+                "nationality": "FR"
               }
             ]
           },
@@ -247,7 +285,13 @@
             "riders": [
               {
                 "name": "ALMEIDA João",
-                "pcs_id": "joao-almeida"
+                "pcs_id": "joao-almeida",
+                "nationality": "PT"
+              },
+              {
+                "name": "OLIVEIRA Rui",
+                "pcs_id": "rui-oliveira",
+                "nationality": "PT"
               }
             ]
           },
@@ -256,7 +300,8 @@
             "riders": [
               {
                 "name": "KRAGH ANDERSEN Søren",
-                "pcs_id": "soren-kragh-andersen"
+                "pcs_id": "soren-kragh-andersen",
+                "nationality": "DK"
               }
             ]
           }
@@ -287,7 +332,8 @@
             "number": 5,
             "date": "2027-02-21"
           }
-        ]
+        ],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -295,33 +341,53 @@
       "year": 2027,
       "startlist": {
         "status": "preliminary",
-        "source": "https://www.procyclingstats.com/race/omloop-het-nieuwsblad/2027/startlist",
+        "source": "https://www.procyclingstats.com/race/omloop-het-nieuwsblad-2027/startlist",
         "page_heading": "2027 » 82nd Omloop Nieuwsblad ME (1.UWT) — Preliminary startlist",
-        "checked_at": "2026-12-18",
-        "count": 19,
+        "checked_at": "2026-12-19T15:22:41Z",
+        "count": 22,
         "teams": [
           {
             "name": "UAE Team Emirates - XRG (WT)",
-            "riders": []
+            "riders": [
+              {
+                "name": "VERMEERSCH Florian",
+                "pcs_id": "florian-vermeersch",
+                "nationality": "BE"
+              },
+              {
+                "name": "WELLENS Tim",
+                "pcs_id": "tim-wellens",
+                "nationality": "BE"
+              },
+              {
+                "name": "GAUTHERAT Pierre",
+                "pcs_id": "pierre-gautherat",
+                "nationality": "FR"
+              }
+            ]
           },
           {
             "name": "Red Bull - BORA - hansgrohe (WT)",
             "riders": [
               {
                 "name": "VAN DIJKE Tim",
-                "pcs_id": "tim-van-dijke"
+                "pcs_id": "tim-van-dijke",
+                "nationality": "NL"
               },
               {
                 "name": "VAN DIJKE Mick",
-                "pcs_id": "mick-van-dijke"
+                "pcs_id": "mick-van-dijke",
+                "nationality": "NL"
               },
               {
                 "name": "VERMEERSCH Gianni",
-                "pcs_id": "gianni-vermeersch"
+                "pcs_id": "gianni-vermeersch",
+                "nationality": "BE"
               },
               {
                 "name": "EVENEPOEL Remco",
-                "pcs_id": "remco-evenepoel"
+                "pcs_id": "remco-evenepoel",
+                "nationality": "BE"
               }
             ]
           },
@@ -334,28 +400,32 @@
             "riders": [
               {
                 "name": "ABRAHAMSEN Jonas",
-                "pcs_id": "jonas-abrahamsen"
+                "pcs_id": "jonas-abrahamsen",
+                "nationality": "NO"
               },
               {
                 "name": "WÆRENSKJOLD Søren",
-                "pcs_id": "soren-waerenskjold"
+                "pcs_id": "soren-waerenskjold",
+                "nationality": "NO"
               }
             ]
           },
           {
-            "name": "Soudal Safety Jogger  (WT)",
+            "name": "Soudal Safety Jogger (WT)",
             "riders": []
           },
           {
-            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "name": "Lease a Bike Men's Pro Cycling Team (WT)",
             "riders": [
               {
                 "name": "LAPORTE Christophe",
-                "pcs_id": "christophe-laporte"
+                "pcs_id": "christophe-laporte",
+                "nationality": "FR"
               },
               {
                 "name": "BRENNAN Matthew",
-                "pcs_id": "matthew-brennan"
+                "pcs_id": "matthew-brennan",
+                "nationality": "GB"
               }
             ]
           },
@@ -372,19 +442,23 @@
             "riders": [
               {
                 "name": "KRAGH ANDERSEN Søren",
-                "pcs_id": "soren-kragh-andersen"
+                "pcs_id": "soren-kragh-andersen",
+                "nationality": "DK"
               },
               {
                 "name": "THEUNS Edward",
-                "pcs_id": "edward-theuns"
+                "pcs_id": "edward-theuns",
+                "nationality": "BE"
               },
               {
                 "name": "MEEUS Jordi",
-                "pcs_id": "jordi-meeus"
+                "pcs_id": "jordi-meeus",
+                "nationality": "BE"
               },
               {
                 "name": "SUNEKÆR NORSGAARD Mathias",
-                "pcs_id": "mathias-norsgaard"
+                "pcs_id": "mathias-norsgaard",
+                "nationality": "DK"
               }
             ]
           },
@@ -404,20 +478,24 @@
             "name": "Decathlon CMA CGM Team (WT)",
             "riders": [
               {
-                "name": "HOOLE Daan",
-                "pcs_id": "daan-hoole"
-              },
-              {
                 "name": "LAPEIRA Paul",
-                "pcs_id": "paul-lapeira"
+                "pcs_id": "paul-lapeira",
+                "nationality": "FR"
               },
               {
-                "name": "ANDRESEN Tobias Lund",
-                "pcs_id": "tobias-lund-andresen"
+                "name": "HOOLE Daan",
+                "pcs_id": "daan-hoole",
+                "nationality": "NL"
               },
               {
                 "name": "BENOOT Tiesj",
-                "pcs_id": "tiesj-benoot"
+                "pcs_id": "tiesj-benoot",
+                "nationality": "BE"
+              },
+              {
+                "name": "ANDRESEN Tobias Lund",
+                "pcs_id": "tobias-lund-andresen",
+                "nationality": "DK"
               }
             ]
           },
@@ -445,26 +523,30 @@
             "name": "Tudor Pro Cycling Team (PRT)",
             "riders": [
               {
-                "name": "DE LIE Arnaud",
-                "pcs_id": "arnaud-de-lie"
-              },
-              {
                 "name": "PLUIMERS Rick",
-                "pcs_id": "rick-pluimers"
+                "pcs_id": "rick-pluimers",
+                "nationality": "NL"
               },
               {
                 "name": "TRENTIN Matteo",
-                "pcs_id": "matteo-trentin"
+                "pcs_id": "matteo-trentin",
+                "nationality": "IT"
+              },
+              {
+                "name": "DE LIE Arnaud",
+                "pcs_id": "arnaud-de-lie",
+                "nationality": "BE"
               }
             ]
           }
         ]
       },
       "calendar": {
-        "source": "https://www.procyclingstats.com/race/omloop-het-nieuwsblad-2027-result/results",
+        "source": "https://www.procyclingstats.com/race/omloop-het-nieuwsblad-2027",
         "start_date": "2027-02-27",
         "end_date": "2027-02-27",
-        "stages": []
+        "stages": [],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -472,33 +554,48 @@
       "year": 2027,
       "startlist": {
         "status": "preliminary",
-        "source": "https://www.procyclingstats.com/race/kuurne-brussel-kuurne/2027/startlist",
+        "source": "https://www.procyclingstats.com/race/kuurne-brussel-kuurne-2027/startlist",
         "page_heading": "2027 » 79th Kuurne - Brussel - Kuurne (1.Pro) — Preliminary startlist",
-        "checked_at": "2026-12-18",
-        "count": 16,
+        "checked_at": "2026-12-19T15:22:41Z",
+        "count": 19,
         "teams": [
           {
             "name": "UAE Team Emirates - XRG (WT)",
-            "riders": []
+            "riders": [
+              {
+                "name": "WELLENS Tim",
+                "pcs_id": "tim-wellens",
+                "nationality": "BE"
+              },
+              {
+                "name": "GAUTHERAT Pierre",
+                "pcs_id": "pierre-gautherat",
+                "nationality": "FR"
+              }
+            ]
           },
           {
             "name": "Decathlon CMA CGM Team (WT)",
             "riders": [
               {
                 "name": "BENOOT Tiesj",
-                "pcs_id": "tiesj-benoot"
-              },
-              {
-                "name": "ANDRESEN Tobias Lund",
-                "pcs_id": "tobias-lund-andresen"
-              },
-              {
-                "name": "LAPEIRA Paul",
-                "pcs_id": "paul-lapeira"
+                "pcs_id": "tiesj-benoot",
+                "nationality": "BE"
               },
               {
                 "name": "HOOLE Daan",
-                "pcs_id": "daan-hoole"
+                "pcs_id": "daan-hoole",
+                "nationality": "NL"
+              },
+              {
+                "name": "LAPEIRA Paul",
+                "pcs_id": "paul-lapeira",
+                "nationality": "FR"
+              },
+              {
+                "name": "ANDRESEN Tobias Lund",
+                "pcs_id": "tobias-lund-andresen",
+                "nationality": "DK"
               }
             ]
           },
@@ -506,8 +603,14 @@
             "name": "Uno-X Mobility (WT)",
             "riders": [
               {
+                "name": "ABRAHAMSEN Jonas",
+                "pcs_id": "jonas-abrahamsen",
+                "nationality": "NO"
+              },
+              {
                 "name": "WÆRENSKJOLD Søren",
-                "pcs_id": "soren-waerenskjold"
+                "pcs_id": "soren-waerenskjold",
+                "nationality": "NO"
               }
             ]
           },
@@ -519,12 +622,14 @@
             "name": "Lidl - Trek (WT)",
             "riders": [
               {
-                "name": "SUNEKÆR NORSGAARD Mathias",
-                "pcs_id": "mathias-norsgaard"
+                "name": "MEEUS Jordi",
+                "pcs_id": "jordi-meeus",
+                "nationality": "BE"
               },
               {
-                "name": "MEEUS Jordi",
-                "pcs_id": "jordi-meeus"
+                "name": "SUNEKÆR NORSGAARD Mathias",
+                "pcs_id": "mathias-norsgaard",
+                "nationality": "DK"
               }
             ]
           },
@@ -532,41 +637,49 @@
             "name": "Tudor Pro Cycling Team (PRT)",
             "riders": [
               {
-                "name": "TRENTIN Matteo",
-                "pcs_id": "matteo-trentin"
-              },
-              {
-                "name": "PLUIMERS Rick",
-                "pcs_id": "rick-pluimers"
-              },
-              {
                 "name": "ZIJLAARD Maikel",
-                "pcs_id": "maikel-zijlaard"
-              },
-              {
-                "name": "GROVES Kaden",
-                "pcs_id": "kaden-groves"
+                "pcs_id": "maikel-zijlaard",
+                "nationality": "NL"
               },
               {
                 "name": "DE KLEIJN Arvid",
-                "pcs_id": "arvid-de-kleijn"
+                "pcs_id": "arvid-de-kleijn",
+                "nationality": "NL"
+              },
+              {
+                "name": "GROVES Kaden",
+                "pcs_id": "kaden-groves",
+                "nationality": "AU"
+              },
+              {
+                "name": "PLUIMERS Rick",
+                "pcs_id": "rick-pluimers",
+                "nationality": "NL"
+              },
+              {
+                "name": "TRENTIN Matteo",
+                "pcs_id": "matteo-trentin",
+                "nationality": "IT"
               }
             ]
           },
           {
-            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "name": "Lease a Bike Men's Pro Cycling Team (WT)",
             "riders": [
               {
-                "name": "BRENNAN Matthew",
-                "pcs_id": "matthew-brennan"
+                "name": "LAPORTE Christophe",
+                "pcs_id": "christophe-laporte",
+                "nationality": "FR"
               },
               {
                 "name": "VAN KERCKHOVE Matisse",
-                "pcs_id": "matisse-van-kerckhove"
+                "pcs_id": "matisse-van-kerckhove",
+                "nationality": "BE"
               },
               {
-                "name": "LAPORTE Christophe",
-                "pcs_id": "christophe-laporte"
+                "name": "BRENNAN Matthew",
+                "pcs_id": "matthew-brennan",
+                "nationality": "GB"
               }
             ]
           },
@@ -575,17 +688,19 @@
             "riders": [
               {
                 "name": "JEANNIÈRE Emilien",
-                "pcs_id": "emilien-jeanniere"
+                "pcs_id": "emilien-jeanniere",
+                "nationality": "FR"
               }
             ]
           }
         ]
       },
       "calendar": {
-        "source": "https://www.procyclingstats.com/race/kuurne-brussel-kuurne-2027-result/results",
+        "source": "https://www.procyclingstats.com/race/kuurne-brussel-kuurne-2027",
         "start_date": "2027-02-28",
         "end_date": "2027-02-28",
-        "stages": []
+        "stages": [],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -593,21 +708,18 @@
       "year": 2027,
       "startlist": {
         "status": "preliminary",
-        "source": "https://www.procyclingstats.com/race/strade-bianche/2027/startlist",
+        "source": "https://www.procyclingstats.com/race/strade-bianche-2027/startlist",
         "page_heading": "2027 » 21st Strade Bianche (1.UWT) — Preliminary startlist",
-        "checked_at": "2026-12-18",
-        "count": 15,
+        "checked_at": "2026-12-19T15:22:41Z",
+        "count": 19,
         "teams": [
-          {
-            "name": "UAE Team Emirates - XRG (WT)",
-            "riders": []
-          },
           {
             "name": "Decathlon CMA CGM Team (WT)",
             "riders": [
               {
                 "name": "SEIXAS Paul",
-                "pcs_id": "paul-seixas"
+                "pcs_id": "paul-seixas",
+                "nationality": "FR"
               }
             ]
           },
@@ -615,20 +727,24 @@
             "name": "Red Bull - BORA - hansgrohe (WT)",
             "riders": [
               {
-                "name": "VAN GILS Maxim",
-                "pcs_id": "maxim-van-gils"
-              },
-              {
-                "name": "BOICHIS Adrien",
-                "pcs_id": "adrien-boichis"
+                "name": "VERMEERSCH Gianni",
+                "pcs_id": "gianni-vermeersch",
+                "nationality": "BE"
               },
               {
                 "name": "PELLIZZARI Giulio",
-                "pcs_id": "giulio-pellizzari"
+                "pcs_id": "giulio-pellizzari",
+                "nationality": "IT"
               },
               {
-                "name": "VERMEERSCH Gianni",
-                "pcs_id": "gianni-vermeersch"
+                "name": "BOICHIS Adrien",
+                "pcs_id": "adrien-boichis",
+                "nationality": "FR"
+              },
+              {
+                "name": "VAN GILS Maxim",
+                "pcs_id": "maxim-van-gils",
+                "nationality": "BE"
               }
             ]
           },
@@ -637,7 +753,8 @@
             "riders": [
               {
                 "name": "GRÉGOIRE Romain",
-                "pcs_id": "romain-gregoire"
+                "pcs_id": "romain-gregoire",
+                "nationality": "FR"
               }
             ]
           },
@@ -645,12 +762,14 @@
             "name": "Uno-X Mobility (WT)",
             "riders": [
               {
-                "name": "KRON Andreas",
-                "pcs_id": "andreas-kron"
+                "name": "ABRAHAMSEN Jonas",
+                "pcs_id": "jonas-abrahamsen",
+                "nationality": "NO"
               },
               {
-                "name": "ABRAHAMSEN Jonas",
-                "pcs_id": "jonas-abrahamsen"
+                "name": "KRON Andreas",
+                "pcs_id": "andreas-kron",
+                "nationality": "DK"
               }
             ]
           },
@@ -659,7 +778,8 @@
             "riders": [
               {
                 "name": "PIDCOCK Tom",
-                "pcs_id": "tom-pidcock"
+                "pcs_id": "tom-pidcock",
+                "nationality": "GB"
               }
             ]
           },
@@ -671,12 +791,14 @@
             "name": "Lidl - Trek (WT)",
             "riders": [
               {
-                "name": "WITHEN PHILIPSEN Albert",
-                "pcs_id": "albert-withen-philipsen"
+                "name": "KRAGH ANDERSEN Søren",
+                "pcs_id": "soren-kragh-andersen",
+                "nationality": "DK"
               },
               {
-                "name": "KRAGH ANDERSEN Søren",
-                "pcs_id": "soren-kragh-andersen"
+                "name": "WITHEN PHILIPSEN Albert",
+                "pcs_id": "albert-withen-philipsen",
+                "nationality": "DK"
               }
             ]
           },
@@ -685,34 +807,64 @@
             "riders": [
               {
                 "name": "HIRSCHI Marc",
-                "pcs_id": "marc-hirschi"
+                "pcs_id": "marc-hirschi",
+                "nationality": "CH"
               }
             ]
           },
           {
-            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "name": "Lease a Bike Men's Pro Cycling Team (WT)",
             "riders": [
               {
-                "name": "VAN AERT Wout",
-                "pcs_id": "wout-van-aert"
+                "name": "BARRÉ Louis",
+                "pcs_id": "louis-barre",
+                "nationality": "FR"
               },
               {
                 "name": "VAN KERCKHOVE Matisse",
-                "pcs_id": "matisse-van-kerckhove"
+                "pcs_id": "matisse-van-kerckhove",
+                "nationality": "BE"
               },
               {
-                "name": "BARRÉ Louis",
-                "pcs_id": "louis-barre"
+                "name": "VAN AERT Wout",
+                "pcs_id": "wout-van-aert",
+                "nationality": "BE"
+              }
+            ]
+          },
+          {
+            "name": "UAE Team Emirates - XRG (WT)",
+            "riders": [
+              {
+                "name": "WELLENS Tim",
+                "pcs_id": "tim-wellens",
+                "nationality": "BE"
+              },
+              {
+                "name": "MCNULTY Brandon",
+                "pcs_id": "brandon-mcnulty",
+                "nationality": "US"
+              },
+              {
+                "name": "POGAČAR Tadej",
+                "pcs_id": "tadej-pogacar",
+                "nationality": "SI"
+              },
+              {
+                "name": "DEL TORO Isaac",
+                "pcs_id": "isaac-del-toro",
+                "nationality": "MX"
               }
             ]
           }
         ]
       },
       "calendar": {
-        "source": "https://www.procyclingstats.com/race/strade-bianche-2027/results",
+        "source": "https://www.procyclingstats.com/race/strade-bianche-2027",
         "start_date": "2027-03-06",
         "end_date": "2027-03-06",
-        "stages": []
+        "stages": [],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -720,17 +872,28 @@
       "year": 2027,
       "startlist": {
         "status": "preliminary",
-        "source": "https://www.procyclingstats.com/race/paris-nice/2027/startlist",
+        "source": "https://www.procyclingstats.com/race/paris-nice-2027/startlist",
         "page_heading": "2027 » 85th Paris-Nice (2.UWT) — Preliminary startlist",
-        "checked_at": "2026-12-18",
-        "count": 22,
+        "checked_at": "2026-12-19T15:22:41Z",
+        "count": 24,
         "teams": [
           {
             "name": "UAE Team Emirates - XRG (WT)",
             "riders": [
               {
+                "name": "GAUTHERAT Pierre",
+                "pcs_id": "pierre-gautherat",
+                "nationality": "FR"
+              },
+              {
+                "name": "SOLER Marc",
+                "pcs_id": "marc-soler",
+                "nationality": "ES"
+              },
+              {
                 "name": "ALMEIDA João",
-                "pcs_id": "joao-almeida"
+                "pcs_id": "joao-almeida",
+                "nationality": "PT"
               }
             ]
           },
@@ -739,11 +902,13 @@
             "riders": [
               {
                 "name": "SHEFFIELD Magnus",
-                "pcs_id": "magnus-sheffield"
+                "pcs_id": "magnus-sheffield",
+                "nationality": "US"
               },
               {
                 "name": "WÆRENSKJOLD Søren",
-                "pcs_id": "soren-waerenskjold"
+                "pcs_id": "soren-waerenskjold",
+                "nationality": "NO"
               }
             ]
           },
@@ -752,11 +917,13 @@
             "riders": [
               {
                 "name": "JEANNIÈRE Emilien",
-                "pcs_id": "emilien-jeanniere"
+                "pcs_id": "emilien-jeanniere",
+                "nationality": "FR"
               },
               {
                 "name": "COSTIOU Ewen",
-                "pcs_id": "ewen-costiou"
+                "pcs_id": "ewen-costiou",
+                "nationality": "FR"
               }
             ]
           },
@@ -765,11 +932,13 @@
             "riders": [
               {
                 "name": "TUCKWELL Luke",
-                "pcs_id": "luke-tuckwell"
+                "pcs_id": "luke-tuckwell",
+                "nationality": "AU"
               },
               {
                 "name": "STEINHAUSER Georg",
-                "pcs_id": "georg-steinhauser"
+                "pcs_id": "georg-steinhauser",
+                "nationality": "DE"
               }
             ]
           },
@@ -782,23 +951,28 @@
             "riders": [
               {
                 "name": "GEE-WEST Derek",
-                "pcs_id": "derek-gee"
+                "pcs_id": "derek-gee",
+                "nationality": "CA"
               },
               {
                 "name": "BERNARD Julien",
-                "pcs_id": "julien-bernard"
+                "pcs_id": "julien-bernard",
+                "nationality": "FR"
               },
               {
                 "name": "THEUNS Edward",
-                "pcs_id": "edward-theuns"
+                "pcs_id": "edward-theuns",
+                "nationality": "BE"
               },
               {
                 "name": "JEGAT Jordan",
-                "pcs_id": "jordan-jegat"
+                "pcs_id": "jordan-jegat",
+                "nationality": "FR"
               },
               {
                 "name": "MEEUS Jordi",
-                "pcs_id": "jordi-meeus"
+                "pcs_id": "jordi-meeus",
+                "nationality": "BE"
               }
             ]
           },
@@ -806,20 +980,24 @@
             "name": "Decathlon CMA CGM Team (WT)",
             "riders": [
               {
-                "name": "BISSEGGER Stefan",
-                "pcs_id": "stefan-bissegger"
+                "name": "SIVAKOV Pavel",
+                "pcs_id": "pavel-sivakov",
+                "nationality": "FR"
               },
               {
-                "name": "SIVAKOV Pavel",
-                "pcs_id": "pavel-sivakov"
+                "name": "BISSEGGER Stefan",
+                "pcs_id": "stefan-bissegger",
+                "nationality": "CH"
               },
               {
                 "name": "BISIAUX Léo",
-                "pcs_id": "leo-bisiaux"
+                "pcs_id": "leo-bisiaux",
+                "nationality": "FR"
               },
               {
                 "name": "ANDRESEN Tobias Lund",
-                "pcs_id": "tobias-lund-andresen"
+                "pcs_id": "tobias-lund-andresen",
+                "nationality": "DK"
               }
             ]
           },
@@ -828,39 +1006,45 @@
             "riders": [
               {
                 "name": "TRENTIN Matteo",
-                "pcs_id": "matteo-trentin"
+                "pcs_id": "matteo-trentin",
+                "nationality": "IT"
               }
             ]
           },
           {
-            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "name": "Lease a Bike Men's Pro Cycling Team (WT)",
             "riders": [
               {
                 "name": "DONOVAN Mark",
-                "pcs_id": "mark-donovan"
+                "pcs_id": "mark-donovan",
+                "nationality": "GB"
               },
               {
                 "name": "LEMMEN Bart",
-                "pcs_id": "bart-lemmen"
+                "pcs_id": "bart-lemmen",
+                "nationality": "NL"
               },
               {
                 "name": "REX Tim",
-                "pcs_id": "tim-rex"
+                "pcs_id": "tim-rex",
+                "nationality": "BE"
               },
               {
                 "name": "KELDERMAN Wilco",
-                "pcs_id": "wilco-kelderman"
+                "pcs_id": "wilco-kelderman",
+                "nationality": "NL"
               },
               {
                 "name": "JORGENSON Matteo",
-                "pcs_id": "matteo-jorgenson"
+                "pcs_id": "matteo-jorgenson",
+                "nationality": "US"
               }
             ]
           }
         ]
       },
       "calendar": {
-        "source": "https://www.procyclingstats.com/race/paris-nice-2027-gc/results",
+        "source": "https://www.procyclingstats.com/race/paris-nice-2027",
         "start_date": "2027-03-07",
         "end_date": "2027-03-14",
         "stages": [
@@ -896,7 +1080,8 @@
             "number": 8,
             "date": "2027-03-14"
           }
-        ]
+        ],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -904,25 +1089,28 @@
       "year": 2027,
       "startlist": {
         "status": "preliminary",
-        "source": "https://www.procyclingstats.com/race/tirreno-adriatico/2027/startlist",
+        "source": "https://www.procyclingstats.com/race/tirreno-adriatico-2027/startlist",
         "page_heading": "2027 » 62nd Tirreno-Adriatico (2.UWT) — Preliminary startlist",
-        "checked_at": "2026-12-18",
-        "count": 22,
+        "checked_at": "2026-12-19T15:22:41Z",
+        "count": 25,
         "teams": [
           {
             "name": "Decathlon CMA CGM Team (WT)",
             "riders": [
               {
                 "name": "SEIXAS Paul",
-                "pcs_id": "paul-seixas"
+                "pcs_id": "paul-seixas",
+                "nationality": "FR"
               },
               {
                 "name": "HOOLE Daan",
-                "pcs_id": "daan-hoole"
+                "pcs_id": "daan-hoole",
+                "nationality": "NL"
               },
               {
                 "name": "KOOIJ Olav",
-                "pcs_id": "olav-kooij"
+                "pcs_id": "olav-kooij",
+                "nationality": "NL"
               }
             ]
           },
@@ -931,11 +1119,13 @@
             "riders": [
               {
                 "name": "BUITRAGO Santiago",
-                "pcs_id": "santiago-buitrago-sanchez"
+                "pcs_id": "santiago-buitrago-sanchez",
+                "nationality": "CO"
               },
               {
                 "name": "GIRMAY Biniam",
-                "pcs_id": "biniam-girmay"
+                "pcs_id": "biniam-girmay",
+                "nationality": "ER"
               }
             ]
           },
@@ -944,7 +1134,8 @@
             "riders": [
               {
                 "name": "GRÉGOIRE Romain",
-                "pcs_id": "romain-gregoire"
+                "pcs_id": "romain-gregoire",
+                "nationality": "FR"
               }
             ]
           },
@@ -953,11 +1144,13 @@
             "riders": [
               {
                 "name": "PELLIZZARI Giulio",
-                "pcs_id": "giulio-pellizzari"
+                "pcs_id": "giulio-pellizzari",
+                "nationality": "IT"
               },
               {
                 "name": "BOICHIS Adrien",
-                "pcs_id": "adrien-boichis"
+                "pcs_id": "adrien-boichis",
+                "nationality": "FR"
               }
             ]
           },
@@ -966,7 +1159,8 @@
             "riders": [
               {
                 "name": "POWLESS Neilson",
-                "pcs_id": "neilson-powless"
+                "pcs_id": "neilson-powless",
+                "nationality": "US"
               }
             ]
           },
@@ -975,11 +1169,13 @@
             "riders": [
               {
                 "name": "PEDERSEN Mads",
-                "pcs_id": "mads-pedersen"
+                "pcs_id": "mads-pedersen",
+                "nationality": "DK"
               },
               {
                 "name": "SKJELMOSE Mattias",
-                "pcs_id": "mattias-skjelmose-jensen"
+                "pcs_id": "mattias-skjelmose-jensen",
+                "nationality": "DK"
               }
             ]
           },
@@ -987,45 +1183,64 @@
             "name": "Tudor Pro Cycling Team (PRT)",
             "riders": [
               {
-                "name": "KÜNG Stefan",
-                "pcs_id": "stefan-kung"
+                "name": "PLUIMERS Rick",
+                "pcs_id": "rick-pluimers",
+                "nationality": "NL"
+              },
+              {
+                "name": "VOISARD Yannis",
+                "pcs_id": "yannis-voisard",
+                "nationality": "CH"
               },
               {
                 "name": "GROVES Kaden",
-                "pcs_id": "kaden-groves"
+                "pcs_id": "kaden-groves",
+                "nationality": "AU"
               },
               {
                 "name": "ZIJLAARD Maikel",
-                "pcs_id": "maikel-zijlaard"
+                "pcs_id": "maikel-zijlaard",
+                "nationality": "NL"
               },
               {
-                "name": "PLUIMERS Rick",
-                "pcs_id": "rick-pluimers"
+                "name": "KÜNG Stefan",
+                "pcs_id": "stefan-kung",
+                "nationality": "CH"
               }
             ]
           },
           {
-            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "name": "Lease a Bike Men's Pro Cycling Team (WT)",
             "riders": [
               {
+                "name": "CAMPENAERTS Victor",
+                "pcs_id": "victor-campenaerts",
+                "nationality": "BE"
+              },
+              {
                 "name": "ARMIRAIL Bruno",
-                "pcs_id": "bruno-armirail"
+                "pcs_id": "bruno-armirail",
+                "nationality": "FR"
               },
               {
                 "name": "NORDHAGEN Jørgen",
-                "pcs_id": "jorgen-nordhagen"
+                "pcs_id": "jorgen-nordhagen",
+                "nationality": "NO"
               },
               {
                 "name": "BRENNAN Matthew",
-                "pcs_id": "matthew-brennan"
+                "pcs_id": "matthew-brennan",
+                "nationality": "GB"
               },
               {
                 "name": "VINGEGAARD Jonas",
-                "pcs_id": "jonas-vingegaard"
+                "pcs_id": "jonas-vingegaard",
+                "nationality": "DK"
               },
               {
                 "name": "VAN AERT Wout",
-                "pcs_id": "wout-van-aert"
+                "pcs_id": "wout-van-aert",
+                "nationality": "BE"
               }
             ]
           },
@@ -1033,8 +1248,14 @@
             "name": "UAE Team Emirates - XRG (WT)",
             "riders": [
               {
+                "name": "DEL TORO Isaac",
+                "pcs_id": "isaac-del-toro",
+                "nationality": "MX"
+              },
+              {
                 "name": "MCNULTY Brandon",
-                "pcs_id": "brandon-mcnulty"
+                "pcs_id": "brandon-mcnulty",
+                "nationality": "US"
               }
             ]
           },
@@ -1043,14 +1264,15 @@
             "riders": [
               {
                 "name": "ABRAHAMSEN Jonas",
-                "pcs_id": "jonas-abrahamsen"
+                "pcs_id": "jonas-abrahamsen",
+                "nationality": "NO"
               }
             ]
           }
         ]
       },
       "calendar": {
-        "source": "https://www.procyclingstats.com/race/tirreno-adriatico-2027-gc/results",
+        "source": "https://www.procyclingstats.com/race/tirreno-adriatico-2027",
         "start_date": "2027-03-08",
         "end_date": "2027-03-14",
         "stages": [
@@ -1082,7 +1304,8 @@
             "number": 7,
             "date": "2027-03-14"
           }
-        ]
+        ],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -1090,17 +1313,33 @@
       "year": 2027,
       "startlist": {
         "status": "preliminary",
-        "source": "https://www.procyclingstats.com/race/milano-sanremo/2027/startlist",
+        "source": "https://www.procyclingstats.com/race/milano-sanremo-2027/startlist",
         "page_heading": "2027 » 118th Milano-Sanremo (1.UWT) — Preliminary startlist",
-        "checked_at": "2026-12-18",
-        "count": 14,
+        "checked_at": "2026-12-19T15:22:41Z",
+        "count": 16,
         "teams": [
+          {
+            "name": "UAE Team Emirates - XRG (WT)",
+            "riders": [
+              {
+                "name": "DEL TORO Isaac",
+                "pcs_id": "isaac-del-toro",
+                "nationality": "MX"
+              },
+              {
+                "name": "MORGADO António",
+                "pcs_id": "antonio-morgado",
+                "nationality": "PT"
+              }
+            ]
+          },
           {
             "name": "NSN Cycling Team (WT)",
             "riders": [
               {
                 "name": "GIRMAY Biniam",
-                "pcs_id": "biniam-girmay"
+                "pcs_id": "biniam-girmay",
+                "nationality": "ER"
               }
             ]
           },
@@ -1109,7 +1348,8 @@
             "riders": [
               {
                 "name": "PIDCOCK Tom",
-                "pcs_id": "tom-pidcock"
+                "pcs_id": "tom-pidcock",
+                "nationality": "GB"
               }
             ]
           },
@@ -1118,15 +1358,18 @@
             "riders": [
               {
                 "name": "EVENEPOEL Remco",
-                "pcs_id": "remco-evenepoel"
+                "pcs_id": "remco-evenepoel",
+                "nationality": "BE"
               },
               {
                 "name": "VAN GILS Maxim",
-                "pcs_id": "maxim-van-gils"
+                "pcs_id": "maxim-van-gils",
+                "nationality": "BE"
               },
               {
                 "name": "VERMEERSCH Gianni",
-                "pcs_id": "gianni-vermeersch"
+                "pcs_id": "gianni-vermeersch",
+                "nationality": "BE"
               }
             ]
           },
@@ -1139,15 +1382,18 @@
             "riders": [
               {
                 "name": "PEDERSEN Mads",
-                "pcs_id": "mads-pedersen"
+                "pcs_id": "mads-pedersen",
+                "nationality": "DK"
               },
               {
                 "name": "GANNA Filippo",
-                "pcs_id": "filippo-ganna"
+                "pcs_id": "filippo-ganna",
+                "nationality": "IT"
               },
               {
                 "name": "KRAGH ANDERSEN Søren",
-                "pcs_id": "soren-kragh-andersen"
+                "pcs_id": "soren-kragh-andersen",
+                "nationality": "DK"
               }
             ]
           },
@@ -1156,7 +1402,8 @@
             "riders": [
               {
                 "name": "KOOIJ Olav",
-                "pcs_id": "olav-kooij"
+                "pcs_id": "olav-kooij",
+                "nationality": "NL"
               }
             ]
           },
@@ -1165,38 +1412,44 @@
             "riders": [
               {
                 "name": "GROVES Kaden",
-                "pcs_id": "kaden-groves"
+                "pcs_id": "kaden-groves",
+                "nationality": "AU"
               }
             ]
           },
           {
-            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "name": "Lease a Bike Men's Pro Cycling Team (WT)",
             "riders": [
               {
                 "name": "BRENNAN Matthew",
-                "pcs_id": "matthew-brennan"
+                "pcs_id": "matthew-brennan",
+                "nationality": "GB"
               },
               {
                 "name": "VAN AERT Wout",
-                "pcs_id": "wout-van-aert"
+                "pcs_id": "wout-van-aert",
+                "nationality": "BE"
               },
               {
                 "name": "JORGENSON Matteo",
-                "pcs_id": "matteo-jorgenson"
+                "pcs_id": "matteo-jorgenson",
+                "nationality": "US"
               },
               {
                 "name": "LAPORTE Christophe",
-                "pcs_id": "christophe-laporte"
+                "pcs_id": "christophe-laporte",
+                "nationality": "FR"
               }
             ]
           }
         ]
       },
       "calendar": {
-        "source": "https://www.procyclingstats.com/race/milano-sanremo-2027-result/results",
+        "source": "https://www.procyclingstats.com/race/milano-sanremo-2027",
         "start_date": "2027-03-20",
         "end_date": "2027-03-20",
-        "stages": []
+        "stages": [],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -1204,17 +1457,48 @@
       "year": 2027,
       "startlist": {
         "status": "preliminary",
-        "source": "https://www.procyclingstats.com/race/volta-a-catalunya/2027/startlist",
+        "source": "https://www.procyclingstats.com/race/volta-a-catalunya-2027/startlist",
         "page_heading": "2027 » 106th Volta Ciclista a Catalunya (2.UWT) — Preliminary startlist",
-        "checked_at": "2026-12-18",
-        "count": 21,
+        "checked_at": "2026-12-19T15:22:41Z",
+        "count": 27,
         "teams": [
+          {
+            "name": "UAE Team Emirates - XRG (WT)",
+            "riders": [
+              {
+                "name": "NOVAK Domen",
+                "pcs_id": "domen-novak",
+                "nationality": "SI"
+              },
+              {
+                "name": "PERICAS Adrià",
+                "pcs_id": "adria-pericas-capdevila",
+                "nationality": "ES"
+              },
+              {
+                "name": "BALDERSTONE Abel",
+                "pcs_id": "abel-balderstone-roumens",
+                "nationality": "ES"
+              },
+              {
+                "name": "SOLER Marc",
+                "pcs_id": "marc-soler",
+                "nationality": "ES"
+              },
+              {
+                "name": "DEL TORO Isaac",
+                "pcs_id": "isaac-del-toro",
+                "nationality": "MX"
+              }
+            ]
+          },
           {
             "name": "Movistar Team (WT)",
             "riders": [
               {
                 "name": "MAS Enric",
-                "pcs_id": "enric-mas"
+                "pcs_id": "enric-mas",
+                "nationality": "ES"
               }
             ]
           },
@@ -1223,7 +1507,8 @@
             "riders": [
               {
                 "name": "BUITRAGO Santiago",
-                "pcs_id": "santiago-buitrago-sanchez"
+                "pcs_id": "santiago-buitrago-sanchez",
+                "nationality": "CO"
               }
             ]
           },
@@ -1232,7 +1517,8 @@
             "riders": [
               {
                 "name": "PIDCOCK Tom",
-                "pcs_id": "tom-pidcock"
+                "pcs_id": "tom-pidcock",
+                "nationality": "GB"
               }
             ]
           },
@@ -1241,23 +1527,28 @@
             "riders": [
               {
                 "name": "STEINHAUSER Georg",
-                "pcs_id": "georg-steinhauser"
+                "pcs_id": "georg-steinhauser",
+                "nationality": "DE"
               },
               {
                 "name": "LIPOWITZ Florian",
-                "pcs_id": "florian-lipowitz"
+                "pcs_id": "florian-lipowitz",
+                "nationality": "DE"
               },
               {
                 "name": "HINDLEY Jai",
-                "pcs_id": "jai-hindley"
+                "pcs_id": "jai-hindley",
+                "nationality": "AU"
               },
               {
                 "name": "FINN Lorenzo Mark",
-                "pcs_id": "lorenzo-finn"
+                "pcs_id": "lorenzo-finn",
+                "nationality": "IT"
               },
               {
                 "name": "PELLIZZARI Giulio",
-                "pcs_id": "giulio-pellizzari"
+                "pcs_id": "giulio-pellizzari",
+                "nationality": "IT"
               }
             ]
           },
@@ -1265,16 +1556,24 @@
             "name": "Lidl - Trek (WT)",
             "riders": [
               {
+                "name": "GALL Felix",
+                "pcs_id": "felix-gall",
+                "nationality": "AT"
+              },
+              {
                 "name": "AYUSO Juan",
-                "pcs_id": "juan-ayuso-pesquera"
+                "pcs_id": "juan-ayuso-pesquera",
+                "nationality": "ES"
               },
               {
                 "name": "VERONA Carlos",
-                "pcs_id": "carlos-verona"
+                "pcs_id": "carlos-verona",
+                "nationality": "ES"
               },
               {
                 "name": "MÜHLBERGER Gregor",
-                "pcs_id": "gregor-muhlberger"
+                "pcs_id": "gregor-muhlberger",
+                "nationality": "AT"
               }
             ]
           },
@@ -1282,12 +1581,14 @@
             "name": "Decathlon CMA CGM Team (WT)",
             "riders": [
               {
-                "name": "RICCITELLO Matthew",
-                "pcs_id": "matthew-riccitello"
+                "name": "BISIAUX Léo",
+                "pcs_id": "leo-bisiaux",
+                "nationality": "FR"
               },
               {
-                "name": "BISIAUX Léo",
-                "pcs_id": "leo-bisiaux"
+                "name": "RICCITELLO Matthew",
+                "pcs_id": "matthew-riccitello",
+                "nationality": "US"
               }
             ]
           },
@@ -1296,47 +1597,55 @@
             "riders": [
               {
                 "name": "HIRSCHI Marc",
-                "pcs_id": "marc-hirschi"
+                "pcs_id": "marc-hirschi",
+                "nationality": "CH"
               },
               {
                 "name": "RONDEL Mathys",
-                "pcs_id": "mathys-rondel"
+                "pcs_id": "mathys-rondel",
+                "nationality": "FR"
               }
             ]
           },
           {
-            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "name": "Lease a Bike Men's Pro Cycling Team (WT)",
             "riders": [
               {
                 "name": "ARMIRAIL Bruno",
-                "pcs_id": "bruno-armirail"
+                "pcs_id": "bruno-armirail",
+                "nationality": "FR"
               },
               {
                 "name": "LEMMEN Bart",
-                "pcs_id": "bart-lemmen"
+                "pcs_id": "bart-lemmen",
+                "nationality": "NL"
               },
               {
                 "name": "ZINGLE Axel",
-                "pcs_id": "axel-zingle"
+                "pcs_id": "axel-zingle",
+                "nationality": "FR"
               },
               {
                 "name": "KELDERMAN Wilco",
-                "pcs_id": "wilco-kelderman"
+                "pcs_id": "wilco-kelderman",
+                "nationality": "NL"
               },
               {
                 "name": "PIGANZOLI Davide",
-                "pcs_id": "davide-piganzoli"
+                "pcs_id": "davide-piganzoli",
+                "nationality": "IT"
               },
               {
                 "name": "KUSS Sepp",
-                "pcs_id": "sepp-kuss"
+                "pcs_id": "sepp-kuss",
+                "nationality": "US"
               }
             ]
           }
         ]
       },
       "calendar": {
-        "source": "https://www.procyclingstats.com/race/volta-a-catalunya-2027-gc/results",
+        "source": "https://www.procyclingstats.com/race/volta-a-catalunya-2027",
         "start_date": "2027-03-22",
         "end_date": "2027-03-28",
         "stages": [
@@ -1368,7 +1677,8 @@
             "number": 7,
             "date": "2027-03-28"
           }
-        ]
+        ],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -1376,21 +1686,43 @@
       "year": 2027,
       "startlist": {
         "status": "preliminary",
-        "source": "https://www.procyclingstats.com/race/e3-harelbeke/2027/startlist",
+        "source": "https://www.procyclingstats.com/race/e3-harelbeke-2027/startlist",
         "page_heading": "2027 » 69th E3 Saxo Classic ME (1.UWT) — Preliminary startlist",
-        "checked_at": "2026-12-18",
-        "count": 14,
+        "checked_at": "2026-12-19T15:22:41Z",
+        "count": 17,
         "teams": [
+          {
+            "name": "UAE Team Emirates - XRG (WT)",
+            "riders": [
+              {
+                "name": "VERMEERSCH Florian",
+                "pcs_id": "florian-vermeersch",
+                "nationality": "BE"
+              },
+              {
+                "name": "WELLENS Tim",
+                "pcs_id": "tim-wellens",
+                "nationality": "BE"
+              },
+              {
+                "name": "MORGADO António",
+                "pcs_id": "antonio-morgado",
+                "nationality": "PT"
+              }
+            ]
+          },
           {
             "name": "Uno-X Mobility (WT)",
             "riders": [
               {
-                "name": "CHARMIG Anthon",
-                "pcs_id": "anthon-charmig"
+                "name": "ABRAHAMSEN Jonas",
+                "pcs_id": "jonas-abrahamsen",
+                "nationality": "NO"
               },
               {
-                "name": "ABRAHAMSEN Jonas",
-                "pcs_id": "jonas-abrahamsen"
+                "name": "CHARMIG Anthon",
+                "pcs_id": "anthon-charmig",
+                "nationality": "DK"
               }
             ]
           },
@@ -1398,16 +1730,19 @@
             "name": "Decathlon CMA CGM Team (WT)",
             "riders": [
               {
-                "name": "BENOOT Tiesj",
-                "pcs_id": "tiesj-benoot"
+                "name": "LAPEIRA Paul",
+                "pcs_id": "paul-lapeira",
+                "nationality": "FR"
               },
               {
                 "name": "ANDRESEN Tobias Lund",
-                "pcs_id": "tobias-lund-andresen"
+                "pcs_id": "tobias-lund-andresen",
+                "nationality": "DK"
               },
               {
-                "name": "LAPEIRA Paul",
-                "pcs_id": "paul-lapeira"
+                "name": "BENOOT Tiesj",
+                "pcs_id": "tiesj-benoot",
+                "nationality": "BE"
               }
             ]
           },
@@ -1416,7 +1751,8 @@
             "riders": [
               {
                 "name": "VERMEERSCH Gianni",
-                "pcs_id": "gianni-vermeersch"
+                "pcs_id": "gianni-vermeersch",
+                "nationality": "BE"
               }
             ]
           },
@@ -1428,16 +1764,19 @@
             "name": "Lidl - Trek (WT)",
             "riders": [
               {
-                "name": "NYS Thibau",
-                "pcs_id": "thibau-nys"
+                "name": "GANNA Filippo",
+                "pcs_id": "filippo-ganna",
+                "nationality": "IT"
               },
               {
                 "name": "PEDERSEN Mads",
-                "pcs_id": "mads-pedersen"
+                "pcs_id": "mads-pedersen",
+                "nationality": "DK"
               },
               {
-                "name": "GANNA Filippo",
-                "pcs_id": "filippo-ganna"
+                "name": "NYS Thibau",
+                "pcs_id": "thibau-nys",
+                "nationality": "BE"
               }
             ]
           },
@@ -1446,38 +1785,44 @@
             "riders": [
               {
                 "name": "GROVES Kaden",
-                "pcs_id": "kaden-groves"
+                "pcs_id": "kaden-groves",
+                "nationality": "AU"
               },
               {
                 "name": "PLUIMERS Rick",
-                "pcs_id": "rick-pluimers"
+                "pcs_id": "rick-pluimers",
+                "nationality": "NL"
               }
             ]
           },
           {
-            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "name": "Lease a Bike Men's Pro Cycling Team (WT)",
             "riders": [
               {
-                "name": "BRENNAN Matthew",
-                "pcs_id": "matthew-brennan"
+                "name": "LAPORTE Christophe",
+                "pcs_id": "christophe-laporte",
+                "nationality": "FR"
               },
               {
                 "name": "VAN KERCKHOVE Matisse",
-                "pcs_id": "matisse-van-kerckhove"
+                "pcs_id": "matisse-van-kerckhove",
+                "nationality": "BE"
               },
               {
-                "name": "LAPORTE Christophe",
-                "pcs_id": "christophe-laporte"
+                "name": "BRENNAN Matthew",
+                "pcs_id": "matthew-brennan",
+                "nationality": "GB"
               }
             ]
           }
         ]
       },
       "calendar": {
-        "source": "https://www.procyclingstats.com/race/e3-harelbeke-2027-result/results",
+        "source": "https://www.procyclingstats.com/race/e3-harelbeke-2027",
         "start_date": "2027-03-26",
         "end_date": "2027-03-26",
-        "stages": []
+        "stages": [],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -1485,25 +1830,28 @@
       "year": 2027,
       "startlist": {
         "status": "preliminary",
-        "source": "https://www.procyclingstats.com/race/ronde-van-vlaanderen/2027/startlist",
+        "source": "https://www.procyclingstats.com/race/ronde-van-vlaanderen-2027/startlist",
         "page_heading": "2027 » 111th Ronde van Vlaanderen ME (1.UWT) — Preliminary startlist",
-        "checked_at": "2026-12-18",
-        "count": 19,
+        "checked_at": "2026-12-19T15:22:41Z",
+        "count": 23,
         "teams": [
           {
             "name": "Uno-X Mobility (WT)",
             "riders": [
               {
                 "name": "ABRAHAMSEN Jonas",
-                "pcs_id": "jonas-abrahamsen"
+                "pcs_id": "jonas-abrahamsen",
+                "nationality": "NO"
               },
               {
                 "name": "CHARMIG Anthon",
-                "pcs_id": "anthon-charmig"
+                "pcs_id": "anthon-charmig",
+                "nationality": "DK"
               },
               {
                 "name": "SHEFFIELD Magnus",
-                "pcs_id": "magnus-sheffield"
+                "pcs_id": "magnus-sheffield",
+                "nationality": "US"
               }
             ]
           },
@@ -1511,20 +1859,24 @@
             "name": "Decathlon CMA CGM Team (WT)",
             "riders": [
               {
-                "name": "LAPEIRA Paul",
-                "pcs_id": "paul-lapeira"
+                "name": "HOOLE Daan",
+                "pcs_id": "daan-hoole",
+                "nationality": "NL"
               },
               {
-                "name": "HOOLE Daan",
-                "pcs_id": "daan-hoole"
+                "name": "LAPEIRA Paul",
+                "pcs_id": "paul-lapeira",
+                "nationality": "FR"
               },
               {
                 "name": "ANDRESEN Tobias Lund",
-                "pcs_id": "tobias-lund-andresen"
+                "pcs_id": "tobias-lund-andresen",
+                "nationality": "DK"
               },
               {
                 "name": "BENOOT Tiesj",
-                "pcs_id": "tiesj-benoot"
+                "pcs_id": "tiesj-benoot",
+                "nationality": "BE"
               }
             ]
           },
@@ -1533,11 +1885,13 @@
             "riders": [
               {
                 "name": "VERMEERSCH Gianni",
-                "pcs_id": "gianni-vermeersch"
+                "pcs_id": "gianni-vermeersch",
+                "nationality": "BE"
               },
               {
                 "name": "EVENEPOEL Remco",
-                "pcs_id": "remco-evenepoel"
+                "pcs_id": "remco-evenepoel",
+                "nationality": "BE"
               }
             ]
           },
@@ -1546,7 +1900,8 @@
             "riders": [
               {
                 "name": "TURGIS Anthony",
-                "pcs_id": "anthony-turgis"
+                "pcs_id": "anthony-turgis",
+                "nationality": "FR"
               }
             ]
           },
@@ -1555,15 +1910,18 @@
             "riders": [
               {
                 "name": "KRAGH ANDERSEN Søren",
-                "pcs_id": "soren-kragh-andersen"
+                "pcs_id": "soren-kragh-andersen",
+                "nationality": "DK"
               },
               {
                 "name": "MEEUS Jordi",
-                "pcs_id": "jordi-meeus"
+                "pcs_id": "jordi-meeus",
+                "nationality": "BE"
               },
               {
                 "name": "PEDERSEN Mads",
-                "pcs_id": "mads-pedersen"
+                "pcs_id": "mads-pedersen",
+                "nationality": "DK"
               }
             ]
           },
@@ -1571,29 +1929,34 @@
             "name": "Tudor Pro Cycling Team (PRT)",
             "riders": [
               {
+                "name": "DE LIE Arnaud",
+                "pcs_id": "arnaud-de-lie",
+                "nationality": "BE"
+              },
+              {
                 "name": "PLUIMERS Rick",
-                "pcs_id": "rick-pluimers"
+                "pcs_id": "rick-pluimers",
+                "nationality": "NL"
               },
               {
                 "name": "KÜNG Stefan",
-                "pcs_id": "stefan-kung"
-              },
-              {
-                "name": "DE LIE Arnaud",
-                "pcs_id": "arnaud-de-lie"
+                "pcs_id": "stefan-kung",
+                "nationality": "CH"
               }
             ]
           },
           {
-            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "name": "Lease a Bike Men's Pro Cycling Team (WT)",
             "riders": [
               {
                 "name": "LAPORTE Christophe",
-                "pcs_id": "christophe-laporte"
+                "pcs_id": "christophe-laporte",
+                "nationality": "FR"
               },
               {
                 "name": "VAN AERT Wout",
-                "pcs_id": "wout-van-aert"
+                "pcs_id": "wout-van-aert",
+                "nationality": "BE"
               }
             ]
           },
@@ -1601,18 +1964,40 @@
             "name": "UAE Team Emirates - XRG (WT)",
             "riders": [
               {
+                "name": "WELLENS Tim",
+                "pcs_id": "tim-wellens",
+                "nationality": "BE"
+              },
+              {
+                "name": "MORGADO António",
+                "pcs_id": "antonio-morgado",
+                "nationality": "PT"
+              },
+              {
+                "name": "GAUTHERAT Pierre",
+                "pcs_id": "pierre-gautherat",
+                "nationality": "FR"
+              },
+              {
+                "name": "OLIVEIRA Rui",
+                "pcs_id": "rui-oliveira",
+                "nationality": "PT"
+              },
+              {
                 "name": "POGAČAR Tadej",
-                "pcs_id": "tadej-pogacar"
+                "pcs_id": "tadej-pogacar",
+                "nationality": "SI"
               }
             ]
           }
         ]
       },
       "calendar": {
-        "source": "https://www.procyclingstats.com/race/ronde-van-vlaanderen-2027-result/results",
+        "source": "https://www.procyclingstats.com/race/ronde-van-vlaanderen-2027",
         "start_date": "2027-04-04",
         "end_date": "2027-04-04",
-        "stages": []
+        "stages": [],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -1620,42 +2005,53 @@
       "year": 2027,
       "startlist": {
         "status": "preliminary",
-        "source": "https://www.procyclingstats.com/race/itzulia-basque-country/2027/startlist",
+        "source": "https://www.procyclingstats.com/race/itzulia-basque-country-2027/startlist",
         "page_heading": "2027 » 66th Itzulia Basque Country (2.UWT) — Preliminary startlist",
-        "checked_at": "2026-12-18",
-        "count": 10,
+        "checked_at": "2026-12-19T15:22:41Z",
+        "count": 11,
         "teams": [
           {
             "name": "UAE Team Emirates - XRG (WT)",
             "riders": [
               {
                 "name": "ALMEIDA João",
-                "pcs_id": "joao-almeida"
+                "pcs_id": "joao-almeida",
+                "nationality": "PT"
               },
               {
                 "name": "MCNULTY Brandon",
-                "pcs_id": "brandon-mcnulty"
+                "pcs_id": "brandon-mcnulty",
+                "nationality": "US"
               }
             ]
           },
           {
-            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "name": "Lease a Bike Men's Pro Cycling Team (WT)",
             "riders": [
               {
                 "name": "BARRÉ Louis",
-                "pcs_id": "louis-barre"
+                "pcs_id": "louis-barre",
+                "nationality": "FR"
               },
               {
                 "name": "VINGEGAARD Jonas",
-                "pcs_id": "jonas-vingegaard"
+                "pcs_id": "jonas-vingegaard",
+                "nationality": "DK"
               },
               {
                 "name": "REX Tim",
-                "pcs_id": "tim-rex"
+                "pcs_id": "tim-rex",
+                "nationality": "BE"
               },
               {
                 "name": "DONOVAN Mark",
-                "pcs_id": "mark-donovan"
+                "pcs_id": "mark-donovan",
+                "nationality": "GB"
+              },
+              {
+                "name": "CAMPENAERTS Victor",
+                "pcs_id": "victor-campenaerts",
+                "nationality": "BE"
               }
             ]
           },
@@ -1664,7 +2060,8 @@
             "riders": [
               {
                 "name": "LANDA Mikel",
-                "pcs_id": "mikel-landa"
+                "pcs_id": "mikel-landa",
+                "nationality": "ES"
               }
             ]
           },
@@ -1677,22 +2074,25 @@
             "riders": [
               {
                 "name": "JEGAT Jordan",
-                "pcs_id": "jordan-jegat"
+                "pcs_id": "jordan-jegat",
+                "nationality": "FR"
               },
               {
                 "name": "NYS Thibau",
-                "pcs_id": "thibau-nys"
+                "pcs_id": "thibau-nys",
+                "nationality": "BE"
               },
               {
                 "name": "GEE-WEST Derek",
-                "pcs_id": "derek-gee"
+                "pcs_id": "derek-gee",
+                "nationality": "CA"
               }
             ]
           }
         ]
       },
       "calendar": {
-        "source": "https://www.procyclingstats.com/race/itzulia-basque-country-2027-gc/results",
+        "source": "https://www.procyclingstats.com/race/itzulia-basque-country-2027",
         "start_date": "2027-04-05",
         "end_date": "2027-04-10",
         "stages": [
@@ -1720,7 +2120,8 @@
             "number": 6,
             "date": "2027-04-10"
           }
-        ]
+        ],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -1728,17 +2129,38 @@
       "year": 2027,
       "startlist": {
         "status": "preliminary",
-        "source": "https://www.procyclingstats.com/race/paris-roubaix/2027/startlist",
+        "source": "https://www.procyclingstats.com/race/paris-roubaix-2027/startlist",
         "page_heading": "2027 » 124th Paris-Roubaix Hauts-de-France (1.UWT) — Preliminary startlist",
-        "checked_at": "2026-12-18",
-        "count": 16,
+        "checked_at": "2026-12-19T15:22:41Z",
+        "count": 20,
         "teams": [
           {
             "name": "UAE Team Emirates - XRG (WT)",
             "riders": [
               {
+                "name": "WELLENS Tim",
+                "pcs_id": "tim-wellens",
+                "nationality": "BE"
+              },
+              {
+                "name": "MORGADO António",
+                "pcs_id": "antonio-morgado",
+                "nationality": "PT"
+              },
+              {
+                "name": "GAUTHERAT Pierre",
+                "pcs_id": "pierre-gautherat",
+                "nationality": "FR"
+              },
+              {
+                "name": "OLIVEIRA Rui",
+                "pcs_id": "rui-oliveira",
+                "nationality": "PT"
+              },
+              {
                 "name": "POGAČAR Tadej",
-                "pcs_id": "tadej-pogacar"
+                "pcs_id": "tadej-pogacar",
+                "nationality": "SI"
               }
             ]
           },
@@ -1746,12 +2168,14 @@
             "name": "Lidl - Trek (WT)",
             "riders": [
               {
-                "name": "PEDERSEN Mads",
-                "pcs_id": "mads-pedersen"
+                "name": "MEEUS Jordi",
+                "pcs_id": "jordi-meeus",
+                "nationality": "BE"
               },
               {
-                "name": "MEEUS Jordi",
-                "pcs_id": "jordi-meeus"
+                "name": "PEDERSEN Mads",
+                "pcs_id": "mads-pedersen",
+                "nationality": "DK"
               }
             ]
           },
@@ -1759,16 +2183,19 @@
             "name": "Decathlon CMA CGM Team (WT)",
             "riders": [
               {
-                "name": "KOOIJ Olav",
-                "pcs_id": "olav-kooij"
+                "name": "HOOLE Daan",
+                "pcs_id": "daan-hoole",
+                "nationality": "NL"
               },
               {
                 "name": "BISSEGGER Stefan",
-                "pcs_id": "stefan-bissegger"
+                "pcs_id": "stefan-bissegger",
+                "nationality": "CH"
               },
               {
-                "name": "HOOLE Daan",
-                "pcs_id": "daan-hoole"
+                "name": "KOOIJ Olav",
+                "pcs_id": "olav-kooij",
+                "nationality": "NL"
               }
             ]
           },
@@ -1776,12 +2203,14 @@
             "name": "Uno-X Mobility (WT)",
             "riders": [
               {
-                "name": "WÆRENSKJOLD Søren",
-                "pcs_id": "soren-waerenskjold"
+                "name": "ABRAHAMSEN Jonas",
+                "pcs_id": "jonas-abrahamsen",
+                "nationality": "NO"
               },
               {
-                "name": "ABRAHAMSEN Jonas",
-                "pcs_id": "jonas-abrahamsen"
+                "name": "WÆRENSKJOLD Søren",
+                "pcs_id": "soren-waerenskjold",
+                "nationality": "NO"
               }
             ]
           },
@@ -1790,7 +2219,8 @@
             "riders": [
               {
                 "name": "VERMEERSCH Gianni",
-                "pcs_id": "gianni-vermeersch"
+                "pcs_id": "gianni-vermeersch",
+                "nationality": "BE"
               }
             ]
           },
@@ -1803,7 +2233,8 @@
             "riders": [
               {
                 "name": "TEUNISSEN Mike",
-                "pcs_id": "mike-teunissen"
+                "pcs_id": "mike-teunissen",
+                "nationality": "NL"
               }
             ]
           },
@@ -1811,43 +2242,50 @@
             "name": "Tudor Pro Cycling Team (PRT)",
             "riders": [
               {
-                "name": "TRENTIN Matteo",
-                "pcs_id": "matteo-trentin"
-              },
-              {
                 "name": "KÜNG Stefan",
-                "pcs_id": "stefan-kung"
+                "pcs_id": "stefan-kung",
+                "nationality": "CH"
               },
               {
                 "name": "PLUIMERS Rick",
-                "pcs_id": "rick-pluimers"
+                "pcs_id": "rick-pluimers",
+                "nationality": "NL"
+              },
+              {
+                "name": "TRENTIN Matteo",
+                "pcs_id": "matteo-trentin",
+                "nationality": "IT"
               }
             ]
           },
           {
-            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "name": "Lease a Bike Men's Pro Cycling Team (WT)",
             "riders": [
               {
-                "name": "BRENNAN Matthew",
-                "pcs_id": "matthew-brennan"
+                "name": "LAPORTE Christophe",
+                "pcs_id": "christophe-laporte",
+                "nationality": "FR"
               },
               {
                 "name": "VAN AERT Wout",
-                "pcs_id": "wout-van-aert"
+                "pcs_id": "wout-van-aert",
+                "nationality": "BE"
               },
               {
-                "name": "LAPORTE Christophe",
-                "pcs_id": "christophe-laporte"
+                "name": "BRENNAN Matthew",
+                "pcs_id": "matthew-brennan",
+                "nationality": "GB"
               }
             ]
           }
         ]
       },
       "calendar": {
-        "source": "https://www.procyclingstats.com/race/paris-roubaix-2027-result/results",
+        "source": "https://www.procyclingstats.com/race/paris-roubaix-2027",
         "start_date": "2027-04-11",
         "end_date": "2027-04-11",
-        "stages": []
+        "stages": [],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -1855,17 +2293,38 @@
       "year": 2027,
       "startlist": {
         "status": "preliminary",
-        "source": "https://www.procyclingstats.com/race/amstel-gold-race/2027/startlist",
+        "source": "https://www.procyclingstats.com/race/amstel-gold-race-2027/startlist",
         "page_heading": "2027 » 61st Amstel Gold Race (1.UWT) — Preliminary startlist",
-        "checked_at": "2026-12-18",
-        "count": 19,
+        "checked_at": "2026-12-19T15:22:41Z",
+        "count": 23,
         "teams": [
           {
             "name": "UAE Team Emirates - XRG (WT)",
             "riders": [
               {
+                "name": "NOVAK Domen",
+                "pcs_id": "domen-novak",
+                "nationality": "SI"
+              },
+              {
+                "name": "WELLENS Tim",
+                "pcs_id": "tim-wellens",
+                "nationality": "BE"
+              },
+              {
+                "name": "COSNEFROY Benoît",
+                "pcs_id": "benoit-cosnefroy",
+                "nationality": "FR"
+              },
+              {
+                "name": "POGAČAR Tadej",
+                "pcs_id": "tadej-pogacar",
+                "nationality": "SI"
+              },
+              {
                 "name": "MCNULTY Brandon",
-                "pcs_id": "brandon-mcnulty"
+                "pcs_id": "brandon-mcnulty",
+                "nationality": "US"
               }
             ]
           },
@@ -1874,7 +2333,8 @@
             "riders": [
               {
                 "name": "HEALY Ben",
-                "pcs_id": "ben-healy"
+                "pcs_id": "ben-healy",
+                "nationality": "IE"
               }
             ]
           },
@@ -1883,36 +2343,43 @@
             "riders": [
               {
                 "name": "VERMEERSCH Gianni",
-                "pcs_id": "gianni-vermeersch"
+                "pcs_id": "gianni-vermeersch",
+                "nationality": "BE"
               },
               {
                 "name": "VAN GILS Maxim",
-                "pcs_id": "maxim-van-gils"
+                "pcs_id": "maxim-van-gils",
+                "nationality": "BE"
               },
               {
                 "name": "EVENEPOEL Remco",
-                "pcs_id": "remco-evenepoel"
+                "pcs_id": "remco-evenepoel",
+                "nationality": "BE"
               }
             ]
           },
           {
-            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "name": "Lease a Bike Men's Pro Cycling Team (WT)",
             "riders": [
               {
                 "name": "REX Tim",
-                "pcs_id": "tim-rex"
+                "pcs_id": "tim-rex",
+                "nationality": "BE"
               },
               {
                 "name": "TULETT Ben",
-                "pcs_id": "ben-tulett"
+                "pcs_id": "ben-tulett",
+                "nationality": "GB"
               },
               {
                 "name": "KELDERMAN Wilco",
-                "pcs_id": "wilco-kelderman"
+                "pcs_id": "wilco-kelderman",
+                "nationality": "NL"
               },
               {
                 "name": "BARRÉ Louis",
-                "pcs_id": "louis-barre"
+                "pcs_id": "louis-barre",
+                "nationality": "FR"
               }
             ]
           },
@@ -1921,7 +2388,8 @@
             "riders": [
               {
                 "name": "KRON Andreas",
-                "pcs_id": "andreas-kron"
+                "pcs_id": "andreas-kron",
+                "nationality": "DK"
               }
             ]
           },
@@ -1930,7 +2398,8 @@
             "riders": [
               {
                 "name": "GRÉGOIRE Romain",
-                "pcs_id": "romain-gregoire"
+                "pcs_id": "romain-gregoire",
+                "nationality": "FR"
               }
             ]
           },
@@ -1939,11 +2408,13 @@
             "riders": [
               {
                 "name": "SCHMID Mauro",
-                "pcs_id": "mauro-schmid"
+                "pcs_id": "mauro-schmid",
+                "nationality": "CH"
               },
               {
                 "name": "PIDCOCK Tom",
-                "pcs_id": "tom-pidcock"
+                "pcs_id": "tom-pidcock",
+                "nationality": "GB"
               }
             ]
           },
@@ -1952,15 +2423,18 @@
             "riders": [
               {
                 "name": "SPARFEL Aubin",
-                "pcs_id": "aubin-sparfel"
+                "pcs_id": "aubin-sparfel",
+                "nationality": "FR"
               },
               {
                 "name": "SEIXAS Paul",
-                "pcs_id": "paul-seixas"
+                "pcs_id": "paul-seixas",
+                "nationality": "FR"
               },
               {
                 "name": "BENOOT Tiesj",
-                "pcs_id": "tiesj-benoot"
+                "pcs_id": "tiesj-benoot",
+                "nationality": "BE"
               }
             ]
           },
@@ -1969,7 +2443,8 @@
             "riders": [
               {
                 "name": "SCARONI Christian",
-                "pcs_id": "christian-scaroni"
+                "pcs_id": "christian-scaroni",
+                "nationality": "IT"
               }
             ]
           },
@@ -1978,7 +2453,8 @@
             "riders": [
               {
                 "name": "NYS Thibau",
-                "pcs_id": "thibau-nys"
+                "pcs_id": "thibau-nys",
+                "nationality": "BE"
               }
             ]
           },
@@ -1987,17 +2463,19 @@
             "riders": [
               {
                 "name": "HIRSCHI Marc",
-                "pcs_id": "marc-hirschi"
+                "pcs_id": "marc-hirschi",
+                "nationality": "CH"
               }
             ]
           }
         ]
       },
       "calendar": {
-        "source": "https://www.procyclingstats.com/race/amstel-gold-race-2027-result/results",
+        "source": "https://www.procyclingstats.com/race/amstel-gold-race-2027",
         "start_date": "2027-04-18",
         "end_date": "2027-04-18",
-        "stages": []
+        "stages": [],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -2005,17 +2483,33 @@
       "year": 2027,
       "startlist": {
         "status": "preliminary",
-        "source": "https://www.procyclingstats.com/race/la-fleche-wallonne/2027/startlist",
+        "source": "https://www.procyclingstats.com/race/la-fleche-wallonne-2027/startlist",
         "page_heading": "2027 » 91st La Flèche Wallonne (1.UWT) — Preliminary startlist",
-        "checked_at": "2026-12-18",
-        "count": 21,
+        "checked_at": "2026-12-19T15:22:41Z",
+        "count": 24,
         "teams": [
           {
             "name": "UAE Team Emirates - XRG (WT)",
             "riders": [
               {
+                "name": "NOVAK Domen",
+                "pcs_id": "domen-novak",
+                "nationality": "SI"
+              },
+              {
+                "name": "COSNEFROY Benoît",
+                "pcs_id": "benoit-cosnefroy",
+                "nationality": "FR"
+              },
+              {
+                "name": "POGAČAR Tadej",
+                "pcs_id": "tadej-pogacar",
+                "nationality": "SI"
+              },
+              {
                 "name": "MCNULTY Brandon",
-                "pcs_id": "brandon-mcnulty"
+                "pcs_id": "brandon-mcnulty",
+                "nationality": "US"
               }
             ]
           },
@@ -2024,7 +2518,8 @@
             "riders": [
               {
                 "name": "HEALY Ben",
-                "pcs_id": "ben-healy"
+                "pcs_id": "ben-healy",
+                "nationality": "IE"
               }
             ]
           },
@@ -2033,7 +2528,8 @@
             "riders": [
               {
                 "name": "VAN GILS Maxim",
-                "pcs_id": "maxim-van-gils"
+                "pcs_id": "maxim-van-gils",
+                "nationality": "BE"
               }
             ]
           },
@@ -2042,7 +2538,8 @@
             "riders": [
               {
                 "name": "KRON Andreas",
-                "pcs_id": "andreas-kron"
+                "pcs_id": "andreas-kron",
+                "nationality": "DK"
               }
             ]
           },
@@ -2051,7 +2548,8 @@
             "riders": [
               {
                 "name": "GRÉGOIRE Romain",
-                "pcs_id": "romain-gregoire"
+                "pcs_id": "romain-gregoire",
+                "nationality": "FR"
               }
             ]
           },
@@ -2060,11 +2558,13 @@
             "riders": [
               {
                 "name": "SCHMID Mauro",
-                "pcs_id": "mauro-schmid"
+                "pcs_id": "mauro-schmid",
+                "nationality": "CH"
               },
               {
                 "name": "PIDCOCK Tom",
-                "pcs_id": "tom-pidcock"
+                "pcs_id": "tom-pidcock",
+                "nationality": "GB"
               }
             ]
           },
@@ -2072,45 +2572,54 @@
             "name": "Decathlon CMA CGM Team (WT)",
             "riders": [
               {
-                "name": "SPARFEL Aubin",
-                "pcs_id": "aubin-sparfel"
+                "name": "SIVAKOV Pavel",
+                "pcs_id": "pavel-sivakov",
+                "nationality": "FR"
               },
               {
-                "name": "SIVAKOV Pavel",
-                "pcs_id": "pavel-sivakov"
+                "name": "SPARFEL Aubin",
+                "pcs_id": "aubin-sparfel",
+                "nationality": "FR"
               },
               {
                 "name": "SEIXAS Paul",
-                "pcs_id": "paul-seixas"
+                "pcs_id": "paul-seixas",
+                "nationality": "FR"
               },
               {
                 "name": "BENOOT Tiesj",
-                "pcs_id": "tiesj-benoot"
+                "pcs_id": "tiesj-benoot",
+                "nationality": "BE"
               }
             ]
           },
           {
-            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "name": "Lease a Bike Men's Pro Cycling Team (WT)",
             "riders": [
               {
                 "name": "DONOVAN Mark",
-                "pcs_id": "mark-donovan"
+                "pcs_id": "mark-donovan",
+                "nationality": "GB"
               },
               {
                 "name": "REX Tim",
-                "pcs_id": "tim-rex"
+                "pcs_id": "tim-rex",
+                "nationality": "BE"
               },
               {
                 "name": "TULETT Ben",
-                "pcs_id": "ben-tulett"
+                "pcs_id": "ben-tulett",
+                "nationality": "GB"
               },
               {
                 "name": "KELDERMAN Wilco",
-                "pcs_id": "wilco-kelderman"
+                "pcs_id": "wilco-kelderman",
+                "nationality": "NL"
               },
               {
                 "name": "BARRÉ Louis",
-                "pcs_id": "louis-barre"
+                "pcs_id": "louis-barre",
+                "nationality": "FR"
               }
             ]
           },
@@ -2119,7 +2628,8 @@
             "riders": [
               {
                 "name": "SCARONI Christian",
-                "pcs_id": "christian-scaroni"
+                "pcs_id": "christian-scaroni",
+                "nationality": "IT"
               }
             ]
           },
@@ -2127,16 +2637,19 @@
             "name": "Lidl - Trek (WT)",
             "riders": [
               {
-                "name": "NYS Thibau",
-                "pcs_id": "thibau-nys"
+                "name": "AYUSO Juan",
+                "pcs_id": "juan-ayuso-pesquera",
+                "nationality": "ES"
               },
               {
-                "name": "AYUSO Juan",
-                "pcs_id": "juan-ayuso-pesquera"
+                "name": "NYS Thibau",
+                "pcs_id": "thibau-nys",
+                "nationality": "BE"
               },
               {
                 "name": "JEGAT Jordan",
-                "pcs_id": "jordan-jegat"
+                "pcs_id": "jordan-jegat",
+                "nationality": "FR"
               }
             ]
           },
@@ -2145,17 +2658,19 @@
             "riders": [
               {
                 "name": "HIRSCHI Marc",
-                "pcs_id": "marc-hirschi"
+                "pcs_id": "marc-hirschi",
+                "nationality": "CH"
               }
             ]
           }
         ]
       },
       "calendar": {
-        "source": "https://www.procyclingstats.com/race/la-fleche-wallonne-2027-result/results",
+        "source": "https://www.procyclingstats.com/race/la-fleche-wallonne-2027",
         "start_date": "2027-04-21",
         "end_date": "2027-04-21",
-        "stages": []
+        "stages": [],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -2163,21 +2678,33 @@
       "year": 2027,
       "startlist": {
         "status": "preliminary",
-        "source": "https://www.procyclingstats.com/race/liege-bastogne-liege/2027/startlist",
+        "source": "https://www.procyclingstats.com/race/liege-bastogne-liege-2027/startlist",
         "page_heading": "2027 » 113th Liège - Bastogne - Liège (1.UWT) — Preliminary startlist",
-        "checked_at": "2026-12-18",
-        "count": 22,
+        "checked_at": "2026-12-19T15:22:41Z",
+        "count": 24,
         "teams": [
           {
             "name": "UAE Team Emirates - XRG (WT)",
             "riders": [
               {
+                "name": "NOVAK Domen",
+                "pcs_id": "domen-novak",
+                "nationality": "SI"
+              },
+              {
+                "name": "COSNEFROY Benoît",
+                "pcs_id": "benoit-cosnefroy",
+                "nationality": "FR"
+              },
+              {
                 "name": "MCNULTY Brandon",
-                "pcs_id": "brandon-mcnulty"
+                "pcs_id": "brandon-mcnulty",
+                "nationality": "US"
               },
               {
                 "name": "POGAČAR Tadej",
-                "pcs_id": "tadej-pogacar"
+                "pcs_id": "tadej-pogacar",
+                "nationality": "SI"
               }
             ]
           },
@@ -2186,7 +2713,8 @@
             "riders": [
               {
                 "name": "HEALY Ben",
-                "pcs_id": "ben-healy"
+                "pcs_id": "ben-healy",
+                "nationality": "IE"
               }
             ]
           },
@@ -2195,15 +2723,18 @@
             "riders": [
               {
                 "name": "PELLIZZARI Giulio",
-                "pcs_id": "giulio-pellizzari"
+                "pcs_id": "giulio-pellizzari",
+                "nationality": "IT"
               },
               {
                 "name": "VAN GILS Maxim",
-                "pcs_id": "maxim-van-gils"
+                "pcs_id": "maxim-van-gils",
+                "nationality": "BE"
               },
               {
                 "name": "EVENEPOEL Remco",
-                "pcs_id": "remco-evenepoel"
+                "pcs_id": "remco-evenepoel",
+                "nationality": "BE"
               }
             ]
           },
@@ -2212,7 +2743,8 @@
             "riders": [
               {
                 "name": "KRON Andreas",
-                "pcs_id": "andreas-kron"
+                "pcs_id": "andreas-kron",
+                "nationality": "DK"
               }
             ]
           },
@@ -2221,7 +2753,8 @@
             "riders": [
               {
                 "name": "GRÉGOIRE Romain",
-                "pcs_id": "romain-gregoire"
+                "pcs_id": "romain-gregoire",
+                "nationality": "FR"
               }
             ]
           },
@@ -2230,7 +2763,8 @@
             "riders": [
               {
                 "name": "PIDCOCK Tom",
-                "pcs_id": "tom-pidcock"
+                "pcs_id": "tom-pidcock",
+                "nationality": "GB"
               }
             ]
           },
@@ -2239,40 +2773,48 @@
             "riders": [
               {
                 "name": "SIVAKOV Pavel",
-                "pcs_id": "pavel-sivakov"
+                "pcs_id": "pavel-sivakov",
+                "nationality": "FR"
               },
               {
                 "name": "SEIXAS Paul",
-                "pcs_id": "paul-seixas"
+                "pcs_id": "paul-seixas",
+                "nationality": "FR"
               },
               {
                 "name": "BENOOT Tiesj",
-                "pcs_id": "tiesj-benoot"
+                "pcs_id": "tiesj-benoot",
+                "nationality": "BE"
               }
             ]
           },
           {
-            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "name": "Lease a Bike Men's Pro Cycling Team (WT)",
             "riders": [
               {
                 "name": "DONOVAN Mark",
-                "pcs_id": "mark-donovan"
+                "pcs_id": "mark-donovan",
+                "nationality": "GB"
               },
               {
                 "name": "REX Tim",
-                "pcs_id": "tim-rex"
+                "pcs_id": "tim-rex",
+                "nationality": "BE"
               },
               {
                 "name": "KELDERMAN Wilco",
-                "pcs_id": "wilco-kelderman"
+                "pcs_id": "wilco-kelderman",
+                "nationality": "NL"
               },
               {
                 "name": "TULETT Ben",
-                "pcs_id": "ben-tulett"
+                "pcs_id": "ben-tulett",
+                "nationality": "GB"
               },
               {
                 "name": "BARRÉ Louis",
-                "pcs_id": "louis-barre"
+                "pcs_id": "louis-barre",
+                "nationality": "FR"
               }
             ]
           },
@@ -2281,7 +2823,8 @@
             "riders": [
               {
                 "name": "SCARONI Christian",
-                "pcs_id": "christian-scaroni"
+                "pcs_id": "christian-scaroni",
+                "nationality": "IT"
               }
             ]
           },
@@ -2289,16 +2832,19 @@
             "name": "Lidl - Trek (WT)",
             "riders": [
               {
-                "name": "JEGAT Jordan",
-                "pcs_id": "jordan-jegat"
+                "name": "NYS Thibau",
+                "pcs_id": "thibau-nys",
+                "nationality": "BE"
               },
               {
                 "name": "AYUSO Juan",
-                "pcs_id": "juan-ayuso-pesquera"
+                "pcs_id": "juan-ayuso-pesquera",
+                "nationality": "ES"
               },
               {
-                "name": "NYS Thibau",
-                "pcs_id": "thibau-nys"
+                "name": "JEGAT Jordan",
+                "pcs_id": "jordan-jegat",
+                "nationality": "FR"
               }
             ]
           },
@@ -2307,17 +2853,19 @@
             "riders": [
               {
                 "name": "HIRSCHI Marc",
-                "pcs_id": "marc-hirschi"
+                "pcs_id": "marc-hirschi",
+                "nationality": "CH"
               }
             ]
           }
         ]
       },
       "calendar": {
-        "source": "https://www.procyclingstats.com/race/liege-bastogne-liege-2027-result/results",
+        "source": "https://www.procyclingstats.com/race/liege-bastogne-liege-2027",
         "start_date": "2027-04-25",
         "end_date": "2027-04-25",
-        "stages": []
+        "stages": [],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -2325,17 +2873,18 @@
       "year": 2027,
       "startlist": {
         "status": "preliminary",
-        "source": "https://www.procyclingstats.com/race/tour-de-romandie/2027/startlist",
+        "source": "https://www.procyclingstats.com/race/tour-de-romandie-2027/startlist",
         "page_heading": "2027 » 80th Tour de Romandie (2.UWT) — Preliminary startlist",
-        "checked_at": "2026-12-18",
-        "count": 10,
+        "checked_at": "2026-12-19T15:22:41Z",
+        "count": 12,
         "teams": [
           {
             "name": "UAE Team Emirates - XRG (WT)",
             "riders": [
               {
                 "name": "ALMEIDA João",
-                "pcs_id": "joao-almeida"
+                "pcs_id": "joao-almeida",
+                "nationality": "PT"
               }
             ]
           },
@@ -2348,19 +2897,23 @@
             "riders": [
               {
                 "name": "AYUSO Juan",
-                "pcs_id": "juan-ayuso-pesquera"
+                "pcs_id": "juan-ayuso-pesquera",
+                "nationality": "ES"
               },
               {
                 "name": "VERONA Carlos",
-                "pcs_id": "carlos-verona"
+                "pcs_id": "carlos-verona",
+                "nationality": "ES"
               },
               {
                 "name": "WITHEN PHILIPSEN Albert",
-                "pcs_id": "albert-withen-philipsen"
+                "pcs_id": "albert-withen-philipsen",
+                "nationality": "DK"
               },
               {
                 "name": "KRAGH ANDERSEN Søren",
-                "pcs_id": "soren-kragh-andersen"
+                "pcs_id": "soren-kragh-andersen",
+                "nationality": "DK"
               }
             ]
           },
@@ -2369,7 +2922,8 @@
             "riders": [
               {
                 "name": "SIVAKOV Pavel",
-                "pcs_id": "pavel-sivakov"
+                "pcs_id": "pavel-sivakov",
+                "nationality": "FR"
               }
             ]
           },
@@ -2378,31 +2932,45 @@
             "riders": [
               {
                 "name": "KÜNG Stefan",
-                "pcs_id": "stefan-kung"
+                "pcs_id": "stefan-kung",
+                "nationality": "CH"
+              },
+              {
+                "name": "VOISARD Yannis",
+                "pcs_id": "yannis-voisard",
+                "nationality": "CH"
               }
             ]
           },
           {
-            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "name": "Lease a Bike Men's Pro Cycling Team (WT)",
             "riders": [
               {
                 "name": "VINGEGAARD Jonas",
-                "pcs_id": "jonas-vingegaard"
+                "pcs_id": "jonas-vingegaard",
+                "nationality": "DK"
               },
               {
                 "name": "KELDERMAN Wilco",
-                "pcs_id": "wilco-kelderman"
+                "pcs_id": "wilco-kelderman",
+                "nationality": "NL"
               },
               {
                 "name": "DONOVAN Mark",
-                "pcs_id": "mark-donovan"
+                "pcs_id": "mark-donovan",
+                "nationality": "GB"
+              },
+              {
+                "name": "CAMPENAERTS Victor",
+                "pcs_id": "victor-campenaerts",
+                "nationality": "BE"
               }
             ]
           }
         ]
       },
       "calendar": {
-        "source": "https://www.procyclingstats.com/race/tour-de-romandie-2027-gc/results",
+        "source": "https://www.procyclingstats.com/race/tour-de-romandie-2027",
         "start_date": "2027-04-27",
         "end_date": "2027-05-02",
         "stages": [
@@ -2431,7 +2999,8 @@
             "number": 5,
             "date": "2027-05-02"
           }
-        ]
+        ],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -2439,21 +3008,23 @@
       "year": 2027,
       "startlist": {
         "status": "preliminary",
-        "source": "https://www.procyclingstats.com/race/giro-d-italia/2027/startlist",
+        "source": "https://www.procyclingstats.com/race/giro-d-italia-2027/startlist",
         "page_heading": "2027 » 110th Giro d'Italia (2.UWT) — Preliminary startlist",
-        "checked_at": "2026-12-18",
-        "count": 37,
+        "checked_at": "2026-12-19T15:22:41Z",
+        "count": 43,
         "teams": [
           {
             "name": "Uno-X Mobility (WT)",
             "riders": [
               {
                 "name": "CHARMIG Anthon",
-                "pcs_id": "anthon-charmig"
+                "pcs_id": "anthon-charmig",
+                "nationality": "DK"
               },
               {
                 "name": "KULSET Johannes",
-                "pcs_id": "johannes-kulset"
+                "pcs_id": "johannes-kulset",
+                "nationality": "NO"
               }
             ]
           },
@@ -2462,11 +3033,13 @@
             "riders": [
               {
                 "name": "CARAPAZ Richard",
-                "pcs_id": "richard-carapaz"
+                "pcs_id": "richard-carapaz",
+                "nationality": "EC"
               },
               {
                 "name": "BUITRAGO Santiago",
-                "pcs_id": "santiago-buitrago-sanchez"
+                "pcs_id": "santiago-buitrago-sanchez",
+                "nationality": "CO"
               }
             ]
           },
@@ -2474,16 +3047,19 @@
             "name": "XDS Astana Team (WT)",
             "riders": [
               {
-                "name": "SILVA Guillermo Thomas",
-                "pcs_id": "guillermo-thomas-silva-coussan"
-              },
-              {
                 "name": "FORTUNATO Lorenzo",
-                "pcs_id": "lorenzo-fortunato"
+                "pcs_id": "lorenzo-fortunato",
+                "nationality": "IT"
               },
               {
                 "name": "SCARONI Christian",
-                "pcs_id": "christian-scaroni"
+                "pcs_id": "christian-scaroni",
+                "nationality": "IT"
+              },
+              {
+                "name": "SILVA Guillermo Thomas",
+                "pcs_id": "guillermo-thomas-silva-coussan",
+                "nationality": "UY"
               }
             ]
           },
@@ -2492,7 +3068,8 @@
             "riders": [
               {
                 "name": "COQUARD Bryan",
-                "pcs_id": "bryan-coquard"
+                "pcs_id": "bryan-coquard",
+                "nationality": "FR"
               }
             ]
           },
@@ -2501,11 +3078,13 @@
             "riders": [
               {
                 "name": "GRÉGOIRE Romain",
-                "pcs_id": "romain-gregoire"
+                "pcs_id": "romain-gregoire",
+                "nationality": "FR"
               },
               {
                 "name": "COSTIOU Ewen",
-                "pcs_id": "ewen-costiou"
+                "pcs_id": "ewen-costiou",
+                "nationality": "FR"
               }
             ]
           },
@@ -2514,7 +3093,8 @@
             "riders": [
               {
                 "name": "CICCONE Giulio",
-                "pcs_id": "giulio-ciccone"
+                "pcs_id": "giulio-ciccone",
+                "nationality": "IT"
               }
             ]
           },
@@ -2522,20 +3102,24 @@
             "name": "Red Bull - BORA - hansgrohe (WT)",
             "riders": [
               {
+                "name": "LIPOWITZ Florian",
+                "pcs_id": "florian-lipowitz",
+                "nationality": "DE"
+              },
+              {
                 "name": "PELLIZZARI Giulio",
-                "pcs_id": "giulio-pellizzari"
+                "pcs_id": "giulio-pellizzari",
+                "nationality": "IT"
               },
               {
                 "name": "HINDLEY Jai",
-                "pcs_id": "jai-hindley"
-              },
-              {
-                "name": "LIPOWITZ Florian",
-                "pcs_id": "florian-lipowitz"
+                "pcs_id": "jai-hindley",
+                "nationality": "AU"
               },
               {
                 "name": "STEINHAUSER Georg",
-                "pcs_id": "georg-steinhauser"
+                "pcs_id": "georg-steinhauser",
+                "nationality": "DE"
               }
             ]
           },
@@ -2544,7 +3128,8 @@
             "riders": [
               {
                 "name": "MAS Enric",
-                "pcs_id": "enric-mas"
+                "pcs_id": "enric-mas",
+                "nationality": "ES"
               }
             ]
           },
@@ -2556,24 +3141,29 @@
             "name": "Lidl - Trek (WT)",
             "riders": [
               {
-                "name": "PEDERSEN Mads",
-                "pcs_id": "mads-pedersen"
-              },
-              {
-                "name": "BERNARD Julien",
-                "pcs_id": "julien-bernard"
-              },
-              {
                 "name": "GALL Felix",
-                "pcs_id": "felix-gall"
+                "pcs_id": "felix-gall",
+                "nationality": "AT"
               },
               {
                 "name": "MÜHLBERGER Gregor",
-                "pcs_id": "gregor-muhlberger"
+                "pcs_id": "gregor-muhlberger",
+                "nationality": "AT"
               },
               {
                 "name": "SKJELMOSE Mattias",
-                "pcs_id": "mattias-skjelmose-jensen"
+                "pcs_id": "mattias-skjelmose-jensen",
+                "nationality": "DK"
+              },
+              {
+                "name": "PEDERSEN Mads",
+                "pcs_id": "mads-pedersen",
+                "nationality": "DK"
+              },
+              {
+                "name": "BERNARD Julien",
+                "pcs_id": "julien-bernard",
+                "nationality": "FR"
               }
             ]
           },
@@ -2581,24 +3171,29 @@
             "name": "Tudor Pro Cycling Team (PRT)",
             "riders": [
               {
-                "name": "DENZ Nico",
-                "pcs_id": "nico-denz"
-              },
-              {
-                "name": "RONDEL Mathys",
-                "pcs_id": "mathys-rondel"
-              },
-              {
                 "name": "JASCH Lennart",
-                "pcs_id": "lennart-jasch"
+                "pcs_id": "lennart-jasch",
+                "nationality": "DE"
               },
               {
                 "name": "MOZZATO Luca",
-                "pcs_id": "luca-mozzato"
+                "pcs_id": "luca-mozzato",
+                "nationality": "IT"
+              },
+              {
+                "name": "DENZ Nico",
+                "pcs_id": "nico-denz",
+                "nationality": "DE"
               },
               {
                 "name": "HIRSCHI Marc",
-                "pcs_id": "marc-hirschi"
+                "pcs_id": "marc-hirschi",
+                "nationality": "CH"
+              },
+              {
+                "name": "RONDEL Mathys",
+                "pcs_id": "mathys-rondel",
+                "nationality": "FR"
               }
             ]
           },
@@ -2607,48 +3202,58 @@
             "riders": [
               {
                 "name": "ANDRESEN Tobias Lund",
-                "pcs_id": "tobias-lund-andresen"
+                "pcs_id": "tobias-lund-andresen",
+                "nationality": "DK"
               },
               {
                 "name": "LAPEIRA Paul",
-                "pcs_id": "paul-lapeira"
+                "pcs_id": "paul-lapeira",
+                "nationality": "FR"
               },
               {
                 "name": "RICCITELLO Matthew",
-                "pcs_id": "matthew-riccitello"
+                "pcs_id": "matthew-riccitello",
+                "nationality": "US"
               },
               {
                 "name": "BISIAUX Léo",
-                "pcs_id": "leo-bisiaux"
+                "pcs_id": "leo-bisiaux",
+                "nationality": "FR"
               }
             ]
           },
           {
-            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "name": "Lease a Bike Men's Pro Cycling Team (WT)",
             "riders": [
               {
+                "name": "NORDHAGEN Jørgen",
+                "pcs_id": "jorgen-nordhagen",
+                "nationality": "NO"
+              },
+              {
                 "name": "JORGENSON Matteo",
-                "pcs_id": "matteo-jorgenson"
+                "pcs_id": "matteo-jorgenson",
+                "nationality": "US"
               },
               {
                 "name": "LEMMEN Bart",
-                "pcs_id": "bart-lemmen"
-              },
-              {
-                "name": "NORDHAGEN Jørgen",
-                "pcs_id": "jorgen-nordhagen"
+                "pcs_id": "bart-lemmen",
+                "nationality": "NL"
               },
               {
                 "name": "KUSS Sepp",
-                "pcs_id": "sepp-kuss"
+                "pcs_id": "sepp-kuss",
+                "nationality": "US"
               },
               {
                 "name": "ZINGLE Axel",
-                "pcs_id": "axel-zingle"
+                "pcs_id": "axel-zingle",
+                "nationality": "FR"
               },
               {
                 "name": "ARMIRAIL Bruno",
-                "pcs_id": "bruno-armirail"
+                "pcs_id": "bruno-armirail",
+                "nationality": "FR"
               }
             ]
           },
@@ -2657,14 +3262,45 @@
             "riders": [
               {
                 "name": "DEL TORO Isaac",
-                "pcs_id": "isaac-del-toro"
+                "pcs_id": "isaac-del-toro",
+                "nationality": "MX"
+              },
+              {
+                "name": "VERMAERKE Kevin",
+                "pcs_id": "kevin-vermaerke",
+                "nationality": "US"
+              },
+              {
+                "name": "TORRES Pablo",
+                "pcs_id": "pablo-torres-arias",
+                "nationality": "ES"
+              },
+              {
+                "name": "VINE Jay",
+                "pcs_id": "jay-vine",
+                "nationality": "AU"
+              },
+              {
+                "name": "FRIGO Marco",
+                "pcs_id": "marco-frigo",
+                "nationality": "IT"
+              },
+              {
+                "name": "JOHANSEN Julius",
+                "pcs_id": "julius-johansen",
+                "nationality": "DK"
+              },
+              {
+                "name": "NOVAK Domen",
+                "pcs_id": "domen-novak",
+                "nationality": "SI"
               }
             ]
           }
         ]
       },
       "calendar": {
-        "source": "https://www.procyclingstats.com/race/giro-d-italia-2027-gc/results",
+        "source": "https://www.procyclingstats.com/race/giro-d-italia-2027",
         "start_date": "2027-05-08",
         "end_date": "2027-05-30",
         "stages": [
@@ -2752,7 +3388,8 @@
             "number": 21,
             "date": "2027-05-30"
           }
-        ]
+        ],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -2760,36 +3397,11 @@
       "year": 2027,
       "startlist": {
         "status": "preliminary",
-        "source": "https://www.procyclingstats.com/race/tour-auvergne-rhone-alpes/2027/startlist",
+        "source": "https://www.procyclingstats.com/race/tour-auvergne-rhone-alpes-2027/startlist",
         "page_heading": "2027 » 79th Tour Auvergne - Rhône-Alpes (2.UWT) — Preliminary startlist",
-        "checked_at": "2026-12-18",
-        "count": 10,
+        "checked_at": "2026-12-19T15:22:41Z",
+        "count": 11,
         "teams": [
-          {
-            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
-            "riders": [
-              {
-                "name": "BRENNAN Matthew",
-                "pcs_id": "matthew-brennan"
-              },
-              {
-                "name": "BARRÉ Louis",
-                "pcs_id": "louis-barre"
-              },
-              {
-                "name": "KELDERMAN Wilco",
-                "pcs_id": "wilco-kelderman"
-              },
-              {
-                "name": "PIGANZOLI Davide",
-                "pcs_id": "davide-piganzoli"
-              },
-              {
-                "name": "DONOVAN Mark",
-                "pcs_id": "mark-donovan"
-              }
-            ]
-          },
           {
             "name": "EF Education - EasyPost (WT)",
             "riders": []
@@ -2799,19 +3411,23 @@
             "riders": [
               {
                 "name": "JEGAT Jordan",
-                "pcs_id": "jordan-jegat"
+                "pcs_id": "jordan-jegat",
+                "nationality": "FR"
               },
               {
                 "name": "NYS Thibau",
-                "pcs_id": "thibau-nys"
+                "pcs_id": "thibau-nys",
+                "nationality": "BE"
               },
               {
                 "name": "VERONA Carlos",
-                "pcs_id": "carlos-verona"
+                "pcs_id": "carlos-verona",
+                "nationality": "ES"
               },
               {
                 "name": "GEE-WEST Derek",
-                "pcs_id": "derek-gee"
+                "pcs_id": "derek-gee",
+                "nationality": "CA"
               }
             ]
           },
@@ -2820,14 +3436,55 @@
             "riders": [
               {
                 "name": "SPARFEL Aubin",
-                "pcs_id": "aubin-sparfel"
+                "pcs_id": "aubin-sparfel",
+                "nationality": "FR"
+              }
+            ]
+          },
+          {
+            "name": "Lease a Bike Men's Pro Cycling Team (WT)",
+            "riders": [
+              {
+                "name": "BRENNAN Matthew",
+                "pcs_id": "matthew-brennan",
+                "nationality": "GB"
+              },
+              {
+                "name": "BARRÉ Louis",
+                "pcs_id": "louis-barre",
+                "nationality": "FR"
+              },
+              {
+                "name": "KELDERMAN Wilco",
+                "pcs_id": "wilco-kelderman",
+                "nationality": "NL"
+              },
+              {
+                "name": "PIGANZOLI Davide",
+                "pcs_id": "davide-piganzoli",
+                "nationality": "IT"
+              },
+              {
+                "name": "DONOVAN Mark",
+                "pcs_id": "mark-donovan",
+                "nationality": "GB"
+              }
+            ]
+          },
+          {
+            "name": "UAE Team Emirates - XRG (WT)",
+            "riders": [
+              {
+                "name": "ALMEIDA João",
+                "pcs_id": "joao-almeida",
+                "nationality": "PT"
               }
             ]
           }
         ]
       },
       "calendar": {
-        "source": "https://www.procyclingstats.com/race/tour-auvergne-rhone-alpes-2027-gc/results",
+        "source": "https://www.procyclingstats.com/race/tour-auvergne-rhone-alpes-2027",
         "start_date": "2027-06-06",
         "end_date": "2027-06-13",
         "stages": [
@@ -2863,7 +3520,8 @@
             "number": 8,
             "date": "2027-06-13"
           }
-        ]
+        ],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -2871,17 +3529,33 @@
       "year": 2027,
       "startlist": {
         "status": "preliminary",
-        "source": "https://www.procyclingstats.com/race/tour-de-suisse/2027/startlist",
+        "source": "https://www.procyclingstats.com/race/tour-de-suisse-2027/startlist",
         "page_heading": "2027 » 90th Tour de Suisse (2.UWT) — Preliminary startlist",
-        "checked_at": "2026-12-18",
-        "count": 12,
+        "checked_at": "2026-12-19T15:22:41Z",
+        "count": 16,
         "teams": [
+          {
+            "name": "UAE Team Emirates - XRG (WT)",
+            "riders": [
+              {
+                "name": "DEL TORO Isaac",
+                "pcs_id": "isaac-del-toro",
+                "nationality": "MX"
+              },
+              {
+                "name": "WELLENS Tim",
+                "pcs_id": "tim-wellens",
+                "nationality": "BE"
+              }
+            ]
+          },
           {
             "name": "Uno-X Mobility (WT)",
             "riders": [
               {
                 "name": "KULSET Johannes",
-                "pcs_id": "johannes-kulset"
+                "pcs_id": "johannes-kulset",
+                "nationality": "NO"
               }
             ]
           },
@@ -2890,7 +3564,8 @@
             "riders": [
               {
                 "name": "PIDCOCK Tom",
-                "pcs_id": "tom-pidcock"
+                "pcs_id": "tom-pidcock",
+                "nationality": "GB"
               }
             ]
           },
@@ -2899,7 +3574,8 @@
             "riders": [
               {
                 "name": "VAN GILS Maxim",
-                "pcs_id": "maxim-van-gils"
+                "pcs_id": "maxim-van-gils",
+                "nationality": "BE"
               }
             ]
           },
@@ -2912,7 +3588,8 @@
             "riders": [
               {
                 "name": "MÜHLBERGER Gregor",
-                "pcs_id": "gregor-muhlberger"
+                "pcs_id": "gregor-muhlberger",
+                "nationality": "AT"
               }
             ]
           },
@@ -2921,11 +3598,13 @@
             "riders": [
               {
                 "name": "SEIXAS Paul",
-                "pcs_id": "paul-seixas"
+                "pcs_id": "paul-seixas",
+                "nationality": "FR"
               },
               {
                 "name": "SIVAKOV Pavel",
-                "pcs_id": "pavel-sivakov"
+                "pcs_id": "pavel-sivakov",
+                "nationality": "FR"
               }
             ]
           },
@@ -2934,39 +3613,55 @@
             "riders": [
               {
                 "name": "GROVES Kaden",
-                "pcs_id": "kaden-groves"
+                "pcs_id": "kaden-groves",
+                "nationality": "AU"
               },
               {
                 "name": "PLUIMERS Rick",
-                "pcs_id": "rick-pluimers"
+                "pcs_id": "rick-pluimers",
+                "nationality": "NL"
+              },
+              {
+                "name": "VOISARD Yannis",
+                "pcs_id": "yannis-voisard",
+                "nationality": "CH"
               }
             ]
           },
           {
-            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "name": "Lease a Bike Men's Pro Cycling Team (WT)",
             "riders": [
               {
                 "name": "VAN AERT Wout",
-                "pcs_id": "wout-van-aert"
+                "pcs_id": "wout-van-aert",
+                "nationality": "BE"
               },
               {
                 "name": "VINGEGAARD Jonas",
-                "pcs_id": "jonas-vingegaard"
+                "pcs_id": "jonas-vingegaard",
+                "nationality": "DK"
               },
               {
                 "name": "REX Tim",
-                "pcs_id": "tim-rex"
+                "pcs_id": "tim-rex",
+                "nationality": "BE"
               },
               {
                 "name": "ARMIRAIL Bruno",
-                "pcs_id": "bruno-armirail"
+                "pcs_id": "bruno-armirail",
+                "nationality": "FR"
+              },
+              {
+                "name": "CAMPENAERTS Victor",
+                "pcs_id": "victor-campenaerts",
+                "nationality": "BE"
               }
             ]
           }
         ]
       },
       "calendar": {
-        "source": "https://www.procyclingstats.com/race/tour-de-suisse-2027-gc/results",
+        "source": "https://www.procyclingstats.com/race/tour-de-suisse-2027",
         "start_date": "2027-06-16",
         "end_date": "2027-06-20",
         "stages": [
@@ -2990,7 +3685,8 @@
             "number": 5,
             "date": "2027-06-20"
           }
-        ]
+        ],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -2998,66 +3694,88 @@
       "year": 2027,
       "startlist": {
         "status": "preliminary",
-        "source": "https://www.procyclingstats.com/race/tour-de-france/2027/startlist",
+        "source": "https://www.procyclingstats.com/race/tour-de-france-2027/startlist",
         "page_heading": "2027 » 114th Tour de France (2.UWT) — Preliminary startlist",
-        "checked_at": "2026-12-18",
-        "count": 43,
+        "checked_at": "2026-12-19T15:22:41Z",
+        "count": 45,
         "teams": [
           {
             "name": "UAE Team Emirates - XRG (WT)",
             "riders": [
               {
                 "name": "MCNULTY Brandon",
-                "pcs_id": "brandon-mcnulty"
+                "pcs_id": "brandon-mcnulty",
+                "nationality": "US"
               },
               {
                 "name": "ALMEIDA João",
-                "pcs_id": "joao-almeida"
+                "pcs_id": "joao-almeida",
+                "nationality": "PT"
               },
               {
                 "name": "YATES Adam",
-                "pcs_id": "adam-yates"
+                "pcs_id": "adam-yates",
+                "nationality": "GB"
+              },
+              {
+                "name": "WELLENS Tim",
+                "pcs_id": "tim-wellens",
+                "nationality": "BE"
+              },
+              {
+                "name": "VERMEERSCH Florian",
+                "pcs_id": "florian-vermeersch",
+                "nationality": "BE"
               },
               {
                 "name": "POGAČAR Tadej",
-                "pcs_id": "tadej-pogacar"
+                "pcs_id": "tadej-pogacar",
+                "nationality": "SI"
               }
             ]
           },
           {
-            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "name": "Lease a Bike Men's Pro Cycling Team (WT)",
             "riders": [
               {
+                "name": "BARRÉ Louis",
+                "pcs_id": "louis-barre",
+                "nationality": "FR"
+              },
+              {
                 "name": "PIGANZOLI Davide",
-                "pcs_id": "davide-piganzoli"
+                "pcs_id": "davide-piganzoli",
+                "nationality": "IT"
               },
               {
                 "name": "KUSS Sepp",
-                "pcs_id": "sepp-kuss"
-              },
-              {
-                "name": "BARRÉ Louis",
-                "pcs_id": "louis-barre"
+                "pcs_id": "sepp-kuss",
+                "nationality": "US"
               },
               {
                 "name": "VAN AERT Wout",
-                "pcs_id": "wout-van-aert"
+                "pcs_id": "wout-van-aert",
+                "nationality": "BE"
               },
               {
                 "name": "LAPORTE Christophe",
-                "pcs_id": "christophe-laporte"
+                "pcs_id": "christophe-laporte",
+                "nationality": "FR"
               },
               {
                 "name": "CAMPENAERTS Victor",
-                "pcs_id": "victor-campenaerts"
+                "pcs_id": "victor-campenaerts",
+                "nationality": "BE"
               },
               {
                 "name": "BRENNAN Matthew",
-                "pcs_id": "matthew-brennan"
+                "pcs_id": "matthew-brennan",
+                "nationality": "GB"
               },
               {
                 "name": "VINGEGAARD Jonas",
-                "pcs_id": "jonas-vingegaard"
+                "pcs_id": "jonas-vingegaard",
+                "nationality": "DK"
               }
             ]
           },
@@ -3066,15 +3784,18 @@
             "riders": [
               {
                 "name": "VAN GILS Maxim",
-                "pcs_id": "maxim-van-gils"
+                "pcs_id": "maxim-van-gils",
+                "nationality": "BE"
               },
               {
                 "name": "EVENEPOEL Remco",
-                "pcs_id": "remco-evenepoel"
+                "pcs_id": "remco-evenepoel",
+                "nationality": "BE"
               },
               {
                 "name": "PELLIZZARI Giulio",
-                "pcs_id": "giulio-pellizzari"
+                "pcs_id": "giulio-pellizzari",
+                "nationality": "IT"
               }
             ]
           },
@@ -3087,20 +3808,23 @@
             "riders": [
               {
                 "name": "ABRAHAMSEN Jonas",
-                "pcs_id": "jonas-abrahamsen"
+                "pcs_id": "jonas-abrahamsen",
+                "nationality": "NO"
               },
               {
                 "name": "SHEFFIELD Magnus",
-                "pcs_id": "magnus-sheffield"
+                "pcs_id": "magnus-sheffield",
+                "nationality": "US"
               },
               {
                 "name": "WÆRENSKJOLD Søren",
-                "pcs_id": "soren-waerenskjold"
+                "pcs_id": "soren-waerenskjold",
+                "nationality": "NO"
               }
             ]
           },
           {
-            "name": "Soudal Safety Jogger  (WT)",
+            "name": "Soudal Safety Jogger (WT)",
             "riders": []
           },
           {
@@ -3116,31 +3840,38 @@
             "riders": [
               {
                 "name": "MEEUS Jordi",
-                "pcs_id": "jordi-meeus"
-              },
-              {
-                "name": "AYUSO Juan",
-                "pcs_id": "juan-ayuso-pesquera"
+                "pcs_id": "jordi-meeus",
+                "nationality": "BE"
               },
               {
                 "name": "GANNA Filippo",
-                "pcs_id": "filippo-ganna"
+                "pcs_id": "filippo-ganna",
+                "nationality": "IT"
               },
               {
                 "name": "SIMMONS Quinn",
-                "pcs_id": "quinn-simmons"
+                "pcs_id": "quinn-simmons",
+                "nationality": "US"
               },
               {
                 "name": "MILAN Jonathan",
-                "pcs_id": "jonathan-milan"
+                "pcs_id": "jonathan-milan",
+                "nationality": "IT"
               },
               {
                 "name": "PEDERSEN Mads",
-                "pcs_id": "mads-pedersen"
+                "pcs_id": "mads-pedersen",
+                "nationality": "DK"
               },
               {
                 "name": "GEE-WEST Derek",
-                "pcs_id": "derek-gee"
+                "pcs_id": "derek-gee",
+                "nationality": "CA"
+              },
+              {
+                "name": "AYUSO Juan",
+                "pcs_id": "juan-ayuso-pesquera",
+                "nationality": "ES"
               }
             ]
           },
@@ -3153,15 +3884,18 @@
             "riders": [
               {
                 "name": "POWLESS Neilson",
-                "pcs_id": "neilson-powless"
+                "pcs_id": "neilson-powless",
+                "nationality": "US"
               },
               {
                 "name": "HEALY Ben",
-                "pcs_id": "ben-healy"
+                "pcs_id": "ben-healy",
+                "nationality": "IE"
               },
               {
                 "name": "BAUDIN Alex",
-                "pcs_id": "alex-baudin"
+                "pcs_id": "alex-baudin",
+                "nationality": "FR"
               }
             ]
           },
@@ -3174,11 +3908,13 @@
             "riders": [
               {
                 "name": "SEIXAS Paul",
-                "pcs_id": "paul-seixas"
+                "pcs_id": "paul-seixas",
+                "nationality": "FR"
               },
               {
                 "name": "KOOIJ Olav",
-                "pcs_id": "olav-kooij"
+                "pcs_id": "olav-kooij",
+                "nationality": "NL"
               }
             ]
           },
@@ -3199,11 +3935,13 @@
             "riders": [
               {
                 "name": "KANTER Max",
-                "pcs_id": "max-kanter"
+                "pcs_id": "max-kanter",
+                "nationality": "DE"
               },
               {
                 "name": "TEUNISSEN Mike",
-                "pcs_id": "mike-teunissen"
+                "pcs_id": "mike-teunissen",
+                "nationality": "NL"
               }
             ]
           },
@@ -3212,11 +3950,13 @@
             "riders": [
               {
                 "name": "ROMEO Iván",
-                "pcs_id": "ivan-romeo"
+                "pcs_id": "ivan-romeo",
+                "nationality": "ES"
               },
               {
                 "name": "UIJTDEBROEKS Cian",
-                "pcs_id": "cian-uijtdebroeks"
+                "pcs_id": "cian-uijtdebroeks",
+                "nationality": "BE"
               }
             ]
           },
@@ -3225,7 +3965,8 @@
             "riders": [
               {
                 "name": "FRETIN Milan",
-                "pcs_id": "milan-fretin"
+                "pcs_id": "milan-fretin",
+                "nationality": "BE"
               }
             ]
           },
@@ -3234,7 +3975,8 @@
             "riders": [
               {
                 "name": "PIDCOCK Tom",
-                "pcs_id": "tom-pidcock"
+                "pcs_id": "tom-pidcock",
+                "nationality": "GB"
               }
             ]
           },
@@ -3243,38 +3985,45 @@
             "riders": [
               {
                 "name": "STORER Michael",
-                "pcs_id": "michael-storer"
+                "pcs_id": "michael-storer",
+                "nationality": "AU"
               },
               {
                 "name": "GROVES Kaden",
-                "pcs_id": "kaden-groves"
+                "pcs_id": "kaden-groves",
+                "nationality": "AU"
               },
               {
                 "name": "BRENNER Marco",
-                "pcs_id": "marco-brenner"
+                "pcs_id": "marco-brenner",
+                "nationality": "DE"
               },
               {
                 "name": "KÜNG Stefan",
-                "pcs_id": "stefan-kung"
+                "pcs_id": "stefan-kung",
+                "nationality": "CH"
               },
               {
                 "name": "DENZ Nico",
-                "pcs_id": "nico-denz"
+                "pcs_id": "nico-denz",
+                "nationality": "DE"
               },
               {
                 "name": "PLUIMERS Rick",
-                "pcs_id": "rick-pluimers"
+                "pcs_id": "rick-pluimers",
+                "nationality": "NL"
               },
               {
                 "name": "ZIJLAARD Maikel",
-                "pcs_id": "maikel-zijlaard"
+                "pcs_id": "maikel-zijlaard",
+                "nationality": "NL"
               }
             ]
           }
         ]
       },
       "calendar": {
-        "source": "https://www.procyclingstats.com/race/tour-de-france-2027/results",
+        "source": "https://www.procyclingstats.com/race/tour-de-france-2027",
         "start_date": "2027-07-02",
         "end_date": "2027-07-25",
         "stages": [
@@ -3362,7 +4111,8 @@
             "number": 21,
             "date": "2027-07-25"
           }
-        ]
+        ],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -3370,9 +4120,9 @@
       "year": 2027,
       "startlist": {
         "status": "preliminary",
-        "source": "https://www.procyclingstats.com/race/san-sebastian/2027/startlist",
+        "source": "https://www.procyclingstats.com/race/san-sebastian-2027/startlist",
         "page_heading": "2027 » 46th DSSK (Donostia San Sebastian Klasikoa) (1.UWT) — Preliminary startlist",
-        "checked_at": "2026-12-18",
+        "checked_at": "2026-12-19T15:22:41Z",
         "count": 3,
         "teams": [
           {
@@ -3380,11 +4130,12 @@
             "riders": []
           },
           {
-            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "name": "Lease a Bike Men's Pro Cycling Team (WT)",
             "riders": [
               {
                 "name": "BARRÉ Louis",
-                "pcs_id": "louis-barre"
+                "pcs_id": "louis-barre",
+                "nationality": "FR"
               }
             ]
           },
@@ -3393,7 +4144,8 @@
             "riders": [
               {
                 "name": "JEGAT Jordan",
-                "pcs_id": "jordan-jegat"
+                "pcs_id": "jordan-jegat",
+                "nationality": "FR"
               }
             ]
           },
@@ -3402,17 +4154,19 @@
             "riders": [
               {
                 "name": "KULSET Johannes",
-                "pcs_id": "johannes-kulset"
+                "pcs_id": "johannes-kulset",
+                "nationality": "NO"
               }
             ]
           }
         ]
       },
       "calendar": {
-        "source": "https://www.procyclingstats.com/race/san-sebastian-2027-result/results",
+        "source": "https://www.procyclingstats.com/race/san-sebastian-2027",
         "start_date": "2027-07-31",
         "end_date": "2027-07-31",
-        "stages": []
+        "stages": [],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -3420,9 +4174,9 @@
       "year": 2027,
       "startlist": {
         "status": "preliminary",
-        "source": "https://www.procyclingstats.com/race/tour-de-pologne/2027/startlist",
+        "source": "https://www.procyclingstats.com/race/tour-de-pologne-2027/startlist",
         "page_heading": "2027 » 84th Tour de Pologne (2.UWT) — Preliminary startlist",
-        "checked_at": "2026-12-18",
+        "checked_at": "2026-12-19T15:22:41Z",
         "count": 3,
         "teams": [
           {
@@ -3430,26 +4184,29 @@
             "riders": []
           },
           {
-            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "name": "Lease a Bike Men's Pro Cycling Team (WT)",
             "riders": [
               {
                 "name": "KELDERMAN Wilco",
-                "pcs_id": "wilco-kelderman"
+                "pcs_id": "wilco-kelderman",
+                "nationality": "NL"
               },
               {
                 "name": "VAN KERCKHOVE Matisse",
-                "pcs_id": "matisse-van-kerckhove"
+                "pcs_id": "matisse-van-kerckhove",
+                "nationality": "BE"
               },
               {
                 "name": "LEMMEN Bart",
-                "pcs_id": "bart-lemmen"
+                "pcs_id": "bart-lemmen",
+                "nationality": "NL"
               }
             ]
           }
         ]
       },
       "calendar": {
-        "source": "https://www.procyclingstats.com/race/tour-de-pologne-2027-gc/results",
+        "source": "https://www.procyclingstats.com/race/tour-de-pologne-2027",
         "start_date": "2027-08-02",
         "end_date": "2027-08-08",
         "stages": [
@@ -3481,7 +4238,8 @@
             "number": 7,
             "date": "2027-08-08"
           }
-        ]
+        ],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -3489,17 +4247,43 @@
       "year": 2027,
       "startlist": {
         "status": "preliminary",
-        "source": "https://www.procyclingstats.com/race/vuelta-a-espana/2027/startlist",
+        "source": "https://www.procyclingstats.com/race/vuelta-a-espana-2027/startlist",
         "page_heading": "2027 » 82nd La Vuelta Ciclista a España (2.UWT) — Preliminary startlist",
-        "checked_at": "2026-12-18",
-        "count": 15,
+        "checked_at": "2026-12-19T15:22:41Z",
+        "count": 19,
         "teams": [
+          {
+            "name": "Tudor Pro Cycling Team (PRT)",
+            "riders": [
+              {
+                "name": "VOISARD Yannis",
+                "pcs_id": "yannis-voisard",
+                "nationality": "CH"
+              }
+            ]
+          },
           {
             "name": "UAE Team Emirates - XRG (WT)",
             "riders": [
               {
+                "name": "ALMEIDA João",
+                "pcs_id": "joao-almeida",
+                "nationality": "PT"
+              },
+              {
+                "name": "NOVAK Domen",
+                "pcs_id": "domen-novak",
+                "nationality": "SI"
+              },
+              {
+                "name": "SOLER Marc",
+                "pcs_id": "marc-soler",
+                "nationality": "ES"
+              },
+              {
                 "name": "POGAČAR Tadej",
-                "pcs_id": "tadej-pogacar"
+                "pcs_id": "tadej-pogacar",
+                "nationality": "SI"
               }
             ]
           },
@@ -3508,7 +4292,8 @@
             "riders": [
               {
                 "name": "KULSET Johannes",
-                "pcs_id": "johannes-kulset"
+                "pcs_id": "johannes-kulset",
+                "nationality": "NO"
               }
             ]
           },
@@ -3516,12 +4301,14 @@
             "name": "Movistar Team (WT)",
             "riders": [
               {
-                "name": "MAS Enric",
-                "pcs_id": "enric-mas"
+                "name": "UIJTDEBROEKS Cian",
+                "pcs_id": "cian-uijtdebroeks",
+                "nationality": "BE"
               },
               {
-                "name": "UIJTDEBROEKS Cian",
-                "pcs_id": "cian-uijtdebroeks"
+                "name": "MAS Enric",
+                "pcs_id": "enric-mas",
+                "nationality": "ES"
               }
             ]
           },
@@ -3529,60 +4316,71 @@
             "name": "Lidl - Trek (WT)",
             "riders": [
               {
-                "name": "GALL Felix",
-                "pcs_id": "felix-gall"
-              },
-              {
-                "name": "AYUSO Juan",
-                "pcs_id": "juan-ayuso-pesquera"
-              },
-              {
-                "name": "NYS Thibau",
-                "pcs_id": "thibau-nys"
-              },
-              {
-                "name": "WITHEN PHILIPSEN Albert",
-                "pcs_id": "albert-withen-philipsen"
+                "name": "MÜHLBERGER Gregor",
+                "pcs_id": "gregor-muhlberger",
+                "nationality": "AT"
               },
               {
                 "name": "JEGAT Jordan",
-                "pcs_id": "jordan-jegat"
+                "pcs_id": "jordan-jegat",
+                "nationality": "FR"
               },
               {
-                "name": "MÜHLBERGER Gregor",
-                "pcs_id": "gregor-muhlberger"
+                "name": "WITHEN PHILIPSEN Albert",
+                "pcs_id": "albert-withen-philipsen",
+                "nationality": "DK"
+              },
+              {
+                "name": "NYS Thibau",
+                "pcs_id": "thibau-nys",
+                "nationality": "BE"
+              },
+              {
+                "name": "AYUSO Juan",
+                "pcs_id": "juan-ayuso-pesquera",
+                "nationality": "ES"
+              },
+              {
+                "name": "GALL Felix",
+                "pcs_id": "felix-gall",
+                "nationality": "AT"
               }
             ]
           },
           {
-            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "name": "Lease a Bike Men's Pro Cycling Team (WT)",
             "riders": [
               {
-                "name": "PIGANZOLI Davide",
-                "pcs_id": "davide-piganzoli"
-              },
-              {
-                "name": "VAN AERT Wout",
-                "pcs_id": "wout-van-aert"
-              },
-              {
-                "name": "JORGENSON Matteo",
-                "pcs_id": "matteo-jorgenson"
+                "name": "ARMIRAIL Bruno",
+                "pcs_id": "bruno-armirail",
+                "nationality": "FR"
               },
               {
                 "name": "REX Tim",
-                "pcs_id": "tim-rex"
+                "pcs_id": "tim-rex",
+                "nationality": "BE"
               },
               {
-                "name": "ARMIRAIL Bruno",
-                "pcs_id": "bruno-armirail"
+                "name": "JORGENSON Matteo",
+                "pcs_id": "matteo-jorgenson",
+                "nationality": "US"
+              },
+              {
+                "name": "VAN AERT Wout",
+                "pcs_id": "wout-van-aert",
+                "nationality": "BE"
+              },
+              {
+                "name": "PIGANZOLI Davide",
+                "pcs_id": "davide-piganzoli",
+                "nationality": "IT"
               }
             ]
           }
         ]
       },
       "calendar": {
-        "source": "https://www.procyclingstats.com/race/vuelta-a-espana-2027-gc/results",
+        "source": "https://www.procyclingstats.com/race/vuelta-a-espana-2027",
         "start_date": "2027-09-04",
         "end_date": "2027-09-24",
         "stages": [
@@ -3670,7 +4468,8 @@
             "number": 21,
             "date": "2027-09-24"
           }
-        ]
+        ],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -3678,17 +4477,18 @@
       "year": 2027,
       "startlist": {
         "status": "preliminary",
-        "source": "https://www.procyclingstats.com/race/gp-montreal/2027/startlist",
+        "source": "https://www.procyclingstats.com/race/gp-montreal-2027/startlist",
         "page_heading": "2027 » 16th Grand Prix Cycliste de Montréal (1.UWT) — Preliminary startlist",
-        "checked_at": "2026-12-18",
+        "checked_at": "2026-12-19T15:22:41Z",
         "count": 2,
         "teams": [
           {
-            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "name": "Lease a Bike Men's Pro Cycling Team (WT)",
             "riders": [
               {
                 "name": "LEMMEN Bart",
-                "pcs_id": "bart-lemmen"
+                "pcs_id": "bart-lemmen",
+                "nationality": "NL"
               }
             ]
           },
@@ -3697,17 +4497,19 @@
             "riders": [
               {
                 "name": "GEE-WEST Derek",
-                "pcs_id": "derek-gee"
+                "pcs_id": "derek-gee",
+                "nationality": "CA"
               }
             ]
           }
         ]
       },
       "calendar": {
-        "source": "https://www.procyclingstats.com/race/gp-montreal-2027-result/results",
+        "source": "https://www.procyclingstats.com/race/gp-montreal-2027",
         "start_date": "2027-09-12",
         "end_date": "2027-09-12",
-        "stages": []
+        "stages": [],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     },
     {
@@ -3715,34 +4517,48 @@
       "year": 2027,
       "startlist": {
         "status": "preliminary",
-        "source": "https://www.procyclingstats.com/race/il-lombardia/2027/startlist",
+        "source": "https://www.procyclingstats.com/race/il-lombardia-2027-result/startlist",
         "page_heading": "2027 » 121st Il Lombardia (1.UWT) — Preliminary startlist",
-        "checked_at": "2026-12-18",
-        "count": 6,
+        "checked_at": "2026-12-19T15:22:41Z",
+        "count": 7,
         "teams": [
           {
             "name": "Lidl - Trek (WT)",
             "riders": [
               {
                 "name": "GEE-WEST Derek",
-                "pcs_id": "derek-gee"
+                "pcs_id": "derek-gee",
+                "nationality": "CA"
               },
               {
                 "name": "AYUSO Juan",
-                "pcs_id": "juan-ayuso-pesquera"
+                "pcs_id": "juan-ayuso-pesquera",
+                "nationality": "ES"
               }
             ]
           },
           {
-            "name": "Lease a Bike Men’s Pro Cycling Team (WT)",
+            "name": "UAE Team Emirates - XRG (WT)",
+            "riders": [
+              {
+                "name": "DEL TORO Isaac",
+                "pcs_id": "isaac-del-toro",
+                "nationality": "MX"
+              }
+            ]
+          },
+          {
+            "name": "Lease a Bike Men's Pro Cycling Team (WT)",
             "riders": [
               {
                 "name": "BARRÉ Louis",
-                "pcs_id": "louis-barre"
+                "pcs_id": "louis-barre",
+                "nationality": "FR"
               },
               {
                 "name": "REX Tim",
-                "pcs_id": "tim-rex"
+                "pcs_id": "tim-rex",
+                "nationality": "BE"
               }
             ]
           },
@@ -3751,7 +4567,8 @@
             "riders": [
               {
                 "name": "EVENEPOEL Remco",
-                "pcs_id": "remco-evenepoel"
+                "pcs_id": "remco-evenepoel",
+                "nationality": "BE"
               }
             ]
           },
@@ -3760,17 +4577,19 @@
             "riders": [
               {
                 "name": "MAS Enric",
-                "pcs_id": "enric-mas"
+                "pcs_id": "enric-mas",
+                "nationality": "ES"
               }
             ]
           }
         ]
       },
       "calendar": {
-        "source": "https://www.procyclingstats.com/race/il-lombardia-2027-result/results",
+        "source": "https://www.procyclingstats.com/race/il-lombardia-2027-result",
         "start_date": "2027-10-09",
         "end_date": "2027-10-09",
-        "stages": []
+        "stages": [],
+        "checked_at": "2026-12-19T15:22:41Z"
       }
     }
   ]
