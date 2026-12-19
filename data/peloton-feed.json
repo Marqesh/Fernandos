@@ -2,10 +2,10 @@
   "schema_version": 1,
   "feed_revision": 2,
   "season": 2027,
-  "generated_at": "2026-12-18T22:54:55Z",
+  "generated_at": "2026-12-19T13:25:21Z",
   "import_mode": "read_only",
   "source_generated_at": {
-    "production": "2026-12-18T22:54:37Z",
+    "production": "2026-12-19T13:25:02Z",
     "watchlist": "2026-12-18T15:18:45Z"
   },
   "summary": {
@@ -462,7 +462,7 @@
       "stages": [],
       "stage_status": "not_published",
       "watch_checked_at": "2026-12-18T15:17:57Z",
-      "production_checked_at": "2026-12-12T00:39:20Z",
+      "production_checked_at": "2026-12-19T13:25:02Z",
       "import_mode": "read_only"
     },
     {
@@ -911,7 +911,7 @@
       ],
       "stage_status": "published",
       "watch_checked_at": "2026-12-18T15:18:25Z",
-      "production_checked_at": "2026-12-12T00:39:20Z",
+      "production_checked_at": "2026-12-19T13:25:02Z",
       "import_mode": "read_only"
     },
     {
