@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T22:05:26+00:00",
+  "generated_at": "2026-12-20T13:16:42+00:00",
   "attempts": [
     {
       "id": "cx-middelkerke-2026-me",
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -44
+          "days_until_race": -45
         }
       ]
     },
@@ -15,7 +15,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -41
+          "days_until_race": -42
         }
       ]
     },
@@ -24,7 +24,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -38
+          "days_until_race": -39
         }
       ]
     },
@@ -33,7 +33,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -35
+          "days_until_race": -36
         }
       ]
     },
@@ -42,7 +42,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -34
+          "days_until_race": -35
         }
       ]
     },
@@ -51,7 +51,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -27
+          "days_until_race": -28
         }
       ]
     },
@@ -60,7 +60,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -22
+          "days_until_race": -23
         }
       ]
     },
@@ -69,7 +69,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -20
+          "days_until_race": -21
         }
       ]
     },
@@ -78,7 +78,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -13
+          "days_until_race": -14
         }
       ]
     },
@@ -87,7 +87,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -6
+          "days_until_race": -7
         }
       ]
     },
@@ -104,220 +104,12 @@
       "id": "cx-koksijde-2026-me",
       "attempts": [
         {
-          "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/567/567.pdf?t=1797337119",
-          "label": "Participants",
-          "status": "wrong_category",
-          "details": {
-            "pages": 2,
-            "header": "Nr Name / Team NAT YOB WCS UCI Nr Name / Team NAT YOB WCS UCI 1 WCh HEEREN Delano NED 2009 19 1 33 N ROY MOLINA Axel ESP 2009 52 2 N VAN DEN BIGGELAAR Jop NED 2009 8 9 34 N TRAFFORD Luke GBR 2009 17 3 N VAN HOOF Kai NED 2009 13 26 35 N WOOLISCROFT Joseph GBR 2009 53 4 N HOVERS Loek NED 2009 34 36 N GENAZZINI Sam GBR 2009 176 5 N VAN DONGEN Stijn NED 2010 10 40 37 N WHITE Noah GBR 2009 S- 6 N VAN BEURDEN Beer NED 2010"
-          }
-        },
-        {
-          "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/568/568.pdf?t=1797337119",
-          "label": "Participants",
-          "status": "wrong_category",
-          "details": {
-            "pages": 1,
-            "header": "Nr Name / Team NAT YOB WCS UCI Nr Name / Team NAT YOB WCS UCI 2 N ROTHBAUEROVÁ Karolína CZE 2009 12 11 32 N SILVA Ava USA 2010 134 3 N DRONGOVÁ Eliška CZE 2010 20 31 33 WCL KNOX Peggy GBR 2009 1 2 4 N KLUCKOVÁ Hana CZE 2010 18 39 34 N POOLE Olivia GBR 2010 58 5 N BAŽANTOVÁ Anežka CZE 2010 24 151 35 N ROSCOE Heidi GBR 2009 85 6 N JURADO ROUMIEUX Noémie FRA 2009 3 8 36 NCh HAVILAND Alexa CAN 2009 4 7 N ELIZALDE Lucie F"
-          }
-        },
-        {
-          "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/592/592.pdf?t=1797337119",
+          "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/592/592.pdf?t=1797770239",
           "label": "Participants",
           "status": "wrong_category",
           "details": {
             "pages": 1,
             "header": "Nr Name / Team NAT YOB WCS UCI Nr Name / Team NAT YOB WCS UCI 2 N CORSUS Yordi BEL 2005 2 17 S- 34 N JANOUT Jan CZE 2006 345 3 NCh VANDENBERGHE Viktor BEL 2005 5 44 35 CCh MATTERN Miles USA 2006 20 46 4 N LEJEUNE Giel BEL 2008 8 47 36 N CONAWAY Calvin USA 2006 22 67 5 N VAN DEN BOER Arthur BEL 2007 10 58 37 N BROWN Ethan USA 2008 86 6 N DE BRAUWERE Sil BEL 2005 17 82 38 N VOLLMUTH Aidan USA 2007 89 7 N VANDEN EYNDE M"
-          }
-        },
-        {
-          "url": "https://www.ucicyclocrossworldcup.com/storage/programs/file_participants/593/593.pdf?t=1797337119",
-          "label": "Participants",
-          "status": "parser_needed",
-          "details": {
-            "parsed": 0,
-            "samples": [
-              "SUN 20 DEC 2026",
-              "Start time: 13:40",
-              "Entr",
-              "",
-              "Nr Name / Team NAT YOB WCS UCI",
-              "1 BRAND Lucinda NED 1989 5 1",
-              "WCh BALOISE VERZEKERINGEN - HET POETSBUREAU LIONS",
-              "2 ALVARADO Ceylin NED 1998 6 2",
-              "NCh FENIX-PREMIER TECH",
-              "",
-              "3 BAKKER Manon NED 1999 3 3",
-              "",
-              "4 VAN ALPHEN Aniek NED 1999 11 6",
-              "777tv CX TEAM",
-              "5 VAN DER HEIJDEN Inge NED 1999 13 9",
-              "CRELAN-CORENDON",
-              "6 BENTVELD Leonie NED 2004 12 11",
-              "PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CYCLING TEAM",
-              "",
-              "7 VAN ANROOIJ Shirin NED 2002 10 12",
-              "",
-              "8 BETSEMA Denise NED 1993 16 13",
-              "DE CEUSTER BOUWKRANEN",
-              "9 WORST Annemarie NED 1995 21 31",
-              "BALOISE VERZEKERINGEN - HET POETSBUREAU LIONS",
-              "",
-              "S- 10 HARTOG Larissa NED 2001 57",
-              "",
-              "11 VAN EMPEL Fem NED 2002 8 68",
-              "SPECIALIZED TMRW",
-              "12 * CABACA Mae NED 2007 19 69",
-              "HEIZOMAT - CUBE",
-              "13 * MOLENGRAAF Lauren NED 2005 82",
-              "777tv CX TEAM",
-              "14 * MOES Noï NED 2007 41 109",
-              "N",
-              "",
-              "S- 15 MOS Anniek NED 2001 23 116",
-              "",
-              "16 FOUQUENET Amandine FRA 2001 9 4",
-              "PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CYCLING TEAM",
-              "17 CLAUZEL Hélène FRA 1998 29 21",
-              "777tv CX TEAM",
-              "18 * DESPREZ Lison FRA 2007 26 29",
-              "N",
-              "19 * MULLER Amandine FRA 2006 42 35",
-              "N",
-              "",
-              "20 DURAFFOURG Lauriane FRA 2002 40",
-              "",
-              "21 * LAMBERT Zélie FRA 2008 30 49",
-              "SEBMOTOBIKES CX TEAM",
-              "",
-              "22 * VALADE Alexandra FRA 2005 63",
-              "",
-              "S- 23 CLAUZEL Perrine FRA 1994 86",
-              "SEBMOTOBIKES CX TEAM",
-              "",
-              "24 MORICHON Anaïs FRA 1999 236",
-              "",
-              "25 RODRIGUEZ REVERT Sofia ESP 1999 39 22",
-              "NCh NESTA - MMR CYCLING TEAM",
-              "26 GONZALEZ BLANCO Lucia ESP 1990 34",
-              "NESTA - MMR CYCLING TEAM",
-              "27 CUETO VEGA Sara ESP 1994 53",
-              "UNICAJA - GIJON",
-              "",
-              "28 * LOPEZ BURGOS Ana ESP 2007 121",
-              "",
-              "29 * GOTXI OLARTEKOETXEA Mirari ESP 2008 151",
-              "",
-              "30 * ARANA QUINTANILLA Nahia ESP 2005 193",
-              "31 * CARRIO HERNANDEZ Luna ESP 2007 323",
-              "UNICAJA - GIJON",
-              "",
-              "32 * SOLARES GONZALEZ Carmela ESP 2007 379",
-              "",
-              "",
-              "",
-              "",
-              "Timing and results provided by ChronoRace Report created TUE",
-              "CYCLO-CROSS",
-              "Women Elite",
-              "ries",
-              "",
-              "Nr Name / Team NAT YOB WCS UCI",
-              "33 ESTERMANN Rebekka SUI 1999 46",
-              "N",
-              "34 * LIEHNER Lara SUI 2006 659",
-              "N",
-              "35 MCGILL Sidney CAN 1999 18 14",
-              "NCh",
-              "",
-              "36 KELLY Siobhan CAN 1996 308",
-              "",
-              "37 * SARKISOV Alyssa USA 2007 27 26",
-              "CCh CXD TREK BIKES",
-              "",
-              "38 GUNSALUS Elizabeth USA 2003 33",
-              "",
-              "39 * CUSACK Lidia USA 2007 31 43",
-              "CXD TREK BIKES",
-              "40 ASELTINE Mia USA 2004 45",
-              "COMPETITIVE EDGE RACING",
-              "41 ZOERNER Lauren USA 2003 52",
-              "N",
-              "42 * SONNEMANN Lyllie USA 2007 210",
-              "CXD TREK BIKES",
-              "",
-              "43 SHIELDS Emily USA 1993 287",
-              "",
-              "S- 44 * BOND Jorja USA 2006 300",
-              "CXD TREK BIKES",
-              "",
-              "45 * OLESEN Anna USA 2008 317",
-              "",
-              "46 * WESTENFELDER Elsa USA 2005 506",
-              "UNICAJA - GIJON",
-              "47 BACKSTEDT Zoe GBR 2004 4 15",
-              "CANYON//SRAM",
-              "",
-              "48 CREES Xan GBR 2000 34 39",
-              "",
-              "49 * ROCHE Zoe GBR 2008 67",
-              "N",
-              "",
-              "50 INGLIS Grace GBR 1996 28 152",
-              "",
-              "51 * INGLIS Hope GBR 2005 35 296",
-              "",
-              "52 * COLLING Alice GBR 2006 509",
-              "SMURFIT WESTROCK CYCLING TEAM",
-              "",
-              "53 * WOODVINE Rebecca GBR 2006",
-              "",
-              "54 ZEMANOVÁ Kristýna CZE 2003 7 7",
-              "NCh CRELAN-CORENDON",
-              "55 * BUKOVSKÁ Barbora CZE 2008 22 23",
-              "FENIX-PREMIER TECH",
-              "56 HLADÍKOVÁ Katerina CZE 2004 40 28",
-              "BRILON RACING TEAM MB",
-              "57 CZECZINKAROVÁ Jana CZE 1997 56",
-              "N",
-              "58 * DOUDEROVÁ Katerina CZE 2006 58",
-              "N",
-              "59 DRBOHLAVOVÁ Eliška CZE 2003 43 76",
-              "N",
-              "60 * GOTTWALDOVÁ Amálie CZE 2007 98",
-              "N",
-              "61 SCHREIBER Marie LUX 2003 2 8",
-              "NCh TEAM SD WORX - PROTIME",
-              "",
-              "62 BARTHELS Maïté LUX 2001 135",
-              "",
-              "63 BARTHELS Layla LUX 2004 140",
-              "",
-              "64 VAS Blanka HUN 2001 15 18",
-              "LIDL-TREK",
-              "",
-              "",
-              "",
-              "",
-              "15 DEC 2026 11:36 Page 7/10",
-              "SUN 20 DEC 2026",
-              "Start time: 13:40",
-              "Entr",
-              "",
-              "Nr Name / Team NAT YOB WCS UCI",
-              "65 * BRUCHNER Regina HUN 2006 80",
-              "NCh",
-              "",
-              "66 BIALEK Antonina POL 1998 87",
-              "",
-              "67 * JOZKOWICZ Maja POL 2006 548",
-              "",
-              "68 * REYNOLDS Alicia AUS 2008 694",
-              "N",
-              "69 * NIELSEN Mille DEN 2007 90",
-              "N",
-              "70 BROUWERS Julie BEL 2002 14 17"
-            ]
           }
         },
         {
@@ -607,7 +399,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 29
+          "days_until_race": 28
         }
       ]
     },
@@ -616,7 +408,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 35
+          "days_until_race": 34
         }
       ]
     },
@@ -625,7 +417,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 36
+          "days_until_race": 35
         }
       ]
     },
@@ -634,7 +426,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 43
+          "days_until_race": 42
         }
       ]
     }
