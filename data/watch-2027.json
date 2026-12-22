@@ -1,6 +1,6 @@
 {
   "year": 2027,
-  "generated_at": "2026-12-21T18:12:02Z",
+  "generated_at": "2026-12-22T16:08:30Z",
   "races": [
     {
       "id": "figueira-champions-classic-2027",
@@ -14,7 +14,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:10:36Z",
+        "checked_at": "2026-12-22T16:07:09Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -32,7 +32,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:10:38Z",
+        "checked_at": "2026-12-22T16:07:11Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -50,7 +50,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:10:42Z",
+        "checked_at": "2026-12-22T16:07:15Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -68,7 +68,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:10:45Z",
+        "checked_at": "2026-12-22T16:07:18Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -86,7 +86,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:10:47Z",
+        "checked_at": "2026-12-22T16:07:20Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -104,7 +104,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:10:50Z",
+        "checked_at": "2026-12-22T16:07:23Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -122,7 +122,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:10:55Z",
+        "checked_at": "2026-12-22T16:07:28Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -140,7 +140,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:10:58Z",
+        "checked_at": "2026-12-22T16:07:31Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -158,7 +158,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:11:01Z",
+        "checked_at": "2026-12-22T16:07:35Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -176,7 +176,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:11:04Z",
+        "checked_at": "2026-12-22T16:07:39Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -194,7 +194,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:11:06Z",
+        "checked_at": "2026-12-22T16:07:41Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -212,7 +212,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:11:08Z",
+        "checked_at": "2026-12-22T16:07:43Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -230,7 +230,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:11:10Z",
+        "checked_at": "2026-12-22T16:07:44Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -248,7 +248,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:11:12Z",
+        "checked_at": "2026-12-22T16:07:47Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -266,7 +266,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:11:15Z",
+        "checked_at": "2026-12-22T16:07:50Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -284,7 +284,7 @@
       "startlist": {
         "status": "unavailable",
         "riders": [],
-        "checked_at": "2026-12-21T18:11:17Z",
+        "checked_at": "2026-12-22T16:07:52Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -302,7 +302,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:11:18Z",
+        "checked_at": "2026-12-22T16:07:53Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -318,13 +318,13 @@
       "key": "tour-de-romandie",
       "organiser_family": "independent",
       "startlist": {
-        "status": "unavailable",
+        "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:11:21Z",
+        "checked_at": "2026-12-22T16:07:56Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
-      "availability": "source_error"
+      "availability": "awaiting_2027_startlist"
     },
     {
       "id": "giro-ditalia-2027",
@@ -338,7 +338,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:11:31Z",
+        "checked_at": "2026-12-22T16:08:00Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -356,7 +356,7 @@
       "startlist": {
         "status": "unavailable",
         "riders": [],
-        "checked_at": "2026-12-21T18:11:33Z",
+        "checked_at": "2026-12-22T16:08:02Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -374,7 +374,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:11:34Z",
+        "checked_at": "2026-12-22T16:08:03Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -392,7 +392,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:11:42Z",
+        "checked_at": "2026-12-22T16:08:11Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -410,7 +410,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:11:46Z",
+        "checked_at": "2026-12-22T16:08:15Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -428,7 +428,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:11:48Z",
+        "checked_at": "2026-12-22T16:08:17Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -446,7 +446,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:11:52Z",
+        "checked_at": "2026-12-22T16:08:20Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -464,7 +464,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:11:56Z",
+        "checked_at": "2026-12-22T16:08:25Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -482,7 +482,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:11:59Z",
+        "checked_at": "2026-12-22T16:08:26Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -500,7 +500,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:11:59Z",
+        "checked_at": "2026-12-22T16:08:26Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -518,7 +518,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:11:59Z",
+        "checked_at": "2026-12-22T16:08:26Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
@@ -536,7 +536,7 @@
       "startlist": {
         "status": "not_published",
         "riders": [],
-        "checked_at": "2026-12-21T18:11:59Z",
+        "checked_at": "2026-12-22T16:08:26Z",
         "warning": "No validated correct-edition 2026 start list found",
         "count": 0
       },
