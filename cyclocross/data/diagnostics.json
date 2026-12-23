@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T23:49:01+00:00",
+  "generated_at": "2026-12-23T14:51:56+00:00",
   "attempts": [
     {
       "id": "cx-middelkerke-2026-me",
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -47
+          "days_until_race": -48
         }
       ]
     },
@@ -15,7 +15,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -44
+          "days_until_race": -45
         }
       ]
     },
@@ -24,7 +24,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -41
+          "days_until_race": -42
         }
       ]
     },
@@ -33,7 +33,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -38
+          "days_until_race": -39
         }
       ]
     },
@@ -42,7 +42,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -37
+          "days_until_race": -38
         }
       ]
     },
@@ -51,7 +51,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -30
+          "days_until_race": -31
         }
       ]
     },
@@ -60,7 +60,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -25
+          "days_until_race": -26
         }
       ]
     },
@@ -69,7 +69,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -23
+          "days_until_race": -24
         }
       ]
     },
@@ -78,7 +78,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -16
+          "days_until_race": -17
         }
       ]
     },
@@ -87,7 +87,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -9
+          "days_until_race": -10
         }
       ]
     },
@@ -95,8 +95,8 @@
       "id": "cx-antwerpen-2026-me",
       "attempts": [
         {
-          "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/antwerpen-2",
-          "status": "no_list_visible"
+          "status": "monitoring_window_skipped",
+          "days_until_race": -4
         }
       ]
     },
@@ -131,8 +131,40 @@
       "id": "cx-heusden-zolder-2026-me",
       "attempts": [
         {
-          "url": "https://www.superprestigecyclocross.be/en/calendar/2026-2027/heusden-zolder",
-          "status": "no_list_visible"
+          "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/423/423.pdf?t=1798009135",
+          "label": "Participants",
+          "status": "wrong_category",
+          "details": {
+            "pages": 2,
+            "header": "Nr Naam UCI ID Nat Club UCI Rank 1 DELL'OLIO Francesco 10031819519 ITA FAS AIRPORT SERVICES - GUERCIOTTI 3 2 VANDEN EYNDE Bas 10086550151 BEL ACROG-TORMANS 5 3 SCHOLNICK Noah 10143184108 USA FINKRAFT 7 4 ZACHAREK Rylan 10118865602 USA CXD TREK BIKES 8 5 BOSIO Giovanni 10031354020 ITA ASD DP66 PINARELLO 10 6 CINGOLANI Tommaso 10032792852 ITA ETHICA ZERO24 CYCLING TEAM ECOTEK 11 7 GANCEDO CORRALES Pelayo 10041711192 ES"
+          }
+        },
+        {
+          "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/424/424.pdf?t=1798009137",
+          "label": "Participants",
+          "status": "wrong_category",
+          "details": {
+            "pages": 1,
+            "header": "Nr Naam UCI ID Nat Club UCI Rank 1 HUYS Lentel 10085982703 BEL TEAM KEMPEN CYCLING VZW 1 2 KNOX Peggy 10135516862 GBR AIRTOX - CARL RAS 2 3 JOCHEMS Nynke 10023236736 NED WSV DE PEDDELAARS 4 4 HAVILAND Alexa 10118813563 CAN SHREDDERS RACE TEAM 5 5 VERSLUIS Isis 10082358135 NED RC JAN VAN ARCKEL 9 6 HUYBRECHTS Lotta 10084839921 BEL CRABBÉ-DSTNY 18 7 HAUBER Clare 10091182105 CAN SHREDDERS RACE TEAM 23 8 DAUME Graden 101"
+          }
+        },
+        {
+          "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/425/425.pdf?t=1798009137",
+          "label": "Participants",
+          "status": "wrong_category",
+          "details": {
+            "pages": 1,
+            "header": "Nr Naam UCI ID Nat Club UCI Rank 1 FOUQUENET Amandine 10066772861 FRA PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CYC 4 2 SCHREIBER Marie 10034998489 LUX TEAM SD WORX PROTIME 5 3 VAN DER HEIJDEN Inge 10010592885 NED CRELAN-CORENDON 7 4 VAN ALPHEN Aniek 10015541303 NED 777TV CX TEAM 8 5 PIETERSE Puck 10023433665 NED FENIX-PREMIER TECH 10 6 BETSEMA Denise 10007654694 NED DE CEUSTER BOUWKRANEN 13 7 BENTVELD Leonie 10023336564 "
+          }
+        },
+        {
+          "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
+          "label": "Participants",
+          "status": "published",
+          "details": {
+            "pages": 2,
+            "parsed": 74
+          }
         }
       ]
     },
@@ -956,7 +988,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 26
+          "days_until_race": 25
         }
       ]
     },
@@ -965,7 +997,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 32
+          "days_until_race": 31
         }
       ]
     },
@@ -974,7 +1006,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 33
+          "days_until_race": 32
         }
       ]
     },
@@ -983,7 +1015,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 40
+          "days_until_race": 39
         }
       ]
     }
