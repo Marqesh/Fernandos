@@ -2,10 +2,10 @@
   "schema_version": 1,
   "feed_revision": 2,
   "season": 2027,
-  "generated_at": "2026-12-24T17:14:11Z",
+  "generated_at": "2026-12-24T23:37:58Z",
   "import_mode": "read_only",
   "source_generated_at": {
-    "production": "2026-12-24T14:57:18Z",
+    "production": "2026-12-24T23:37:38Z",
     "watchlist": "2026-12-24T15:55:28Z"
   },
   "summary": {
