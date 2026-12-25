@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T14:44:58+00:00",
+  "generated_at": "2026-12-25T23:25:47+00:00",
   "attempts": [
     {
       "id": "cx-middelkerke-2026-me",
@@ -131,13 +131,8 @@
       "id": "cx-heusden-zolder-2026-me",
       "attempts": [
         {
-          "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/426/426.pdf?t=1798009137",
-          "label": "Participants",
-          "status": "published",
-          "details": {
-            "pages": 2,
-            "parsed": 74
-          }
+          "url": "https://www.superprestigecyclocross.be/en/calendar/2026-2027/heusden-zolder",
+          "status": "no_list_visible"
         }
       ]
     },
