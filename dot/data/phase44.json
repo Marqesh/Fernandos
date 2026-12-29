@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T17:17:52.824Z",
+  "generated_at": "2026-12-29T17:22:06.387Z",
   "road": [
     {
       "id": "tour-down-under-2027",
@@ -2028,6 +2028,180 @@
       "url": "https://www.procyclingstats.com/images/riders/dy/dq/anthon-charmig-2026.jpg",
       "source_url": "https://www.procyclingstats.com/rider/anthon-charmig",
       "checked_at": "2026-12-29T17:17:41.696Z"
+    },
+    {
+      "key": "pcs-thibau-nys",
+      "url": "https://www.procyclingstats.com/images/riders/my/dq/thibau-nys-2026.jpg",
+      "source_url": "https://www.procyclingstats.com/rider/thibau-nys",
+      "checked_at": "2026-12-29T17:18:05.939Z"
+    },
+    {
+      "key": "pcs-anthony-turgis",
+      "url": "https://www.procyclingstats.com/images/riders/ux/dq/anthony-turgis-2026.jpeg",
+      "source_url": "https://www.procyclingstats.com/rider/anthony-turgis",
+      "checked_at": "2026-12-29T17:18:13.787Z"
+    },
+    {
+      "key": "pcs-mikel-landa",
+      "url": "https://www.procyclingstats.com/images/riders/td/dq/mikel-landa-2026.jpeg",
+      "source_url": "https://www.procyclingstats.com/rider/mikel-landa",
+      "checked_at": "2026-12-29T17:18:22.934Z"
+    },
+    {
+      "key": "pcs-mike-teunissen",
+      "url": "https://www.procyclingstats.com/images/riders/di/dq/mike-teunissen-2026.jpeg",
+      "source_url": "https://www.procyclingstats.com/rider/mike-teunissen",
+      "checked_at": "2026-12-29T17:18:34.251Z"
+    },
+    {
+      "key": "pcs-benoit-cosnefroy",
+      "url": "https://www.procyclingstats.com/images/riders/oh/dq/benoit-cosnefroy-2026.jpg",
+      "source_url": "https://www.procyclingstats.com/rider/benoit-cosnefroy",
+      "checked_at": "2026-12-29T17:18:37.909Z"
+    },
+    {
+      "key": "pcs-ben-healy",
+      "url": "https://www.procyclingstats.com/images/riders/ux/dq/ben-healy-2026.jpg",
+      "source_url": "https://www.procyclingstats.com/rider/ben-healy",
+      "checked_at": "2026-12-29T17:18:45.748Z"
+    },
+    {
+      "key": "pcs-ben-tulett",
+      "url": "https://www.procyclingstats.com/images/riders/vg/dq/ben-tulett-2026-n2-n3.jpg",
+      "source_url": "https://www.procyclingstats.com/rider/ben-tulett",
+      "checked_at": "2026-12-29T17:18:53.966Z"
+    },
+    {
+      "key": "pcs-aubin-sparfel",
+      "url": "https://www.procyclingstats.com/images/riders/ve/dq/aubin-sparfel-2026.jpeg",
+      "source_url": "https://www.procyclingstats.com/rider/aubin-sparfel",
+      "checked_at": "2026-12-29T17:19:01.468Z"
+    },
+    {
+      "key": "pcs-christian-scaroni",
+      "url": "https://www.procyclingstats.com/images/riders/di/dq/christian-scaroni-2026.jpeg",
+      "source_url": "https://www.procyclingstats.com/rider/christian-scaroni",
+      "checked_at": "2026-12-29T17:19:09.886Z"
+    },
+    {
+      "key": "pcs-johannes-kulset",
+      "url": "https://www.procyclingstats.com/images/riders/dy/dq/johannes-kulset-2026-n2.jpg",
+      "source_url": "https://www.procyclingstats.com/rider/johannes-kulset",
+      "checked_at": "2026-12-29T17:19:18.000Z"
+    },
+    {
+      "key": "pcs-richard-carapaz",
+      "url": "https://www.procyclingstats.com/images/riders/ux/dq/richard-carapaz-2026.jpg",
+      "source_url": "https://www.procyclingstats.com/rider/richard-carapaz",
+      "checked_at": "2026-12-29T17:19:30.478Z"
+    },
+    {
+      "key": "pcs-lorenzo-fortunato",
+      "url": "https://www.procyclingstats.com/images/riders/di/dq/lorenzo-fortunato-2026.jpeg",
+      "source_url": "https://www.procyclingstats.com/rider/lorenzo-fortunato",
+      "checked_at": "2026-12-29T17:19:33.880Z"
+    },
+    {
+      "key": "pcs-guillermo-thomas-silva-coussan",
+      "url": "https://www.procyclingstats.com/images/riders/yy/dq/guillermo-thomas-silva-2026.jpg",
+      "source_url": "https://www.procyclingstats.com/rider/guillermo-thomas-silva-coussan",
+      "checked_at": "2026-12-29T17:19:43.043Z"
+    },
+    {
+      "key": "pcs-bryan-coquard",
+      "url": "https://www.procyclingstats.com/images/riders/hh/dq/bryan-coquard-2026-n2-n3.jpg",
+      "source_url": "https://www.procyclingstats.com/rider/bryan-coquard",
+      "checked_at": "2026-12-29T17:19:54.300Z"
+    },
+    {
+      "key": "pcs-giulio-ciccone",
+      "url": "https://www.procyclingstats.com/images/riders/my/dq/giulio-ciccone-2026.jpg",
+      "source_url": "https://www.procyclingstats.com/rider/giulio-ciccone",
+      "checked_at": "2026-12-29T17:19:59.456Z"
+    },
+    {
+      "key": "pcs-lennart-jasch",
+      "url": "https://www.procyclingstats.com/images/riders/yu/dq/lennart-jasch-2026.jpg",
+      "source_url": "https://www.procyclingstats.com/rider/lennart-jasch",
+      "checked_at": "2026-12-29T17:20:06.000Z"
+    },
+    {
+      "key": "pcs-luca-mozzato",
+      "url": "https://www.procyclingstats.com/images/riders/yu/dq/luca-mozzato-2026.jpg",
+      "source_url": "https://www.procyclingstats.com/rider/luca-mozzato",
+      "checked_at": "2026-12-29T17:20:18.345Z"
+    },
+    {
+      "key": "pcs-nico-denz",
+      "url": "https://www.procyclingstats.com/images/riders/gu/dq/nico-denz-2026.jpg",
+      "source_url": "https://www.procyclingstats.com/rider/nico-denz",
+      "checked_at": "2026-12-29T17:20:23.342Z"
+    },
+    {
+      "key": "pcs-kevin-vermaerke",
+      "url": "https://www.procyclingstats.com/images/riders/oh/dq/kevin-vermaerke-2026.jpg",
+      "source_url": "https://www.procyclingstats.com/rider/kevin-vermaerke",
+      "checked_at": "2026-12-29T17:20:36.679Z"
+    },
+    {
+      "key": "pcs-pablo-torres-arias",
+      "url": "https://www.procyclingstats.com/images/riders/oh/dq/pablo-torres-arias-2026.jpg",
+      "source_url": "https://www.procyclingstats.com/rider/pablo-torres-arias",
+      "checked_at": "2026-12-29T17:20:38.186Z"
+    },
+    {
+      "key": "pcs-marco-frigo",
+      "url": "https://www.procyclingstats.com/images/riders/gu/dq/marco-frigo-2026.jpeg",
+      "source_url": "https://www.procyclingstats.com/rider/marco-frigo",
+      "checked_at": "2026-12-29T17:20:46.362Z"
+    },
+    {
+      "key": "pcs-julius-johansen",
+      "url": "https://www.procyclingstats.com/images/riders/oh/dq/julius-johansen-2026.jpg",
+      "source_url": "https://www.procyclingstats.com/rider/julius-johansen",
+      "checked_at": "2026-12-29T17:20:55.779Z"
+    },
+    {
+      "key": "pcs-adam-yates",
+      "url": "https://www.procyclingstats.com/images/riders/oh/dq/adam-yates-2026.jpg",
+      "source_url": "https://www.procyclingstats.com/rider/adam-yates",
+      "checked_at": "2026-12-29T17:21:02.275Z"
+    },
+    {
+      "key": "pcs-alex-baudin",
+      "url": "https://www.procyclingstats.com/images/riders/ux/dq/alex-baudin-2026.jpg",
+      "source_url": "https://www.procyclingstats.com/rider/alex-baudin",
+      "checked_at": "2026-12-29T17:21:11.861Z"
+    },
+    {
+      "key": "pcs-max-kanter",
+      "url": "https://www.procyclingstats.com/images/riders/di/dq/max-kanter-2026.jpeg",
+      "source_url": "https://www.procyclingstats.com/rider/max-kanter",
+      "checked_at": "2026-12-29T17:21:18.285Z"
+    },
+    {
+      "key": "pcs-ivan-romeo",
+      "url": "https://www.procyclingstats.com/images/riders/kb/dq/ivan-romeo-2026.png",
+      "source_url": "https://www.procyclingstats.com/rider/ivan-romeo",
+      "checked_at": "2026-12-29T17:21:27.582Z"
+    },
+    {
+      "key": "pcs-cian-uijtdebroeks",
+      "url": "https://www.procyclingstats.com/images/riders/kb/dq/cian-uijtdebroeks-2026.png",
+      "source_url": "https://www.procyclingstats.com/rider/cian-uijtdebroeks",
+      "checked_at": "2026-12-29T17:21:38.499Z"
+    },
+    {
+      "key": "pcs-milan-fretin",
+      "url": "https://www.procyclingstats.com/images/riders/hh/dq/milan-fretin-2026-n2-n3.jpg",
+      "source_url": "https://www.procyclingstats.com/rider/milan-fretin",
+      "checked_at": "2026-12-29T17:21:47.343Z"
+    },
+    {
+      "key": "pcs-marco-brenner",
+      "url": "https://www.procyclingstats.com/images/riders/yu/dq/marco-brenner-2026.jpg",
+      "source_url": "https://www.procyclingstats.com/rider/marco-brenner",
+      "checked_at": "2026-12-29T17:21:50.888Z"
     }
   ],
   "portrait_unavailable": [
