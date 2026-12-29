@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T17:22:06.387Z",
+  "generated_at": "2026-12-29T18:08:52.341Z",
   "road": [
     {
       "id": "tour-down-under-2027",
@@ -430,708 +430,1124 @@
             "name": "VANTHOURENHOUT Michael",
             "uci_id": "10007155651",
             "nationality": "BEL",
-            "team": "PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT"
+            "team": "PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT",
+            "pcs_id": "michael-vanthourenhout"
           },
           {
             "bib": 2,
             "name": "WYSEURE Joran",
             "uci_id": "10064921777",
             "nationality": "BEL",
-            "team": "CRELAN-CORENDON"
+            "team": "CRELAN-CORENDON",
+            "pcs_id": "joran-wyseure"
           },
           {
             "bib": 3,
             "name": "ORTS LLORET Felipe",
             "uci_id": "10009004715",
             "nationality": "ESP",
-            "team": "EUSKALTEL - EUSKADI"
+            "team": "EUSKALTEL - EUSKADI",
+            "pcs_id": "felipe-orts"
           },
           {
             "bib": 4,
             "name": "KUYPERS Gerben",
             "uci_id": "10016322757",
             "nationality": "BEL",
-            "team": "PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT"
+            "team": "PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT",
+            "pcs_id": "gerben-kuypers"
           },
           {
             "bib": 5,
             "name": "MICHELS Jente",
             "uci_id": "10065014333",
             "nationality": "BEL",
-            "team": "ALPECIN-PREMIER TECH DEVELOPMENT TEAM"
+            "team": "ALPECIN-PREMIER TECH DEVELOPMENT TEAM",
+            "pcs_id": "jente-michels"
           },
           {
             "bib": 6,
             "name": "HENDRIKX Mees",
             "uci_id": "10016519484",
             "nationality": "NED",
-            "team": "TEAM BOMBA JOIN"
+            "team": "TEAM BOMBA JOIN",
+            "pcs_id": "mees-hendrikx"
           },
           {
             "bib": 7,
             "name": "FONTANA Filippo",
             "uci_id": "10016518878",
             "nationality": "ITA",
-            "team": "CS CARABINIERI - CICLI OLYMPIA"
+            "team": "CS CARABINIERI - CICLI OLYMPIA",
+            "pcs_id": "filippo-fontana"
           },
           {
             "bib": 8,
             "name": "CORSUS Yordi",
             "uci_id": "10065119518",
             "nationality": "BEL",
-            "team": "PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT"
+            "team": "PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT",
+            "pcs_id": "yordi-corsus"
           },
           {
             "bib": 9,
             "name": "BOROŠ Michael",
             "uci_id": "10006629326",
             "nationality": "CZE",
-            "team": "KASPER CRYPRO4ME"
+            "team": "KASPER CRYPRO4ME",
+            "pcs_id": "michael-boros"
           },
           {
             "bib": 10,
             "name": "KAMP Ryan",
             "uci_id": "10023356166",
             "nationality": "NED",
-            "team": "TEAM BOMBA JOIN"
+            "team": "TEAM BOMBA JOIN",
+            "pcs_id": "ryan-kamp"
           },
           {
             "bib": 11,
             "name": "BAŽANT Kryštof",
             "uci_id": "10092752996",
             "nationality": "CZE",
-            "team": "CYKLOSTAR RACING TEAM"
+            "team": "CYKLOSTAR RACING TEAM",
+            "pcs_id": "krystof-bazant"
           },
           {
             "bib": 12,
             "name": "BRUNNER Eric",
             "uci_id": "10010755159",
             "nationality": "USA",
-            "team": "COMPETITIVE EDGE RACING"
+            "team": "COMPETITIVE EDGE RACING",
+            "pcs_id": "eric-brunner"
           },
           {
             "bib": 13,
             "name": "BERTOLINI Gioele",
             "uci_id": "10007946102",
             "nationality": "ITA",
-            "team": "ALE CX TEAM"
+            "team": "ALE CX TEAM",
+            "pcs_id": "gioele-bertolini"
           },
           {
             "bib": 14,
             "name": "VAN AERT Wout",
             "uci_id": "10007585986",
             "nationality": "BEL",
-            "team": "TEAM VISMA | LEASE A BIKE"
+            "team": "TEAM VISMA | LEASE A BIKE",
+            "pcs_id": "wout-van-aert"
           },
           {
             "bib": 15,
             "name": "SWEECK Laurens",
             "uci_id": "10006912646",
             "nationality": "BEL",
-            "team": "CRELAN-CORENDON"
+            "team": "CRELAN-CORENDON",
+            "pcs_id": "laurens-sweeck"
           },
           {
             "bib": 16,
             "name": "VAN DEN EIJNDEN Guus",
             "uci_id": "10022787405",
             "nationality": "NED",
-            "team": "SEVEN RACING"
+            "team": "SEVEN RACING",
+            "pcs_id": "guus-van-den-eijnden"
           },
           {
             "bib": 17,
             "name": "ZAKRAJSEK Dylan",
             "uci_id": "10093997933",
             "nationality": "USA",
-            "team": "COMPETITIVE EDGE RACING"
+            "team": "COMPETITIVE EDGE RACING",
+            "pcs_id": "dylan-zakrajsek"
           },
           {
             "bib": 18,
             "name": "JANSSEN Wout",
             "uci_id": "10064972095",
             "nationality": "BEL",
-            "team": "CYCLIS - ROOFS FOR ENERGY - VAN DEN PLAS CT"
+            "team": "CYCLIS - ROOFS FOR ENERGY - VAN DEN PLAS CT",
+            "pcs_id": "wout-janssen"
           },
           {
             "bib": 19,
             "name": "STROHMEYER Andrew",
             "uci_id": "10071735019",
             "nationality": "USA",
-            "team": "COMPETITIVE EDGE RACING"
+            "team": "COMPETITIVE EDGE RACING",
+            "pcs_id": "andrew-strohmeyer"
           },
           {
             "bib": 20,
             "name": "VAN KEMPEN Jules",
             "uci_id": "10062779188",
             "nationality": "USA",
-            "team": "61"
+            "team": "61",
+            "pcs_id": "jules-van-kempen"
           },
           {
             "bib": 21,
             "name": "HORNY Clement",
             "uci_id": "10016419858",
             "nationality": "BEL",
-            "team": "BH-WALLONIE MTB TEAM"
+            "team": "BH-WALLONIE MTB TEAM",
+            "pcs_id": "clement-horny"
           },
           {
             "bib": 22,
             "name": "CONAWAY Calvin",
             "uci_id": "10122267571",
             "nationality": "USA",
-            "team": "66"
+            "team": "66",
+            "pcs_id": "calvin-conaway"
           },
           {
             "bib": 23,
             "name": "ODA Hijiri",
             "uci_id": "10010779310",
             "nationality": "JPN",
-            "team": "75"
+            "team": "75",
+            "pcs_id": "hijiri-oda"
           },
           {
             "bib": 24,
             "name": "DE MOYER Kenay",
             "uci_id": "10065066065",
             "nationality": "BEL",
-            "team": "ATOM6-CYCLEUR DE LUXE-AUTOSTROO CT"
+            "team": "ATOM6-CYCLEUR DE LUXE-AUTOSTROO CT",
+            "pcs_id": "kenay-de-moyer"
           },
           {
             "bib": 25,
             "name": "VOLLMUTH Aidan",
             "uci_id": "10122252013",
             "nationality": "USA",
-            "team": "EUROCROSSACADEMY"
+            "team": "EUROCROSSACADEMY",
+            "pcs_id": "aidan-vollmuth"
           },
           {
             "bib": 26,
             "name": "BROWN Ethan",
             "uci_id": "10121990921",
             "nationality": "USA",
-            "team": "MIDWEST NXT"
+            "team": "MIDWEST NXT",
+            "pcs_id": "ethan-brown"
           },
           {
             "bib": 27,
             "name": "VAN DE PUTTE Victor",
             "uci_id": "10064985940",
             "nationality": "BEL",
-            "team": "CHARLES LIÉGEOIS CX TEAM"
+            "team": "CHARLES LIÉGEOIS CX TEAM",
+            "pcs_id": "victor-van-de-putte"
           },
           {
             "bib": 28,
             "name": "LIENERT Patrik",
             "uci_id": "10059140072",
             "nationality": "CZE",
-            "team": "ČEZ CYKLO TEAM TÁBOR"
+            "team": "ČEZ CYKLO TEAM TÁBOR",
+            "pcs_id": "patrik-lienert"
           },
           {
             "bib": 29,
             "name": "HARVEY Dean",
             "uci_id": "10016653264",
             "nationality": "IRL",
-            "team": "INDIVIDUEEL"
+            "team": "INDIVIDUEEL",
+            "pcs_id": "dean-harvey"
           },
           {
             "bib": 30,
             "name": "EDER Fabian",
             "uci_id": "10059206154",
             "nationality": "GER",
-            "team": "108"
+            "team": "108",
+            "pcs_id": "fabian-eder"
           },
           {
             "bib": 31,
             "name": "DE BRUYCKERE Kay",
             "uci_id": "10065053638",
             "nationality": "BEL",
-            "team": "PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT"
+            "team": "PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT",
+            "pcs_id": "kay-de-bruyckere"
           },
           {
             "bib": 32,
             "name": "DELNOIJE Remon",
             "uci_id": "10022684139",
             "nationality": "NED",
-            "team": "TWC DE KEMPEN"
+            "team": "TWC DE KEMPEN",
+            "pcs_id": "remon-delnoije"
           },
           {
             "bib": 33,
             "name": "FERDINANDE Anton",
             "uci_id": "10016322656",
             "nationality": "BEL",
-            "team": "PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT"
+            "team": "PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT",
+            "pcs_id": "anton-ferdinande"
           },
           {
             "bib": 34,
             "name": "FERRI Tommaso",
             "uci_id": "10030718971",
             "nationality": "ITA",
-            "team": "FAS AIRPORT SERVICES - GUERCIOTTI"
+            "team": "FAS AIRPORT SERVICES - GUERCIOTTI",
+            "pcs_id": "tommaso-ferri"
           },
           {
             "bib": 35,
             "name": "KING Carden",
             "uci_id": "10065999083",
             "nationality": "USA",
-            "team": "TRIPLE CROWN WORKSHOP"
+            "team": "TRIPLE CROWN WORKSHOP",
+            "pcs_id": "carden-king"
           },
           {
             "bib": 36,
             "name": "FABBRO Ettore",
             "uci_id": "10032931682",
             "nationality": "ITA",
-            "team": "ALE CX TEAM"
+            "team": "ALE CX TEAM",
+            "pcs_id": "ettore-fabbro"
           },
           {
             "bib": 37,
             "name": "GREIJUS Paul",
             "uci_id": "10022628666",
             "nationality": "SWE",
-            "team": "BAUHAUS CYCLING TEAM"
+            "team": "BAUHAUS CYCLING TEAM",
+            "pcs_id": "paul-greijus"
           },
           {
             "bib": 38,
             "name": "LOOCKX Lander",
             "uci_id": "10009360884",
             "nationality": "BEL",
-            "team": "UNIBET ROSE ROCKETS"
+            "team": "UNIBET ROSE ROCKETS",
+            "pcs_id": "lander-loockx"
           },
           {
             "bib": 39,
             "name": "LUKŠAS Dovydas",
             "uci_id": "10036592525",
             "nationality": "LTU",
-            "team": "COLIBRI CYCLING"
+            "team": "COLIBRI CYCLING",
+            "pcs_id": "dovydas-lukdas"
           },
           {
             "bib": 40,
             "name": "ANANIE Ugo",
             "uci_id": "10069167953",
             "nationality": "FRA",
-            "team": "VCU SCHWENHEIM"
+            "team": "VCU SCHWENHEIM",
+            "pcs_id": "ugo-ananie"
           },
           {
             "bib": 41,
             "name": "JAMIN Antoine",
             "uci_id": "10064271877",
             "nationality": "BEL",
-            "team": "AARCO"
+            "team": "AARCO",
+            "pcs_id": "antoine-jamin"
           },
           {
             "bib": 42,
             "name": "HAMM Florian",
             "uci_id": "10011196511",
             "nationality": "GER",
-            "team": "RSV GARCHING"
+            "team": "RSV GARCHING",
+            "pcs_id": "florian-hamm"
           },
           {
             "bib": 43,
             "name": "KOCKELMANN Raphaël",
             "uci_id": "10015333155",
             "nationality": "LUX",
-            "team": "SEBMOTOBIKES CX TEAM"
+            "team": "SEBMOTOBIKES CX TEAM",
+            "pcs_id": "raphael-kockelmann"
           },
           {
             "bib": 44,
             "name": "EKMAN Vilmer",
             "uci_id": "10022659988",
             "nationality": "SWE",
-            "team": "LUCKY SPORT CYCLING TEAM"
+            "team": "LUCKY SPORT CYCLING TEAM",
+            "pcs_id": "ekman-vilmer"
           },
           {
             "bib": 45,
             "name": "OKAYAMA Yuta",
             "uci_id": "10021324321",
             "nationality": "JPN",
-            "team": "OLANDA BASE/WATERSLEY"
+            "team": "OLANDA BASE/WATERSLEY",
+            "pcs_id": "yuta-okayama"
           },
           {
             "bib": 46,
             "name": "PARENTI Nicola",
             "uci_id": "10013694562",
             "nationality": "ITA",
-            "team": "BIKE ACADEMY-MARCHINI COSTRUZIONI"
+            "team": "BIKE ACADEMY-MARCHINI COSTRUZIONI",
+            "pcs_id": "nicola-parenti"
           },
           {
             "bib": 47,
             "name": "GASSNER Michael",
             "uci_id": "10059315480",
             "nationality": "GER",
-            "team": "RSV MOOSBURG"
+            "team": "RSV MOOSBURG",
+            "pcs_id": "michael-gassner"
           },
           {
             "bib": 48,
             "name": "BILLOWITZ Jack",
             "uci_id": "10117482037",
             "nationality": "USA",
-            "team": "EUROCROSSACADEMY"
+            "team": "EUROCROSSACADEMY",
+            "pcs_id": "jack-billowitz"
           },
           {
             "bib": 49,
             "name": "MOURIS Michiel",
             "uci_id": "10023052335",
             "nationality": "NED",
-            "team": "RED BULL - BORA - HANSGROHE"
+            "team": "RED BULL - BORA - HANSGROHE",
+            "pcs_id": "michiel-mouris"
           },
           {
             "bib": 50,
             "name": "KATO Kengo",
             "uci_id": "10023553604",
             "nationality": "JPN",
-            "team": "294"
+            "team": "294",
+            "pcs_id": "kengo-kato"
           },
           {
             "bib": 51,
             "name": "GARNIER Matteo",
             "uci_id": "10066151152",
             "nationality": "FRA",
-            "team": "VELO CLUB PAYS DE LOUDEAC"
+            "team": "VELO CLUB PAYS DE LOUDEAC",
+            "pcs_id": "matteo-garnier"
           },
           {
             "bib": 52,
             "name": "CECCHI Filippo",
             "uci_id": "10030196484",
             "nationality": "ITA",
-            "team": "BIKE ACADEMY-MARCHINI COSTRUZIONI"
+            "team": "BIKE ACADEMY-MARCHINI COSTRUZIONI",
+            "pcs_id": "filippo-cecchi"
           },
           {
             "bib": 53,
             "name": "MEYLENDER Rick",
             "uci_id": "10035006775",
             "nationality": "LUX",
-            "team": "UC DIPPACH"
+            "team": "UC DIPPACH",
+            "pcs_id": "rick-meylender"
           },
           {
             "bib": 54,
             "name": "KLIJN Nick",
             "uci_id": "10023070422",
             "nationality": "NED",
-            "team": "337"
+            "team": "337",
+            "pcs_id": "nick-klijn"
           },
           {
             "bib": 55,
             "name": "REMIJN Senna",
             "uci_id": "10023072341",
             "nationality": "NED",
-            "team": "ALPECIN-PREMIER TECH"
+            "team": "ALPECIN-PREMIER TECH",
+            "pcs_id": "senna-remijn"
           },
           {
             "bib": 56,
             "name": "GUILLAUME Gaël",
             "uci_id": "10066053344",
             "nationality": "FRA",
-            "team": "ACT CYCLING APE"
+            "team": "ACT CYCLING APE",
+            "pcs_id": "gael-guillaume"
           },
           {
             "bib": 57,
             "name": "SPRANGERS Bram",
             "uci_id": "10065106784",
             "nationality": "BEL",
-            "team": "ATAR - VAN GORP PROJECTS CT"
+            "team": "ATAR - VAN GORP PROJECTS CT",
+            "pcs_id": "bram-sprangers1"
           },
           {
             "bib": 58,
             "name": "DEPRAETERE Gust",
             "uci_id": "10084695330",
             "nationality": "BEL",
-            "team": "THE LEAD OUT CYCLING ACADEMY"
+            "team": "THE LEAD OUT CYCLING ACADEMY",
+            "pcs_id": "gust-depraetere"
           },
           {
             "bib": 59,
             "name": "ARYS Matisse",
             "uci_id": "10065138211",
             "nationality": "BEL",
-            "team": "KVC NOORDZEEMEEUW"
+            "team": "KVC NOORDZEEMEEUW",
+            "pcs_id": "matisse-arys"
           },
           {
             "bib": 60,
             "name": "JACOBY François",
             "uci_id": "10138094941",
             "nationality": "BEL",
-            "team": "BRUSSELS BIG BRACKETS"
+            "team": "BRUSSELS BIG BRACKETS",
+            "pcs_id": "francois-jacoby"
           },
           {
             "bib": 61,
             "name": "NUYENS Wies",
             "uci_id": "10065092640",
             "nationality": "BEL",
-            "team": "PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT"
+            "team": "PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CT",
+            "pcs_id": "wies-nuyens"
           },
           {
             "bib": 62,
             "name": "WESTOVER Finn",
             "uci_id": "10099268972",
             "nationality": "USA",
-            "team": "OCCIDENT MIRIBILLA"
+            "team": "OCCIDENT MIRIBILLA",
+            "pcs_id": "finn-westover"
           },
           {
             "bib": 63,
             "name": "VERMEERSCH Gianni",
             "uci_id": "10006656204",
             "nationality": "BEL",
-            "team": "RED BULL - BORA - HANSGROHE"
+            "team": "RED BULL - BORA - HANSGROHE",
+            "pcs_id": "gianni-vermeersch"
           },
           {
             "bib": 64,
             "name": "VIVOT Alexis",
             "uci_id": "10069723580",
             "nationality": "FRA",
-            "team": "VELO CLUB DOLOIS"
+            "team": "VELO CLUB DOLOIS",
+            "pcs_id": "alexis-vivot"
           },
           {
             "bib": 65,
             "name": "SPADONI Gabriele",
             "uci_id": "10030451415",
             "nationality": "ITA",
-            "team": "TEAM CICLI MANINI"
+            "team": "TEAM CICLI MANINI",
+            "pcs_id": "gabriele-spadoni"
           },
           {
             "bib": 66,
             "name": "HERMANS Quinten",
             "uci_id": "10007945189",
             "nationality": "BEL",
-            "team": "PINARELLO-Q36.5 PRO CYCLING TEAM"
+            "team": "PINARELLO-Q36.5 PRO CYCLING TEAM",
+            "pcs_id": "quinten-hermans"
           },
           {
             "bib": 67,
             "name": "WENDEL Tom",
             "uci_id": "10086765672",
             "nationality": "GER",
-            "team": "BRUDEK DUKLA BRATISLAVA"
+            "team": "BRUDEK DUKLA BRATISLAVA",
+            "pcs_id": "tom-wendel"
           },
           {
             "bib": 68,
             "name": "KAJI Tetsuki",
             "uci_id": "10011058889",
             "nationality": "JPN",
-            "team": "OLANDA BASE/WATERSLEY"
+            "team": "OLANDA BASE/WATERSLEY",
+            "pcs_id": "tetsuki-kaji"
           },
           {
             "bib": 69,
             "name": "OLDHAM Declan",
             "uci_id": "10121126510",
             "nationality": "GBR",
-            "team": "HOPE FACTORY RACING"
+            "team": "HOPE FACTORY RACING",
+            "pcs_id": "declan-oldham"
           },
           {
             "bib": 70,
             "name": "HEIRBAUT Toon",
             "uci_id": "10065094256",
             "nationality": "BEL",
-            "team": "DCR CYCLING TEAM"
+            "team": "DCR CYCLING TEAM",
+            "pcs_id": "toon-heirbaut"
           },
           {
             "bib": 71,
             "name": "LOETE Hippolyte",
             "uci_id": "10056761148",
             "nationality": "FRA",
-            "team": "ES ARQUES"
+            "team": "ES ARQUES",
+            "pcs_id": "hippolyte-loete"
           },
           {
             "bib": 72,
             "name": "YAMADA Shuntaro",
             "uci_id": "10021011796",
             "nationality": "JPN",
-            "team": "561"
+            "team": "561",
+            "pcs_id": "shuntaro-yamada"
           },
           {
             "bib": 73,
             "name": "GEVAERT Miles",
             "uci_id": "10065066671",
             "nationality": "BEL",
-            "team": "TOMABEL-INOFEC CYCLINGTEAM"
+            "team": "TOMABEL-INOFEC CYCLINGTEAM",
+            "pcs_id": "miles-gevaert"
           },
           {
             "bib": 74,
             "name": "VANCOMPERNOLLE Tibo",
             "uci_id": "10065134470",
             "nationality": "BEL",
-            "team": "DL CHEMICALS - EXPERZA CYCLING TEAM"
+            "team": "DL CHEMICALS - EXPERZA CYCLING TEAM",
+            "pcs_id": "tibo-vancompernolle"
           },
           {
             "bib": 75,
             "name": "LALIBERTE Thierry",
             "uci_id": "10003857045",
             "nationality": "CAN",
-            "team": "586"
+            "team": "586",
+            "pcs_id": "thierry-laliberte"
           },
           {
             "bib": 76,
             "name": "GAUTHIER Gabin",
             "uci_id": "10067127216",
             "nationality": "FRA",
-            "team": "C'CHARTRES CYCLISME"
+            "team": "C'CHARTRES CYCLISME",
+            "pcs_id": "gabin-gauthier"
           },
           {
             "bib": 77,
             "name": "VILLAR THIERY Aubin",
             "uci_id": "10077030411",
             "nationality": "FRA",
-            "team": "ETOILE CYCLISTE CHATEAU THIERRY"
+            "team": "ETOILE CYCLISTE CHATEAU THIERRY",
+            "pcs_id": "aubin-villar-thiery"
           },
           {
             "bib": 78,
             "name": "WISSE Nick",
             "uci_id": "10023195209",
             "nationality": "NED",
-            "team": "JEGG - SKILL - DJR"
+            "team": "JEGG - SKILL - DJR",
+            "pcs_id": "nick-wisse"
           },
           {
             "bib": 79,
             "name": "MATSUMURA Takumi",
             "uci_id": "10136061678",
             "nationality": "JPN",
-            "team": "NATIONAL INSTITUTE OF TECHNOLOGY GUNMA"
+            "team": "NATIONAL INSTITUTE OF TECHNOLOGY GUNMA",
+            "pcs_id": "takumi-matsumura"
           },
           {
             "bib": 80,
             "name": "DE VOS Mees",
             "uci_id": "10023304838",
             "nationality": "NED",
-            "team": "JEGG - SKILL - DJR"
+            "team": "JEGG - SKILL - DJR",
+            "pcs_id": "mees-de-vos"
           },
           {
             "bib": 81,
             "name": "DELMÉ Fausto",
             "uci_id": "10065184788",
             "nationality": "BEL",
-            "team": "STAGECO CYCLING TEAM"
+            "team": "STAGECO CYCLING TEAM",
+            "pcs_id": "fausto-delme"
           },
           {
             "bib": 82,
             "name": "MAENEN Dani",
             "uci_id": "10138428276",
             "nationality": "BEL",
-            "team": "BFY CYCLINGTEAM"
+            "team": "BFY CYCLINGTEAM",
+            "pcs_id": "dani-maenen"
           },
           {
             "bib": 83,
             "name": "MERLIER Tim",
             "uci_id": "10007096239",
             "nationality": "BEL",
-            "team": "SOUDAL QUICK-STEP"
+            "team": "SOUDAL QUICK-STEP",
+            "pcs_id": "tim-merlier"
           },
           {
             "bib": 84,
             "name": "CEUSTERS Rune",
             "uci_id": "10065039793",
             "nationality": "BEL",
-            "team": "VP CONSULTING CYCLING TEAM"
+            "team": "VP CONSULTING CYCLING TEAM",
+            "pcs_id": "rune-ceusters"
           },
           {
             "bib": 85,
             "name": "LEAERTS Yelle",
             "uci_id": "10009347346",
             "nationality": "BEL",
-            "team": "VAN MOSSEL HEIST CYCLING TEAM"
+            "team": "VAN MOSSEL HEIST CYCLING TEAM",
+            "pcs_id": "yelle-leaerts"
           },
           {
             "bib": 86,
             "name": "SCHOUREN Jip",
             "uci_id": "10088265334",
             "nationality": "NED",
-            "team": "WIELERPLOEG GROOT AMSTERDAM"
+            "team": "WIELERPLOEG GROOT AMSTERDAM",
+            "pcs_id": "jip-schouren"
           },
           {
             "bib": 87,
             "name": "SMITS Rune",
             "uci_id": "10015530589",
             "nationality": "BEL",
-            "team": "CYCLIS - ROOFS FOR ENERGY - VAN DEN PLAS CT"
+            "team": "CYCLIS - ROOFS FOR ENERGY - VAN DEN PLAS CT",
+            "pcs_id": "rune-smits"
           },
           {
             "bib": 88,
             "name": "COOPMAN Kjell",
             "uci_id": "10086364336",
             "nationality": "BEL",
-            "team": "GOLAZO YOUNG LIONS"
+            "team": "GOLAZO YOUNG LIONS",
+            "pcs_id": "kjell-coopman"
           },
           {
             "bib": 89,
             "name": "RICHEZ Mathis",
             "uci_id": "10140454768",
             "nationality": "BEL",
-            "team": "PIERRE & SOL - OG CYCLES"
+            "team": "PIERRE & SOL - OG CYCLES",
+            "pcs_id": "mathis-richez"
           },
           {
             "bib": 90,
             "name": "LEZARD William",
             "uci_id": "10127163445",
             "nationality": "GBR",
-            "team": "MAGSPEED RACING"
+            "team": "MAGSPEED RACING",
+            "pcs_id": "william-lezard"
           },
           {
             "bib": 91,
             "name": "GOOVAERTS Jorit",
             "uci_id": "10065198330",
             "nationality": "BEL",
-            "team": "WOUTIM CYCLING TEAM"
+            "team": "WOUTIM CYCLING TEAM",
+            "pcs_id": "jorit-goovaerts"
           },
           {
             "bib": 92,
             "name": "LENAERS Milan",
             "uci_id": "10065058890",
             "nationality": "BEL",
-            "team": "VZW WP DE MOLENSPURTERS MEULEBEKE"
+            "team": "VZW WP DE MOLENSPURTERS MEULEBEKE",
+            "pcs_id": "milan-lenaers"
           },
           {
             "bib": 93,
             "name": "MILLS Jody",
             "uci_id": "10064336848",
             "nationality": "GBR",
-            "team": "HUP CC"
+            "team": "HUP CC",
+            "pcs_id": "jody-mills"
           },
           {
             "bib": 94,
             "name": "VANDER BRACHT Sjoerd",
             "uci_id": "10071786448",
             "nationality": "BEL",
-            "team": "CYCLOCROSS TEAM MJ WOOD"
+            "team": "CYCLOCROSS TEAM MJ WOOD",
+            "pcs_id": "sjoerd-vander-bracht"
           },
           {
             "bib": 95,
             "name": "MERTENS Jonas",
             "uci_id": "10064969065",
             "nationality": "BEL",
-            "team": "T&T MTB RACING TEAM"
+            "team": "T&T MTB RACING TEAM",
+            "pcs_id": "jonas-mertens"
           },
           {
             "bib": 96,
             "name": "SCHEPENS Axel",
             "uci_id": "10132356985",
             "nationality": "BEL",
-            "team": "ATAR - VAN GORP PROJECTS CT"
+            "team": "ATAR - VAN GORP PROJECTS CT",
+            "pcs_id": "axel-schepens"
           },
           {
             "bib": 97,
             "name": "CORDER Spencer",
             "uci_id": "10083471817",
             "nationality": "GBR",
-            "team": "ROTOR RACE TEAM"
+            "team": "ROTOR RACE TEAM",
+            "pcs_id": "spencer-corder"
           },
           {
             "bib": 98,
             "name": "WAUTELET Grégoire",
             "uci_id": "10084296620",
             "nationality": "BEL",
-            "team": "ENTENTE CYCLISTE DE WALLONIE"
+            "team": "ENTENTE CYCLISTE DE WALLONIE",
+            "pcs_id": "gregoire-wautelet"
           },
           {
             "bib": 99,
             "name": "LARDENOIT Lennert",
             "uci_id": "10155206549",
             "nationality": "BEL",
-            "team": "DVZ-CYCLING"
+            "team": "DVZ-CYCLING",
+            "pcs_id": "lennert-lardenoit"
           },
           {
             "bib": 100,
             "name": "CARDIJN Jorre",
             "uci_id": "10126807575",
             "nationality": "BEL",
-            "team": "GMS CYCLING TEAM GLABBEEK"
+            "team": "GMS CYCLING TEAM GLABBEEK",
+            "pcs_id": "jorre-cardijn"
           }
         ],
         "count": 100,
         "source_url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/429/429.pdf?t=1798464903",
-        "checked_at": "2026-12-29T15:45:27+00:00",
+        "checked_at": "2026-12-29T18:04:00.639Z",
         "completeness": "start_list"
       },
       "start_at": "2026-12-30T20:00:00+01:00"
+    },
+    {
+      "id": "cx-besancon-2026-me",
+      "name": "World Cup Besançon",
+      "date": "2026-12-29",
+      "year": 2026,
+      "discipline": "cyclocross",
+      "category": "Men Elite",
+      "series": "UCI Cyclo-cross World Cup",
+      "website": "https://www.procyclingstats.com/race/cyclocross-besancon-2027-cyclocross-besancon",
+      "startlist": {
+        "status": "not_published",
+        "riders": [],
+        "count": 0,
+        "checked_at": "2026-12-29T15:45:26+00:00",
+        "warning": "No validated correct-date Men Elite start list"
+      },
+      "start_at": "2026-12-29T15:10:00+01:00",
+      "results": {
+        "status": "final",
+        "edition_year": 2026,
+        "category": "Men Elite",
+        "source_url": "https://www.procyclingstats.com/race/cyclocross-besancon-2027-cyclocross-besancon",
+        "checked_at": "2026-12-29T18:02:05.427Z",
+        "count": 40,
+        "rows": [
+          {
+            "name": "DEL GROSSO Tibor",
+            "pcs_id": "tibor-del-grosso",
+            "team": "Alpecin - Premier Tech",
+            "rank": 1,
+            "time": "1:00:46"
+          },
+          {
+            "name": "VANTHOURENHOUT Michael",
+            "pcs_id": "michael-vanthourenhout",
+            "uci_id": "10007155651",
+            "team": "Pauwels Sauzen - Altez Industriebouw Cycling Team",
+            "rank": 2,
+            "gap": "0:06"
+          },
+          {
+            "name": "WYSEURE Joran",
+            "pcs_id": "joran-wyseure",
+            "uci_id": "10064921777",
+            "team": "Crelan - Corendon",
+            "rank": 3,
+            "gap": "0:18"
+          },
+          {
+            "name": "MICHELS Jente",
+            "pcs_id": "jente-michels",
+            "uci_id": "10065014333",
+            "team": "Alpecin-Premier Tech Development Team",
+            "rank": 4,
+            "gap": "0:27"
+          },
+          {
+            "name": "NIEUWENHUIS Joris",
+            "pcs_id": "joris-nieuwenhuis",
+            "uci_id": "10008705833",
+            "team": "Heizomat - Cube",
+            "rank": 5,
+            "gap": "0:36"
+          },
+          {
+            "name": "MEEUSSEN Witse",
+            "pcs_id": "witse-meeussen",
+            "uci_id": "10064931679",
+            "team": "Crelan - Corendon",
+            "rank": 6,
+            "gap": "0:45"
+          },
+          {
+            "name": "KUYPERS Gerben",
+            "pcs_id": "gerben-kuypers",
+            "uci_id": "10016322757",
+            "team": "Pauwels Sauzen - Altez Industriebouw Cycling Team",
+            "rank": 7,
+            "gap": "0:48"
+          },
+          {
+            "name": "MEIN Thomas",
+            "pcs_id": "thomas-mein",
+            "uci_id": "10016225959",
+            "team": "Hope Factory Racing",
+            "rank": 8,
+            "gap": "1:23"
+          },
+          {
+            "name": "MASON Cameron",
+            "pcs_id": "cameron-mason1",
+            "uci_id": "10023574923",
+            "team": "777tv CX Team",
+            "rank": 9,
+            "gap": "1:38"
+          },
+          {
+            "name": "BOROŠ Michael",
+            "pcs_id": "michael-boros",
+            "uci_id": "10006629326",
+            "team": "Kasper crypto4me",
+            "rank": 10,
+            "gap": "1:53"
+          },
+          {
+            "name": "ORTS Felipe",
+            "pcs_id": "felipe-orts",
+            "uci_id": "10009004715",
+            "team": "Euskaltel - Euskadi",
+            "rank": 11,
+            "gap": "2:11"
+          },
+          {
+            "name": "HAVERDINGS David",
+            "pcs_id": "david-haverdings",
+            "team": "Alpecin-Premier Tech Development Team",
+            "rank": 12,
+            "gap": "2:13"
+          },
+          {
+            "name": "DELBOVE Joris",
+            "pcs_id": "joris-delbove",
+            "team": "TotalEnergies",
+            "rank": 13,
+            "gap": "2:40"
+          },
+          {
+            "name": "GROSLAMBERT Martin",
+            "pcs_id": "martin-groslambert",
+            "team": "Sebmotobikes CX Team",
+            "rank": 14,
+            "gap": "3:01"
+          },
+          {
+            "name": "KUHN Kevin",
+            "pcs_id": "kevin-kuhn",
+            "uci_id": "10009746763",
+            "team": "Heizomat - Cube",
+            "rank": 15,
+            "gap": "3:09"
+          },
+          {
+            "name": "BELLENS Jarno",
+            "pcs_id": "jarno-bellens",
+            "uci_id": "10016350241",
+            "team": "Baloise Verzekeringen - Het Poetsbureau Lions",
+            "rank": 16,
+            "gap": "3:14"
+          },
+          {
+            "name": "SWEECK Laurens",
+            "pcs_id": "laurens-sweeck",
+            "uci_id": "10006912646",
+            "team": "Crelan - Corendon",
+            "rank": 17,
+            "gap": "3:29"
+          },
+          {
+            "name": "JOT Matéo",
+            "pcs_id": "mateo-jot",
+            "uci_id": "10070323970",
+            "team": "VC Unité Schwenheim",
+            "rank": 18,
+            "gap": "3:44"
+          },
+          {
+            "name": "DEBORD Romain",
+            "pcs_id": "romain-debord",
+            "uci_id": "10072513948",
+            "team": "AS Bike Racing / France Literie",
+            "rank": 19,
+            "gap": "3:49"
+          },
+          {
+            "name": "GABRIEL Timothé",
+            "pcs_id": "timothe-gabriel",
+            "team": "Team CX TPM",
+            "rank": 20
+          },
+          {
+            "name": "GILLES Cyprien",
+            "pcs_id": "cyprien-gilles",
+            "team": "ES Torigni",
+            "rank": 21,
+            "gap": "4:05"
+          },
+          {
+            "name": "LELANDAIS Rémi",
+            "pcs_id": "remi-lelandais",
+            "uci_id": "10067510566",
+            "team": "AS Bike Racing / France Literie",
+            "rank": 22,
+            "gap": "4:19"
+          },
+          {
+            "name": "VERRIER Tristan",
+            "pcs_id": "tristan-verrier",
+            "rank": 23,
+            "gap": "4:25"
+          },
+          {
+            "name": "VANDEBOSCH Toon",
+            "pcs_id": "toon-vandebosch",
+            "uci_id": "10010943604",
+            "team": "Crelan - Corendon",
+            "rank": 24,
+            "gap": "4:45"
+          },
+          {
+            "name": "GROENENDAAL Bailey",
+            "pcs_id": "bailey-groenendaal",
+            "uci_id": "10022873085",
+            "rank": 25,
+            "gap": "4:54"
+          },
+          {
+            "name": "FIALA Matyáš",
+            "pcs_id": "matyas-fiala",
+            "uci_id": "10092747542",
+            "team": "ČEZ Cyklo Team Tábor",
+            "rank": 26,
+            "gap": "5:14"
+          },
+          {
+            "name": "DUBAU Lucas",
+            "pcs_id": "lucas-dubau",
+            "rank": 27,
+            "gap": "5:35"
+          },
+          {
+            "name": "KERL Maximilian",
+            "pcs_id": "maximilian-kerl",
+            "team": "Fany Gastro_Integray_L27",
+            "rank": 28,
+            "gap": "5:52"
+          },
+          {
+            "name": "JOT Hugo",
+            "pcs_id": "hugo-jot",
+            "rank": 29,
+            "gap": "6:23"
+          },
+          {
+            "name": "JUNQUERA Mario",
+            "pcs_id": "mario-junquera",
+            "team": "Unicaja - Gijón",
+            "rank": 30,
+            "gap": "7:18"
+          },
+          {
+            "name": "CLARK Tyler",
+            "pcs_id": "tyler-clark",
+            "rank": 31,
+            "gap": "8:22"
+          },
+          {
+            "name": "MIRA Raul",
+            "pcs_id": "raul-mira",
+            "team": "Nesta - MMR Cycling Team",
+            "rank": 32,
+            "gap": "8:37"
+          },
+          {
+            "name": "HERRMANN Lukas",
+            "pcs_id": "lukas-herrmann",
+            "uci_id": "10046134190",
+            "rank": 33,
+            "gap": "9:02"
+          },
+          {
+            "name": "RISBERG David",
+            "pcs_id": "david-risberg",
+            "rank": 34,
+            "gap": "9:17"
+          },
+          {
+            "name": "VAN KEMPEN Jules",
+            "pcs_id": "jules-van-kempen",
+            "uci_id": "10062779188",
+            "team": "Team Winston Salem - Flow",
+            "rank": 35
+          },
+          {
+            "name": "FAGNAN Mark",
+            "pcs_id": "mark-fagnan",
+            "uci_id": "10013875832",
+            "rank": 36
+          },
+          {
+            "name": "JUNGE Frederick",
+            "pcs_id": "frederick-junge",
+            "rank": 37
+          },
+          {
+            "name": "ZECCHINI Simone",
+            "pcs_id": "simone-zecchini",
+            "uci_id": "10030353809",
+            "rank": 38
+          },
+          {
+            "name": "NYS Thibau",
+            "pcs_id": "thibau-nys",
+            "uci_id": "10065004835",
+            "team": "Baloise Verzekeringen - Het Poetsbureau Lions",
+            "status": "DNF"
+          },
+          {
+            "name": "VAN LIEROP Danny",
+            "pcs_id": "danny-van-lierop",
+            "uci_id": "10023320093",
+            "team": "Heizomat - Cube",
+            "status": "DNS"
+          }
+        ]
+      }
     }
   ],
   "portraits": [
@@ -2264,6 +2680,784 @@
       "key": "uci-10121990921",
       "source_url": "https://www.procyclingstats.com/rider/ethan-brown",
       "checked_at": "2026-12-29T16:50:35.254Z"
+    }
+  ],
+  "cyclocross_pcs": [
+    {
+      "id": "cx-besancon-2026-me",
+      "name": "World Cup Besançon",
+      "date": "2026-12-29",
+      "year": 2026,
+      "discipline": "cyclocross",
+      "category": "Men Elite",
+      "series": "UCI Cyclo-cross World Cup",
+      "website": "https://www.procyclingstats.com/race/cyclocross-besancon-2027-cyclocross-besancon",
+      "startlist": {
+        "status": "provisional",
+        "edition_year": 2026,
+        "category": "Men Elite",
+        "riders": [
+          {
+            "bib": 2,
+            "name": "DEL GROSSO Tibor",
+            "pcs_id": "tibor-del-grosso",
+            "nationality": "NED",
+            "team": "Alpecin - Premier Tech"
+          },
+          {
+            "bib": 3,
+            "name": "NIEUWENHUIS Joris",
+            "pcs_id": "joris-nieuwenhuis",
+            "nationality": "NED",
+            "team": "Heizomat - Cube",
+            "uci_id": "10008705833"
+          },
+          {
+            "bib": 6,
+            "name": "VAN LIEROP Danny",
+            "pcs_id": "danny-van-lierop",
+            "nationality": "NED",
+            "team": "Heizomat - Cube",
+            "uci_id": "10023320093"
+          },
+          {
+            "bib": 7,
+            "name": "HAVERDINGS David",
+            "pcs_id": "david-haverdings",
+            "nationality": "NED",
+            "team": "Alpecin-Premier Tech Development Team"
+          },
+          {
+            "bib": 8,
+            "name": "NYS Thibau",
+            "pcs_id": "thibau-nys",
+            "nationality": "BEL",
+            "team": "Baloise Verzekeringen - Het Poetsbureau Lions",
+            "uci_id": "10065004835"
+          },
+          {
+            "bib": 9,
+            "name": "VANTHOURENHOUT Michael",
+            "pcs_id": "michael-vanthourenhout",
+            "nationality": "BEL",
+            "team": "Pauwels Sauzen - Altez Industriebouw Cycling Team",
+            "uci_id": "10007155651"
+          },
+          {
+            "bib": 10,
+            "name": "WYSEURE Joran",
+            "pcs_id": "joran-wyseure",
+            "nationality": "BEL",
+            "team": "Crelan - Corendon",
+            "uci_id": "10064921777"
+          },
+          {
+            "bib": 11,
+            "name": "KUYPERS Gerben",
+            "pcs_id": "gerben-kuypers",
+            "nationality": "BEL",
+            "team": "Pauwels Sauzen - Altez Industriebouw Cycling Team",
+            "uci_id": "10016322757"
+          },
+          {
+            "bib": 12,
+            "name": "MICHELS Jente",
+            "pcs_id": "jente-michels",
+            "nationality": "BEL",
+            "team": "Alpecin-Premier Tech Development Team",
+            "uci_id": "10065014333"
+          },
+          {
+            "bib": 13,
+            "name": "MEEUSSEN Witse",
+            "pcs_id": "witse-meeussen",
+            "nationality": "BEL",
+            "team": "Crelan - Corendon",
+            "uci_id": "10064931679"
+          },
+          {
+            "bib": 14,
+            "name": "VANDEBOSCH Toon",
+            "pcs_id": "toon-vandebosch",
+            "nationality": "BEL",
+            "team": "Crelan - Corendon",
+            "uci_id": "10010943604"
+          },
+          {
+            "bib": 15,
+            "name": "SWEECK Laurens",
+            "pcs_id": "laurens-sweeck",
+            "nationality": "BEL",
+            "team": "Crelan - Corendon",
+            "uci_id": "10006912646"
+          },
+          {
+            "bib": 16,
+            "name": "BELLENS Jarno",
+            "pcs_id": "jarno-bellens",
+            "nationality": "BEL",
+            "team": "Baloise Verzekeringen - Het Poetsbureau Lions",
+            "uci_id": "10016350241"
+          },
+          {
+            "bib": 19,
+            "name": "GROSLAMBERT Martin",
+            "pcs_id": "martin-groslambert",
+            "nationality": "FRA",
+            "team": "Sebmotobikes CX Team"
+          },
+          {
+            "bib": 20,
+            "name": "GABRIEL Timothé",
+            "pcs_id": "timothe-gabriel",
+            "nationality": "FRA",
+            "team": "Team CX TPM"
+          },
+          {
+            "bib": 21,
+            "name": "LELANDAIS Rémi",
+            "pcs_id": "remi-lelandais",
+            "nationality": "FRA",
+            "team": "AS Bike Racing / France Literie",
+            "uci_id": "10067510566"
+          },
+          {
+            "bib": 22,
+            "name": "DEBORD Romain",
+            "pcs_id": "romain-debord",
+            "nationality": "FRA",
+            "team": "AS Bike Racing / France Literie",
+            "uci_id": "10072513948"
+          },
+          {
+            "bib": 23,
+            "name": "JOT Matéo",
+            "pcs_id": "mateo-jot",
+            "nationality": "FRA",
+            "team": "VC Unité Schwenheim",
+            "uci_id": "10070323970"
+          },
+          {
+            "bib": 24,
+            "name": "DELBOVE Joris",
+            "pcs_id": "joris-delbove",
+            "nationality": "FRA",
+            "team": "TotalEnergies"
+          },
+          {
+            "bib": 25,
+            "name": "VERRIER Tristan",
+            "pcs_id": "tristan-verrier",
+            "nationality": "FRA"
+          },
+          {
+            "bib": 26,
+            "name": "JOT Hugo",
+            "pcs_id": "hugo-jot",
+            "nationality": "FRA"
+          },
+          {
+            "bib": 27,
+            "name": "DUBAU Lucas",
+            "pcs_id": "lucas-dubau",
+            "nationality": "FRA"
+          },
+          {
+            "bib": 28,
+            "name": "GILLES Cyprien",
+            "pcs_id": "cyprien-gilles",
+            "nationality": "FRA",
+            "team": "ES Torigni"
+          },
+          {
+            "bib": 30,
+            "name": "ORTS Felipe",
+            "pcs_id": "felipe-orts",
+            "nationality": "ESP",
+            "team": "Euskaltel - Euskadi",
+            "uci_id": "10009004715"
+          },
+          {
+            "bib": 31,
+            "name": "MIRA Raul",
+            "pcs_id": "raul-mira",
+            "nationality": "ESP",
+            "team": "Nesta - MMR Cycling Team"
+          },
+          {
+            "bib": 32,
+            "name": "JUNQUERA Mario",
+            "pcs_id": "mario-junquera",
+            "nationality": "ESP",
+            "team": "Unicaja - Gijón"
+          },
+          {
+            "bib": 33,
+            "name": "KUHN Kevin",
+            "pcs_id": "kevin-kuhn",
+            "nationality": "SUI",
+            "team": "Heizomat - Cube",
+            "uci_id": "10009746763"
+          },
+          {
+            "bib": 36,
+            "name": "HERRMANN Lukas",
+            "pcs_id": "lukas-herrmann",
+            "nationality": "GER",
+            "uci_id": "10046134190"
+          },
+          {
+            "bib": 37,
+            "name": "ZECCHINI Simone",
+            "pcs_id": "simone-zecchini",
+            "nationality": "ITA",
+            "uci_id": "10030353809"
+          },
+          {
+            "bib": 38,
+            "name": "MASON Cameron",
+            "pcs_id": "cameron-mason1",
+            "nationality": "GBR",
+            "team": "777tv CX Team",
+            "uci_id": "10023574923"
+          },
+          {
+            "bib": 39,
+            "name": "MEIN Thomas",
+            "pcs_id": "thomas-mein",
+            "nationality": "GBR",
+            "team": "Hope Factory Racing",
+            "uci_id": "10016225959"
+          },
+          {
+            "bib": 40,
+            "name": "BOROŠ Michael",
+            "pcs_id": "michael-boros",
+            "nationality": "CZE",
+            "team": "Kasper crypto4me",
+            "uci_id": "10006629326"
+          },
+          {
+            "bib": 41,
+            "name": "FIALA Matyáš",
+            "pcs_id": "matyas-fiala",
+            "nationality": "CZE",
+            "team": "ČEZ Cyklo Team Tábor",
+            "uci_id": "10092747542"
+          },
+          {
+            "bib": 42,
+            "name": "KERL Maximilian",
+            "pcs_id": "maximilian-kerl",
+            "nationality": "CZE",
+            "team": "Fany Gastro_Integray_L27"
+          },
+          {
+            "bib": 44,
+            "name": "VAN KEMPEN Jules",
+            "pcs_id": "jules-van-kempen",
+            "nationality": "USA",
+            "team": "Team Winston Salem - Flow",
+            "uci_id": "10062779188"
+          },
+          {
+            "bib": 45,
+            "name": "JUNGE Frederick",
+            "pcs_id": "frederick-junge",
+            "nationality": "USA"
+          },
+          {
+            "bib": 46,
+            "name": "RISBERG David",
+            "pcs_id": "david-risberg",
+            "nationality": "SWE"
+          },
+          {
+            "bib": 47,
+            "name": "GROENENDAAL Bailey",
+            "pcs_id": "bailey-groenendaal",
+            "nationality": "DEN",
+            "uci_id": "10022873085"
+          },
+          {
+            "bib": 48,
+            "name": "CLARK Tyler",
+            "pcs_id": "tyler-clark",
+            "nationality": "CAN"
+          },
+          {
+            "bib": 49,
+            "name": "FAGNAN Mark",
+            "pcs_id": "mark-fagnan",
+            "nationality": "CAN",
+            "uci_id": "10013875832"
+          }
+        ],
+        "count": 40,
+        "source_url": "https://www.procyclingstats.com/race/cyclocross-besancon-2027-cyclocross-besancon/startlist",
+        "checked_at": "2026-12-29T18:02:05.427Z",
+        "warning": "PCS preliminary startlist — incomplete / subject to change."
+      },
+      "start_at": "2026-12-29T15:10:00+01:00",
+      "results": {
+        "status": "final",
+        "edition_year": 2026,
+        "category": "Men Elite",
+        "source_url": "https://www.procyclingstats.com/race/cyclocross-besancon-2027-cyclocross-besancon",
+        "checked_at": "2026-12-29T18:02:05.427Z",
+        "count": 40,
+        "rows": [
+          {
+            "name": "DEL GROSSO Tibor",
+            "pcs_id": "tibor-del-grosso",
+            "team": "Alpecin - Premier Tech",
+            "rank": 1,
+            "time": "1:00:46"
+          },
+          {
+            "name": "VANTHOURENHOUT Michael",
+            "pcs_id": "michael-vanthourenhout",
+            "uci_id": "10007155651",
+            "team": "Pauwels Sauzen - Altez Industriebouw Cycling Team",
+            "rank": 2,
+            "gap": "0:06"
+          },
+          {
+            "name": "WYSEURE Joran",
+            "pcs_id": "joran-wyseure",
+            "uci_id": "10064921777",
+            "team": "Crelan - Corendon",
+            "rank": 3,
+            "gap": "0:18"
+          },
+          {
+            "name": "MICHELS Jente",
+            "pcs_id": "jente-michels",
+            "uci_id": "10065014333",
+            "team": "Alpecin-Premier Tech Development Team",
+            "rank": 4,
+            "gap": "0:27"
+          },
+          {
+            "name": "NIEUWENHUIS Joris",
+            "pcs_id": "joris-nieuwenhuis",
+            "uci_id": "10008705833",
+            "team": "Heizomat - Cube",
+            "rank": 5,
+            "gap": "0:36"
+          },
+          {
+            "name": "MEEUSSEN Witse",
+            "pcs_id": "witse-meeussen",
+            "uci_id": "10064931679",
+            "team": "Crelan - Corendon",
+            "rank": 6,
+            "gap": "0:45"
+          },
+          {
+            "name": "KUYPERS Gerben",
+            "pcs_id": "gerben-kuypers",
+            "uci_id": "10016322757",
+            "team": "Pauwels Sauzen - Altez Industriebouw Cycling Team",
+            "rank": 7,
+            "gap": "0:48"
+          },
+          {
+            "name": "MEIN Thomas",
+            "pcs_id": "thomas-mein",
+            "uci_id": "10016225959",
+            "team": "Hope Factory Racing",
+            "rank": 8,
+            "gap": "1:23"
+          },
+          {
+            "name": "MASON Cameron",
+            "pcs_id": "cameron-mason1",
+            "uci_id": "10023574923",
+            "team": "777tv CX Team",
+            "rank": 9,
+            "gap": "1:38"
+          },
+          {
+            "name": "BOROŠ Michael",
+            "pcs_id": "michael-boros",
+            "uci_id": "10006629326",
+            "team": "Kasper crypto4me",
+            "rank": 10,
+            "gap": "1:53"
+          },
+          {
+            "name": "ORTS Felipe",
+            "pcs_id": "felipe-orts",
+            "uci_id": "10009004715",
+            "team": "Euskaltel - Euskadi",
+            "rank": 11,
+            "gap": "2:11"
+          },
+          {
+            "name": "HAVERDINGS David",
+            "pcs_id": "david-haverdings",
+            "team": "Alpecin-Premier Tech Development Team",
+            "rank": 12,
+            "gap": "2:13"
+          },
+          {
+            "name": "DELBOVE Joris",
+            "pcs_id": "joris-delbove",
+            "team": "TotalEnergies",
+            "rank": 13,
+            "gap": "2:40"
+          },
+          {
+            "name": "GROSLAMBERT Martin",
+            "pcs_id": "martin-groslambert",
+            "team": "Sebmotobikes CX Team",
+            "rank": 14,
+            "gap": "3:01"
+          },
+          {
+            "name": "KUHN Kevin",
+            "pcs_id": "kevin-kuhn",
+            "uci_id": "10009746763",
+            "team": "Heizomat - Cube",
+            "rank": 15,
+            "gap": "3:09"
+          },
+          {
+            "name": "BELLENS Jarno",
+            "pcs_id": "jarno-bellens",
+            "uci_id": "10016350241",
+            "team": "Baloise Verzekeringen - Het Poetsbureau Lions",
+            "rank": 16,
+            "gap": "3:14"
+          },
+          {
+            "name": "SWEECK Laurens",
+            "pcs_id": "laurens-sweeck",
+            "uci_id": "10006912646",
+            "team": "Crelan - Corendon",
+            "rank": 17,
+            "gap": "3:29"
+          },
+          {
+            "name": "JOT Matéo",
+            "pcs_id": "mateo-jot",
+            "uci_id": "10070323970",
+            "team": "VC Unité Schwenheim",
+            "rank": 18,
+            "gap": "3:44"
+          },
+          {
+            "name": "DEBORD Romain",
+            "pcs_id": "romain-debord",
+            "uci_id": "10072513948",
+            "team": "AS Bike Racing / France Literie",
+            "rank": 19,
+            "gap": "3:49"
+          },
+          {
+            "name": "GABRIEL Timothé",
+            "pcs_id": "timothe-gabriel",
+            "team": "Team CX TPM",
+            "rank": 20
+          },
+          {
+            "name": "GILLES Cyprien",
+            "pcs_id": "cyprien-gilles",
+            "team": "ES Torigni",
+            "rank": 21,
+            "gap": "4:05"
+          },
+          {
+            "name": "LELANDAIS Rémi",
+            "pcs_id": "remi-lelandais",
+            "uci_id": "10067510566",
+            "team": "AS Bike Racing / France Literie",
+            "rank": 22,
+            "gap": "4:19"
+          },
+          {
+            "name": "VERRIER Tristan",
+            "pcs_id": "tristan-verrier",
+            "rank": 23,
+            "gap": "4:25"
+          },
+          {
+            "name": "VANDEBOSCH Toon",
+            "pcs_id": "toon-vandebosch",
+            "uci_id": "10010943604",
+            "team": "Crelan - Corendon",
+            "rank": 24,
+            "gap": "4:45"
+          },
+          {
+            "name": "GROENENDAAL Bailey",
+            "pcs_id": "bailey-groenendaal",
+            "uci_id": "10022873085",
+            "rank": 25,
+            "gap": "4:54"
+          },
+          {
+            "name": "FIALA Matyáš",
+            "pcs_id": "matyas-fiala",
+            "uci_id": "10092747542",
+            "team": "ČEZ Cyklo Team Tábor",
+            "rank": 26,
+            "gap": "5:14"
+          },
+          {
+            "name": "DUBAU Lucas",
+            "pcs_id": "lucas-dubau",
+            "rank": 27,
+            "gap": "5:35"
+          },
+          {
+            "name": "KERL Maximilian",
+            "pcs_id": "maximilian-kerl",
+            "team": "Fany Gastro_Integray_L27",
+            "rank": 28,
+            "gap": "5:52"
+          },
+          {
+            "name": "JOT Hugo",
+            "pcs_id": "hugo-jot",
+            "rank": 29,
+            "gap": "6:23"
+          },
+          {
+            "name": "JUNQUERA Mario",
+            "pcs_id": "mario-junquera",
+            "team": "Unicaja - Gijón",
+            "rank": 30,
+            "gap": "7:18"
+          },
+          {
+            "name": "CLARK Tyler",
+            "pcs_id": "tyler-clark",
+            "rank": 31,
+            "gap": "8:22"
+          },
+          {
+            "name": "MIRA Raul",
+            "pcs_id": "raul-mira",
+            "team": "Nesta - MMR Cycling Team",
+            "rank": 32,
+            "gap": "8:37"
+          },
+          {
+            "name": "HERRMANN Lukas",
+            "pcs_id": "lukas-herrmann",
+            "uci_id": "10046134190",
+            "rank": 33,
+            "gap": "9:02"
+          },
+          {
+            "name": "RISBERG David",
+            "pcs_id": "david-risberg",
+            "rank": 34,
+            "gap": "9:17"
+          },
+          {
+            "name": "VAN KEMPEN Jules",
+            "pcs_id": "jules-van-kempen",
+            "uci_id": "10062779188",
+            "team": "Team Winston Salem - Flow",
+            "rank": 35
+          },
+          {
+            "name": "FAGNAN Mark",
+            "pcs_id": "mark-fagnan",
+            "uci_id": "10013875832",
+            "rank": 36
+          },
+          {
+            "name": "JUNGE Frederick",
+            "pcs_id": "frederick-junge",
+            "rank": 37
+          },
+          {
+            "name": "ZECCHINI Simone",
+            "pcs_id": "simone-zecchini",
+            "uci_id": "10030353809",
+            "rank": 38
+          },
+          {
+            "name": "NYS Thibau",
+            "pcs_id": "thibau-nys",
+            "uci_id": "10065004835",
+            "team": "Baloise Verzekeringen - Het Poetsbureau Lions",
+            "status": "DNF"
+          },
+          {
+            "name": "VAN LIEROP Danny",
+            "pcs_id": "danny-van-lierop",
+            "uci_id": "10023320093",
+            "team": "Heizomat - Cube",
+            "status": "DNS"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cx-baal-2027-me",
+      "name": "X²O GP Sven Nys Baal",
+      "date": "2027-01-01",
+      "year": 2027,
+      "discipline": "cyclocross",
+      "category": "Men Elite",
+      "series": "X²O Badkamers Trofee",
+      "website": "https://www.procyclingstats.com/race/x2o-badkamers-trofee-gp-sven-nys-2027",
+      "startlist": {
+        "status": "provisional",
+        "edition_year": 2027,
+        "category": "Men Elite",
+        "riders": [
+          {
+            "bib": null,
+            "name": "NYS Thibau",
+            "pcs_id": "thibau-nys",
+            "nationality": "BEL",
+            "team": "Baloise Verzekeringen - Het Poetsbureau Lions (CRO)",
+            "uci_id": "10065004835"
+          },
+          {
+            "bib": null,
+            "name": "VAN AERT Wout",
+            "pcs_id": "wout-van-aert",
+            "nationality": "BEL",
+            "team": "Lease a Bike Men's Pro Cycling Team (WT)",
+            "uci_id": "10007585986"
+          },
+          {
+            "bib": null,
+            "name": "VERSTRYNGE Emiel",
+            "pcs_id": "emiel-verstrynge",
+            "nationality": "BEL",
+            "team": "Crelan - Corendon (CRO)"
+          },
+          {
+            "bib": null,
+            "name": "SOETE Daan",
+            "pcs_id": "daan-soete",
+            "nationality": "BEL",
+            "team": "RB Zelfbouw Get Fixed (CLUB)"
+          }
+        ],
+        "count": 4,
+        "source_url": "https://www.procyclingstats.com/race/x2o-badkamers-trofee-gp-sven-nys-2027/startlist",
+        "checked_at": "2026-12-29T18:04:12.869Z",
+        "warning": "PCS preliminary startlist — incomplete / subject to change."
+      },
+      "start_at": "2027-01-01T15:00:00+01:00"
+    },
+    {
+      "id": "cx-gullegem-2027-me",
+      "name": "Superprestige Gullegem",
+      "date": "2027-01-02",
+      "year": 2027,
+      "discipline": "cyclocross",
+      "category": "Men Elite",
+      "series": "Superprestige",
+      "website": "https://www.procyclingstats.com/race/telenet-superprestige-cyclocross-gullegem-2027",
+      "startlist": {
+        "status": "provisional",
+        "edition_year": 2027,
+        "category": "Men Elite",
+        "riders": [
+          {
+            "bib": null,
+            "name": "MERLIER Tim",
+            "pcs_id": "tim-merlier",
+            "nationality": "BEL",
+            "team": "Soudal Safety Jogger (WT)",
+            "uci_id": "10007096239"
+          },
+          {
+            "bib": null,
+            "name": "JACOBY François",
+            "pcs_id": "francois-jacoby",
+            "nationality": "BEL",
+            "uci_id": "10138094941"
+          },
+          {
+            "bib": null,
+            "name": "LOOCKX Lander",
+            "pcs_id": "lander-loockx",
+            "nationality": "BEL",
+            "team": "Unibet Rose Rockets",
+            "uci_id": "10009360884"
+          },
+          {
+            "bib": null,
+            "name": "SOETE Daan",
+            "pcs_id": "daan-soete",
+            "nationality": "BEL"
+          }
+        ],
+        "count": 4,
+        "source_url": "https://www.procyclingstats.com/race/telenet-superprestige-cyclocross-gullegem-2027/startlist",
+        "checked_at": "2026-12-29T18:03:55.489Z",
+        "warning": "PCS preliminary startlist — incomplete / subject to change."
+      }
+    },
+    {
+      "id": "cx-zonhoven-2027-me",
+      "name": "World Cup Zonhoven",
+      "date": "2027-01-03",
+      "year": 2027,
+      "discipline": "cyclocross",
+      "category": "Men Elite",
+      "series": "UCI Cyclo-cross World Cup",
+      "website": "https://www.procyclingstats.com/race/cyclocross-zonhoven-we-2027-cyclocross-zonhoven",
+      "startlist": {
+        "status": "provisional",
+        "edition_year": 2027,
+        "category": "Men Elite",
+        "riders": [
+          {
+            "bib": null,
+            "name": "NYS Thibau",
+            "pcs_id": "thibau-nys",
+            "nationality": "BEL",
+            "team": "Baloise Verzekeringen - Het Poetsbureau Lions (CRO)",
+            "uci_id": "10065004835"
+          },
+          {
+            "bib": null,
+            "name": "DEL GROSSO Tibor",
+            "pcs_id": "tibor-del-grosso",
+            "nationality": "NED",
+            "team": "Alpecin - Premier Tech (WT)"
+          },
+          {
+            "bib": null,
+            "name": "VAN DER POEL Mathieu",
+            "pcs_id": "mathieu-van-der-poel",
+            "nationality": "NED",
+            "team": "Alpecin - Premier Tech (WT)"
+          },
+          {
+            "bib": null,
+            "name": "VAN AERT Wout",
+            "pcs_id": "wout-van-aert",
+            "nationality": "BEL",
+            "team": "Lease a Bike Men's Pro Cycling Team (WT)",
+            "uci_id": "10007585986"
+          },
+          {
+            "bib": null,
+            "name": "VERSTRYNGE Emiel",
+            "pcs_id": "emiel-verstrynge",
+            "nationality": "BEL",
+            "team": "Crelan - Corendon (CRO)"
+          }
+        ],
+        "count": 5,
+        "source_url": "https://www.procyclingstats.com/race/cyclocross-zonhoven-we-2027-cyclocross-zonhoven/startlist",
+        "checked_at": "2026-12-29T18:04:25.769Z",
+        "warning": "PCS preliminary startlist — incomplete / subject to change."
+      },
+      "start_at": "2027-01-03T15:10:00+01:00"
     }
   ]
 }
