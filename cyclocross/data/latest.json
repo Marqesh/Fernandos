@@ -2,7 +2,7 @@
   "schema_version": 1,
   "season": "2026-2027",
   "discipline": "cyclocross",
-  "generated_at": "2026-12-29T15:45:29+00:00",
+  "generated_at": "2026-12-30T00:35:55+00:00",
   "races": [
     {
       "id": "cx-middelkerke-2026-me",
@@ -2350,10 +2350,10 @@
       "website": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/gavere-4",
       "startlist": {
         "status": "not_published",
-        "riders": [],
         "count": 0,
-        "checked_at": "2026-12-29T15:45:25+00:00",
-        "warning": "No validated correct-date Men Elite start list"
+        "riders": [],
+        "checked_at": null,
+        "warning": "Not within active startlist monitoring window"
       }
     },
     {
@@ -2369,7 +2369,7 @@
         "status": "not_published",
         "riders": [],
         "count": 0,
-        "checked_at": "2026-12-29T15:45:25+00:00",
+        "checked_at": "2026-12-30T00:35:52+00:00",
         "warning": "No validated correct-date Men Elite start list"
       }
     },
@@ -2386,7 +2386,7 @@
         "status": "not_published",
         "riders": [],
         "count": 0,
-        "checked_at": "2026-12-29T15:45:26+00:00",
+        "checked_at": "2026-12-30T00:35:52+00:00",
         "warning": "No validated correct-date Men Elite start list"
       }
     },
@@ -3107,7 +3107,7 @@
         ],
         "count": 100,
         "source_url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/429/429.pdf?t=1798464903",
-        "checked_at": "2026-12-29T15:45:27+00:00",
+        "checked_at": "2026-12-30T00:35:53+00:00",
         "completeness": "start_list"
       }
     },
@@ -3124,7 +3124,7 @@
         "status": "not_published",
         "riders": [],
         "count": 0,
-        "checked_at": "2026-12-29T15:45:28+00:00",
+        "checked_at": "2026-12-30T00:35:54+00:00",
         "warning": "No validated correct-date Men Elite start list"
       }
     },
@@ -3141,7 +3141,7 @@
         "status": "not_published",
         "riders": [],
         "count": 0,
-        "checked_at": "2026-12-29T15:45:28+00:00",
+        "checked_at": "2026-12-30T00:35:54+00:00",
         "warning": "No validated correct-date Men Elite start list"
       }
     },
@@ -3158,7 +3158,7 @@
         "status": "not_published",
         "riders": [],
         "count": 0,
-        "checked_at": "2026-12-29T15:45:29+00:00",
+        "checked_at": "2026-12-30T00:35:55+00:00",
         "warning": "No validated correct-date Men Elite start list"
       }
     },
@@ -3175,7 +3175,7 @@
         "status": "not_published",
         "riders": [],
         "count": 0,
-        "checked_at": "2026-12-29T15:45:29+00:00",
+        "checked_at": "2026-12-30T00:35:55+00:00",
         "warning": "No validated correct-date Men Elite start list"
       }
     },
