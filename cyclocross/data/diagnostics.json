@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T15:04:33+00:00",
+  "generated_at": "2026-12-31T00:27:38+00:00",
   "attempts": [
     {
       "id": "cx-middelkerke-2026-me",
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -55
+          "days_until_race": -56
         }
       ]
     },
@@ -15,7 +15,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -52
+          "days_until_race": -53
         }
       ]
     },
@@ -24,7 +24,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -49
+          "days_until_race": -50
         }
       ]
     },
@@ -33,7 +33,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -46
+          "days_until_race": -47
         }
       ]
     },
@@ -42,7 +42,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -45
+          "days_until_race": -46
         }
       ]
     },
@@ -51,7 +51,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -38
+          "days_until_race": -39
         }
       ]
     },
@@ -60,7 +60,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -33
+          "days_until_race": -34
         }
       ]
     },
@@ -69,7 +69,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -31
+          "days_until_race": -32
         }
       ]
     },
@@ -78,7 +78,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -24
+          "days_until_race": -25
         }
       ]
     },
@@ -87,7 +87,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -17
+          "days_until_race": -18
         }
       ]
     },
@@ -96,7 +96,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -11
+          "days_until_race": -12
         }
       ]
     },
@@ -105,7 +105,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -10
+          "days_until_race": -11
         }
       ]
     },
@@ -114,7 +114,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -8
+          "days_until_race": -9
         }
       ]
     },
@@ -123,7 +123,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -7
+          "days_until_race": -8
         }
       ]
     },
@@ -132,7 +132,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -5
+          "days_until_race": -6
         }
       ]
     },
@@ -141,7 +141,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": -4
+          "days_until_race": -5
         }
       ]
     },
@@ -149,8 +149,8 @@
       "id": "cx-namur-2026-me",
       "attempts": [
         {
-          "url": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/namur-7",
-          "status": "no_list_visible"
+          "status": "monitoring_window_skipped",
+          "days_until_race": -4
         }
       ]
     },
@@ -167,31 +167,8 @@
       "id": "cx-diegem-2026-me",
       "attempts": [
         {
-          "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/427/427.pdf?t=1798464902",
-          "label": "Participants",
-          "status": "wrong_category",
-          "details": {
-            "pages": 2,
-            "header": "Pagina 1 van 2 Nr Naam UCI ID Nat Club UCI Rank 1 PÅLSSON GUSTAFSSON Melvin 10097262587 SWE BAUHAUS CYCLING TEAM 20 2 TIELENS Mathiz 10064911976 BEL CRABBÉ-DSTNY 28 3 HOULE William 10117801834 CAN VÉLO PAYS D'EN HAUT 29 4 MIKAMI Shogo 10136059052 JPN 32 5 SAVINO IV Stephen 10117699679 USA PHASE 1 CYCLING 34 6 AERTS Andreas 10101221807 BEL GOLAZO YOUNG LIONS 39 7 WILLEMS Lars 10123163005 BEL WIELERCLUB \"ONDER - ONS PA"
-          }
-        },
-        {
-          "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/428/428.pdf?t=1798464903",
-          "label": "Participants",
-          "status": "wrong_category",
-          "details": {
-            "pages": 2,
-            "header": "Pagina 1 van 2 Nr Naam UCI ID Nat Club UCI Rank 1 BRAND Lucinda 10006605680 NED BALOISE VERZEKERINGEN - HET POETSBUREAU LIONS 1 2 FOUQUENET Amandine 10066772861 FRA PAUWELS SAUZEN - ALTEZ INDUSTRIEBOUW CYCLING TEAM 4 3 SCHREIBER Marie 10034998489 LUX TEAM SD WORX PROTIME 5 4 VAN DER HEIJDEN Inge 10010592885 NED CRELAN-CORENDON 7 5 VAN ALPHEN Aniek 10015541303 NED 777TV CX TEAM 8 6 ZEMANOVÁ Kristýna 10047782887 CZE CR"
-          }
-        },
-        {
-          "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/429/429.pdf?t=1798464903",
-          "label": "Participants",
-          "status": "published",
-          "details": {
-            "pages": 2,
-            "parsed": 100
-          }
+          "url": "https://www.superprestigecyclocross.be/en/calendar/2026-2027/diegem",
+          "status": "no_list_visible"
         }
       ]
     },
@@ -612,7 +589,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 24
+          "days_until_race": 23
         }
       ]
     },
@@ -621,7 +598,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 25
+          "days_until_race": 24
         }
       ]
     },
@@ -630,7 +607,7 @@
       "attempts": [
         {
           "status": "monitoring_window_skipped",
-          "days_until_race": 32
+          "days_until_race": 31
         }
       ]
     }
