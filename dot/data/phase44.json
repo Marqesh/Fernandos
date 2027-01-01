@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-31T19:02:43Z",
+  "generated_at": "2027-01-01T19:05:05Z",
   "road": [
     {
       "id": "tour-down-under-2027",
@@ -14877,7 +14877,309 @@
         "checked_at": "2026-12-31T19:02:43Z",
         "warning": "PCS preliminary startlist — incomplete / subject to change."
       },
-      "start_at": "2027-01-01T15:00:00+01:00"
+      "start_at": "2027-01-01T15:00:00+01:00",
+      "results": {
+        "status": "final",
+        "edition_year": 2027,
+        "category": "Men Elite",
+        "source_url": "https://www.procyclingstats.com/race/x2o-badkamers-trofee-gp-sven-nys-2027",
+        "checked_at": "2027-01-01T19:05:05Z",
+        "count": 42,
+        "rows": [
+          {
+            "name": "VAN DER POEL Mathieu",
+            "pcs_id": "mathieu-van-der-poel",
+            "rank": 1,
+            "time": "1:00:09",
+            "team": "Alpecin - Premier Tech"
+          },
+          {
+            "name": "VERSTRYNGE Emiel",
+            "pcs_id": "emiel-verstrynge",
+            "rank": 2,
+            "gap": "0:34",
+            "team": "Crelan - Corendon"
+          },
+          {
+            "name": "VANTHOURENHOUT Michael",
+            "pcs_id": "michael-vanthourenhout",
+            "uci_id": "10007155651",
+            "rank": 3,
+            "gap": "1:37",
+            "team": "Skylux - Altez Industriebouw Cycling Team"
+          },
+          {
+            "name": "MASON Cameron",
+            "pcs_id": "cameron-mason1",
+            "uci_id": "10023574923",
+            "rank": 4,
+            "gap": "1:43",
+            "team": "777tv CX Team"
+          },
+          {
+            "name": "VAN AERT Wout",
+            "pcs_id": "wout-van-aert",
+            "uci_id": "10007585986",
+            "rank": 5,
+            "gap": "1:55",
+            "team": "Lease a Bike Men's Pro Cycling Team"
+          },
+          {
+            "name": "NIEUWENHUIS Joris",
+            "pcs_id": "joris-nieuwenhuis",
+            "uci_id": "10008705833",
+            "rank": 6,
+            "gap": "2:01",
+            "team": "Heizomat - Cube"
+          },
+          {
+            "name": "VAN DE PUTTE Victor",
+            "pcs_id": "victor-van-de-putte",
+            "uci_id": "10064985940",
+            "rank": 7,
+            "gap": "2:21",
+            "team": "Charles Liégeois Roastery CX"
+          },
+          {
+            "name": "MEEUSSEN Witse",
+            "pcs_id": "witse-meeussen",
+            "uci_id": "10064931679",
+            "rank": 8,
+            "gap": "3:23",
+            "team": "Crelan - Corendon"
+          },
+          {
+            "name": "KAMP Ryan",
+            "pcs_id": "ryan-kamp",
+            "uci_id": "10023356166",
+            "rank": 9,
+            "gap": "3:45",
+            "team": "Team Bomba Join"
+          },
+          {
+            "name": "MICHELS Jente",
+            "pcs_id": "jente-michels",
+            "uci_id": "10065014333",
+            "rank": 10,
+            "gap": "4:01",
+            "team": "Crelan - Corendon"
+          },
+          {
+            "name": "JANSSEN Wout",
+            "pcs_id": "wout-janssen",
+            "uci_id": "10064972095",
+            "rank": 11,
+            "gap": "4:38"
+          },
+          {
+            "name": "BELLENS Jarno",
+            "pcs_id": "jarno-bellens",
+            "uci_id": "10016350241",
+            "rank": 12,
+            "gap": "5:52",
+            "team": "Baloise - Golazo Lions"
+          },
+          {
+            "name": "VANDEBOSCH Toon",
+            "pcs_id": "toon-vandebosch",
+            "uci_id": "10010943604",
+            "rank": 13,
+            "gap": "6:08",
+            "team": "Crelan - Corendon"
+          },
+          {
+            "name": "DE BRUYCKERE Kay",
+            "pcs_id": "kay-de-bruyckere",
+            "uci_id": "10065053638",
+            "rank": 14,
+            "gap": "6:29",
+            "team": "Skylux - Altez Industriebouw Cycling Team"
+          },
+          {
+            "name": "BAERS Arne",
+            "pcs_id": "arne-baers",
+            "rank": 15,
+            "gap": "6:57",
+            "team": "Baloise - Golazo Lions"
+          },
+          {
+            "name": "SOONTJENS Arthur",
+            "pcs_id": "arthur-soontjens",
+            "rank": 16,
+            "gap": "8:08"
+          },
+          {
+            "name": "EDER Fabian",
+            "pcs_id": "fabian-eder",
+            "uci_id": "10059206154",
+            "rank": 17,
+            "gap": "8:15"
+          },
+          {
+            "name": "BOROŠ Michael",
+            "pcs_id": "michael-boros",
+            "uci_id": "10006629326",
+            "rank": 18,
+            "gap": "+2 laps",
+            "team": "ATT Investments"
+          },
+          {
+            "name": "CLARK Tyler",
+            "pcs_id": "tyler-clark",
+            "rank": 19,
+            "gap": "+2 laps"
+          },
+          {
+            "name": "DE NYS Milan",
+            "pcs_id": "milan-de-nys",
+            "rank": 20,
+            "gap": "+2 laps"
+          },
+          {
+            "name": "HUYBS Ward",
+            "pcs_id": "ward-huybs",
+            "rank": 21,
+            "gap": "+2 laps"
+          },
+          {
+            "name": "GAßNER Michael",
+            "pcs_id": "michael-gassner",
+            "rank": 22,
+            "gap": "+3 laps"
+          },
+          {
+            "name": "VAN WYNSBERGHE Maxime",
+            "pcs_id": "maxime-van-wynsberghe",
+            "rank": 23,
+            "gap": "+3 laps"
+          },
+          {
+            "name": "HUBER Julian",
+            "pcs_id": "julian-huber",
+            "rank": 24,
+            "gap": "+3 laps"
+          },
+          {
+            "name": "LEAERTS Yelle",
+            "pcs_id": "yelle-leaerts",
+            "uci_id": "10009347346",
+            "rank": 25,
+            "gap": "+4 laps"
+          },
+          {
+            "name": "LUCAS Jack",
+            "pcs_id": "jack-lucas",
+            "rank": 26,
+            "gap": "+4 laps",
+            "team": "Hope Factory Racing"
+          },
+          {
+            "name": "VERHEYEN Thomas",
+            "pcs_id": "thomas-verheyen",
+            "rank": 27,
+            "gap": "+4 laps"
+          },
+          {
+            "name": "FAGNAN Mark",
+            "pcs_id": "mark-fagnan",
+            "uci_id": "10013875832",
+            "rank": 28,
+            "gap": "+4 laps"
+          },
+          {
+            "name": "LENAERS Milan",
+            "pcs_id": "milan-lenaers",
+            "uci_id": "10065058890",
+            "rank": 29,
+            "gap": "+4 laps",
+            "team": "DVZ Cycling team"
+          },
+          {
+            "name": "KAJI Tetsuki",
+            "pcs_id": "tetsuki-kaji",
+            "uci_id": "10011058889",
+            "rank": 30,
+            "gap": "+5 laps"
+          },
+          {
+            "name": "LALIBERTE Thierry",
+            "pcs_id": "thierry-laliberte",
+            "uci_id": "10003857045",
+            "rank": 31,
+            "gap": "+5 laps"
+          },
+          {
+            "name": "LARDENOIT Lennert",
+            "pcs_id": "lennert-lardenoit",
+            "uci_id": "10155206549",
+            "rank": 32,
+            "gap": "+5 laps"
+          },
+          {
+            "name": "LEZARD William",
+            "pcs_id": "william-lezard",
+            "uci_id": "10127163445",
+            "rank": 33,
+            "gap": "+5 laps"
+          },
+          {
+            "name": "KUYPERS Gerben",
+            "pcs_id": "gerben-kuypers",
+            "uci_id": "10016322757",
+            "status": "DNF",
+            "team": "Skylux - Altez Industriebouw Cycling Team"
+          },
+          {
+            "name": "HAVERDINGS David",
+            "pcs_id": "david-haverdings",
+            "status": "DNF",
+            "team": "Alpecin-Premier Tech Development Team"
+          },
+          {
+            "name": "NAVARRO Quentin",
+            "pcs_id": "quentin-navarro",
+            "status": "DNF",
+            "team": "Atria Clermont Cyclisme"
+          },
+          {
+            "name": "HERMANS Quinten",
+            "pcs_id": "quinten-hermans",
+            "uci_id": "10007945189",
+            "status": "DNF",
+            "team": "Pinarello Q36.5 Pro Cycling Team"
+          },
+          {
+            "name": "VERMEERSCH Gianni",
+            "pcs_id": "gianni-vermeersch",
+            "uci_id": "10006656204",
+            "status": "DNF",
+            "team": "Red Bull - BORA - hansgrohe"
+          },
+          {
+            "name": "NYS Thibau",
+            "pcs_id": "thibau-nys",
+            "uci_id": "10065004835",
+            "status": "DNS",
+            "team": "Baloise - Golazo Lions"
+          },
+          {
+            "name": "HAMM Florian",
+            "pcs_id": "florian-hamm",
+            "uci_id": "10011196511",
+            "status": "DNS"
+          },
+          {
+            "name": "LEMARDELÉ Maxence",
+            "pcs_id": "maxence-lemardele",
+            "status": "DNS"
+          },
+          {
+            "name": "THIEL Andreas",
+            "pcs_id": "andreas-thiel",
+            "status": "DNS"
+          }
+        ]
+      }
     },
     {
       "id": "cx-gullegem-2027-me",
@@ -15004,7 +15306,7 @@
             "name": "BELLENS Jarno",
             "pcs_id": "jarno-bellens",
             "nationality": "BEL",
-            "team": "Baloise Verzekeringen - Het Poetsbureau Lions",
+            "team": "Baloise - Golazo Lions",
             "uci_id": "10016350241"
           },
           {
@@ -15469,7 +15771,7 @@
         ],
         "count": 82,
         "source_url": "https://www.procyclingstats.com/race/telenet-superprestige-cyclocross-gullegem-2027/startlist",
-        "checked_at": "2026-12-31T19:02:43Z",
+        "checked_at": "2027-01-01T19:05:05Z",
         "warning": "PCS preliminary startlist — incomplete / subject to change."
       },
       "start_at": "2027-01-02T15:10:00+01:00"
@@ -15576,7 +15878,7 @@
             "name": "NYS Thibau",
             "pcs_id": "thibau-nys",
             "nationality": "BEL",
-            "team": "Baloise Verzekeringen - Het Poetsbureau Lions",
+            "team": "Baloise - Golazo Lions",
             "uci_id": "10065004835"
           },
           {
@@ -15647,7 +15949,7 @@
             "name": "VANDEN EYNDE Mats",
             "pcs_id": "mats-vanden-eynde",
             "nationality": "BEL",
-            "team": "Baloise Verzekeringen - Het Poetsbureau Lions"
+            "team": "Baloise - Golazo Lions"
           },
           {
             "bib": 25,
@@ -16044,7 +16346,7 @@
         ],
         "count": 76,
         "source_url": "https://www.procyclingstats.com/race/cyclocross-zonhoven-we-2027-cyclocross-zonhoven/startlist",
-        "checked_at": "2026-12-30T21:06:12Z",
+        "checked_at": "2027-01-01T19:05:05Z",
         "warning": "PCS preliminary startlist — 76 unique riders. Official organizer entry PDF lists 84 entries including substitutes and a duplicate identity; retain preliminary status until final roster."
       },
       "start_at": "2027-01-03T15:10:00+01:00"
