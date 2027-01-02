@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T00:42:07+00:00",
+  "generated_at": "2027-01-02T14:27:14+00:00",
   "attempts": [
     {
       "id": "cx-middelkerke-2026-me",
@@ -185,8 +185,22 @@
       "id": "cx-gullegem-2027-me",
       "attempts": [
         {
-          "url": "https://www.superprestigecyclocross.be/en/calendar/2026-2027/Gullegem",
-          "status": "no_list_visible"
+          "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/433/433.pdf?t=1798898254",
+          "label": "Participants",
+          "status": "wrong_category",
+          "details": {
+            "pages": 1,
+            "header": "Pagina 1 van 1 Nr Naam UCI ID Nat Club UCI Rank 1 ROTHBAUEROVÁ Karolína 10093182325 CZE WATERSLEY R&D CYCLING TEAM 10 2 KOBAYASHI Aoi 10136037127 JPN AX CYCLOCROSS TEAM 30 3 KLUČKOVÁ Hana 10113737029 CZE DK BIKESHOP RACING TEAM 37 4 HEESEMANS Lonneke 10023155702 NED WV SCHIJNDEL 38 5 HEGEDŰS Heléna 10080634464 HUN TEAM UNITED SHIPPING WOMAN 42 6 ANDERSSON Greta 10117247318 SWE FALU CK 45 7 DE GENDT Itta 10070956288 B"
+          }
+        },
+        {
+          "url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/435/435.pdf?t=1798883591",
+          "label": "Participants",
+          "status": "published",
+          "details": {
+            "pages": 2,
+            "parsed": 82
+          }
         }
       ]
     },
