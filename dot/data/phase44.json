@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T19:05:05Z",
+  "generated_at": "2027-01-02T06:04:03Z",
   "road": [
     {
       "id": "tour-down-under-2027",
@@ -15272,21 +15272,6 @@
             "nationality": "ITA"
           },
           {
-            "bib": 11,
-            "name": "VANDEBOSCH Toon",
-            "pcs_id": "toon-vandebosch",
-            "nationality": "BEL",
-            "team": "Crelan - Corendon",
-            "uci_id": "10010943604"
-          },
-          {
-            "bib": 12,
-            "name": "VANDENBERGHE Viktor",
-            "pcs_id": "viktor-vandenberghe",
-            "nationality": "BEL",
-            "team": "Skylux - Altez Industriebouw Cycling Team"
-          },
-          {
             "bib": 13,
             "name": "JANSSEN Wout",
             "pcs_id": "wout-janssen",
@@ -15300,14 +15285,6 @@
             "nationality": "BEL",
             "team": "Color Code - FTP+",
             "uci_id": "10016419858"
-          },
-          {
-            "bib": 15,
-            "name": "BELLENS Jarno",
-            "pcs_id": "jarno-bellens",
-            "nationality": "BEL",
-            "team": "Baloise - Golazo Lions",
-            "uci_id": "10016350241"
           },
           {
             "bib": 16,
@@ -15331,25 +15308,10 @@
             "nationality": "FRA"
           },
           {
-            "bib": 19,
-            "name": "VAN DE PUTTE Victor",
-            "pcs_id": "victor-van-de-putte",
-            "nationality": "BEL",
-            "team": "Charles Liégeois Roastery CX",
-            "uci_id": "10064985940"
-          },
-          {
             "bib": 20,
             "name": "COOTE Henry",
             "pcs_id": "henry-coote",
             "nationality": "USA"
-          },
-          {
-            "bib": 21,
-            "name": "LIENERT Patrik",
-            "pcs_id": "patrik-lienert",
-            "nationality": "CZE",
-            "uci_id": "10059140072"
           },
           {
             "bib": 22,
@@ -15364,13 +15326,6 @@
             "nationality": "BEL",
             "team": "Skylux - Altez Industriebouw Cycling Team",
             "uci_id": "10065053638"
-          },
-          {
-            "bib": 24,
-            "name": "FERY Florian",
-            "pcs_id": "florian-fery",
-            "nationality": "FRA",
-            "team": "Team CX TPM"
           },
           {
             "bib": 25,
@@ -15429,13 +15384,6 @@
             "pcs_id": "dovydas-lukdas",
             "nationality": "LTU",
             "uci_id": "10036592525"
-          },
-          {
-            "bib": 33,
-            "name": "GOIJERT Noël",
-            "pcs_id": "noel-goijert",
-            "nationality": "NED",
-            "team": "NSN Development Team"
           },
           {
             "bib": 34,
@@ -15607,13 +15555,6 @@
             "uci_id": "10136061678"
           },
           {
-            "bib": 58,
-            "name": "SOETE Daan",
-            "pcs_id": "daan-soete",
-            "nationality": "BEL",
-            "team": "RB Zelfbouw Get Fixed"
-          },
-          {
             "bib": 59,
             "name": "KAJI Tetsuki",
             "pcs_id": "tetsuki-kaji",
@@ -15647,30 +15588,12 @@
             "nationality": "FRA"
           },
           {
-            "bib": 64,
-            "name": "HUBER Julian",
-            "pcs_id": "julian-huber",
-            "nationality": "GER"
-          },
-          {
-            "bib": 65,
-            "name": "POUILLARD Hugo",
-            "pcs_id": "hugo-pouillard",
-            "nationality": "FRA"
-          },
-          {
             "bib": 66,
             "name": "LENAERS Milan",
             "pcs_id": "milan-lenaers",
             "nationality": "BEL",
             "team": "DVZ Cycling team",
             "uci_id": "10065058890"
-          },
-          {
-            "bib": 67,
-            "name": "POUILLARD Raphaël",
-            "pcs_id": "raphael-pouillard",
-            "nationality": "FRA"
           },
           {
             "bib": 68,
@@ -15684,12 +15607,6 @@
             "name": "POUILLARD Lucas",
             "pcs_id": "lucas-pouillard",
             "nationality": "FRA"
-          },
-          {
-            "bib": 70,
-            "name": "ROELS Dima",
-            "pcs_id": "dima-roels",
-            "nationality": "BEL"
           },
           {
             "bib": 71,
@@ -15769,10 +15686,10 @@
             "nationality": "BEL"
           }
         ],
-        "count": 82,
+        "count": 70,
         "source_url": "https://www.procyclingstats.com/race/telenet-superprestige-cyclocross-gullegem-2027/startlist",
-        "checked_at": "2027-01-01T19:05:05Z",
-        "warning": "PCS preliminary startlist — incomplete / subject to change."
+        "checked_at": "2027-01-02T06:04:03Z",
+        "warning": "PCS preliminary startlist — incomplete / subject to change. 12 removals documented by PCS change history on 1 January 2027."
       },
       "start_at": "2027-01-02T15:10:00+01:00"
     },
