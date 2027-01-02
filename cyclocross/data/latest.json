@@ -2,7 +2,7 @@
   "schema_version": 1,
   "season": "2026-2027",
   "discipline": "cyclocross",
-  "generated_at": "2027-01-01T15:48:16+00:00",
+  "generated_at": "2027-01-02T00:42:07+00:00",
   "races": [
     {
       "id": "cx-middelkerke-2026-me",
@@ -2384,10 +2384,10 @@
       "website": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/besancon-2",
       "startlist": {
         "status": "not_published",
-        "riders": [],
         "count": 0,
-        "checked_at": "2027-01-01T15:48:13+00:00",
-        "warning": "No validated correct-date Men Elite start list"
+        "riders": [],
+        "checked_at": null,
+        "warning": "Not within active startlist monitoring window"
       }
     },
     {
@@ -3107,7 +3107,7 @@
         ],
         "count": 100,
         "source_url": "https://www.superprestigecyclocross.be/storage/programs/file_participants/429/429.pdf?t=1798464903",
-        "checked_at": "2027-01-01T15:48:14+00:00",
+        "checked_at": "2027-01-02T00:42:05+00:00",
         "completeness": "start_list",
         "warning": "Source unavailable; last verified snapshot retained"
       }
@@ -3125,7 +3125,7 @@
         "status": "not_published",
         "riders": [],
         "count": 0,
-        "checked_at": "2027-01-01T15:48:14+00:00",
+        "checked_at": "2027-01-02T00:42:05+00:00",
         "warning": "No validated correct-date Men Elite start list"
       }
     },
@@ -3142,7 +3142,7 @@
         "status": "not_published",
         "riders": [],
         "count": 0,
-        "checked_at": "2027-01-01T15:48:14+00:00",
+        "checked_at": "2027-01-02T00:42:06+00:00",
         "warning": "No validated correct-date Men Elite start list"
       }
     },
@@ -3159,7 +3159,7 @@
         "status": "not_published",
         "riders": [],
         "count": 0,
-        "checked_at": "2027-01-01T15:48:15+00:00",
+        "checked_at": "2027-01-02T00:42:07+00:00",
         "warning": "No validated correct-date Men Elite start list"
       }
     },
@@ -3176,7 +3176,7 @@
         "status": "not_published",
         "riders": [],
         "count": 0,
-        "checked_at": "2027-01-01T15:48:16+00:00",
+        "checked_at": "2027-01-02T00:42:07+00:00",
         "warning": "No validated correct-date Men Elite start list"
       }
     },
@@ -3191,10 +3191,10 @@
       "website": "https://www.ucicyclocrossworldcup.com/en/calendar/2026-2027/hamme",
       "startlist": {
         "status": "not_published",
-        "count": 0,
         "riders": [],
-        "checked_at": null,
-        "warning": "Not within active startlist monitoring window"
+        "count": 0,
+        "checked_at": "2027-01-02T00:42:07+00:00",
+        "warning": "No validated correct-date Men Elite start list"
       }
     },
     {
